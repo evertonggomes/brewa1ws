@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property">
+    <sys_ux_page_property action="INSERT_OR_UPDATE">
+        <choices/>
+        <description/>
+        <name>ScheduleProjectId</name>
+        <page display_value="Brew Assets">8d074a512247ce10b55b48ad3168e313</page>
+        <required_translations/>
+        <route/>
+        <suffix/>
+        <sys_class_name>sys_ux_page_property</sys_class_name>
+        <sys_created_by>Pedro.Terencio-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2025-05-27 20:10:01</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>global</sys_domain_path>
+        <sys_id>814fd015c3796a1413c9f5cf0501319a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ScheduleProjectId</sys_name>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_ux_page_property_814fd015c3796a1413c9f5cf0501319a</sys_update_name>
+        <sys_updated_by>Pedro.Terencio-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2025-05-27 20:10:01</sys_updated_on>
+        <type>string</type>
+        <unique_name>x_anbib_brew_works.8d074a512247ce10b55b48ad3168e313.root.global.ScheduleProjectId</unique_name>
+        <value>7aa3e10c8f70010040f82ab2f0f9234d</value>
+    </sys_ux_page_property>
+    <sys_translated_text action="delete_multiple" query="documentkey=814fd015c3796a1413c9f5cf0501319a"/>
+</record_update>

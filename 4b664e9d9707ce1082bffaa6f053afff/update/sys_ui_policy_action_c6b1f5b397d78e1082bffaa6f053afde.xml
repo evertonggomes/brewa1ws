@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action">
+    <sys_ui_policy_action action="INSERT_OR_UPDATE">
+        <cleared>false</cleared>
+        <disabled>ignore</disabled>
+        <field>u_tax_rate</field>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>ignore</mandatory>
+        <sys_class_name>sys_ui_policy_action</sys_class_name>
+        <sys_created_by>Harrison.Pinchieri-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2024-07-16 17:45:48</sys_created_on>
+        <sys_id>c6b1f5b397d78e1082bffaa6f053afde</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>u_tax_rate</sys_name>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_ui_policy_action_c6b1f5b397d78e1082bffaa6f053afde</sys_update_name>
+        <sys_updated_by>Harrison.Pinchieri-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2024-07-16 17:45:48</sys_updated_on>
+        <table>tsp1_demand</table>
+        <ui_policy display_value="Show Full RIA">86b1f5b397d78e1082bffaa6f053afdb</ui_policy>
+        <value/>
+        <value_action>ignore</value_action>
+        <visible>true</visible>
+    </sys_ui_policy_action>
+</record_update>

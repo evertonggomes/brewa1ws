@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_form_action">
+    <sys_ux_form_action action="INSERT_OR_UPDATE">
+        <action_type>declarative_action</action_type>
+        <active>true</active>
+        <declarative_action/>
+        <description/>
+        <name>Open Document</name>
+        <specificity>10</specificity>
+        <sys_class_name>sys_ux_form_action</sys_class_name>
+        <sys_created_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2024-11-18 17:44:06</sys_created_on>
+        <sys_id>bb006d88978a5e1082bffaa6f053aff7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Open Document</sys_name>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_ux_form_action_bb006d88978a5e1082bffaa6f053aff7</sys_update_name>
+        <sys_updated_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2024-11-18 17:44:06</sys_updated_on>
+        <table>sysapproval_approver</table>
+        <ui_action/>
+    </sys_ux_form_action>
+</record_update>

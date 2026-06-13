@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_translated">
+    <sys_translated action="INSERT_OR_UPDATE">
+        <element>name</element>
+        <id/>
+        <label>New Tab 1</label>
+        <language>en</language>
+        <name>pa_tabs</name>
+        <sys_class_name>sys_translated</sys_class_name>
+        <sys_created_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2024-06-26 15:44:29</sys_created_on>
+        <sys_id>71261211978bce1082bffaa6f053af9f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>New Tab 1</sys_name>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_translated_71261211978bce1082bffaa6f053af9f</sys_update_name>
+        <sys_updated_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2024-06-26 15:44:29</sys_updated_on>
+        <value>31261211978bce1082bffaa6f053af74New Tab 1</value>
+    </sys_translated>
+</record_update>

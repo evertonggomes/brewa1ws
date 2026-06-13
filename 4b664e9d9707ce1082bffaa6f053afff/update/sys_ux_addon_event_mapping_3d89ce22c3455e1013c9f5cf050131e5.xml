@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_addon_event_mapping">
+    <sys_ux_addon_event_mapping action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <controller/>
+        <description/>
+        <name>Open project to approval</name>
+        <parent_macroponent display_value="Approval Record">27168a2ec3c15e1013c9f5cf0501317b</parent_macroponent>
+        <source_component/>
+        <source_da display_value="da_open_project">be778a26c3055e1013c9f5cf050131bb</source_da>
+        <source_element_id>ui_action_bar</source_element_id>
+        <sys_class_name>sys_ux_addon_event_mapping</sys_class_name>
+        <sys_created_by>Marcos.Michalski-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2024-10-07 22:10:29</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>3d89ce22c3455e1013c9f5cf050131e5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Open project to approval</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_ux_addon_event_mapping_3d89ce22c3455e1013c9f5cf050131e5</sys_update_name>
+        <sys_updated_by>Marcos.Michalski-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2024-10-07 22:10:29</sys_updated_on>
+        <target_event display_value="Page Notification Record Link Clicked">b94818a0cc2cebbe41369181e4c8d6a6</target_event>
+        <target_payload_mapping/>
+    </sys_ux_addon_event_mapping>
+</record_update>

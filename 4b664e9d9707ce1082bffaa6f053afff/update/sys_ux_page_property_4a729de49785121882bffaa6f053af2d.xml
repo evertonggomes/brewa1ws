@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property">
+    <sys_ux_page_property action="INSERT_OR_UPDATE">
+        <choices/>
+        <description>Global query to use on all pages</description>
+        <name>globalViewerQuery</name>
+        <page display_value="Brew Assets">8d074a512247ce10b55b48ad3168e313</page>
+        <required_translations/>
+        <route/>
+        <suffix/>
+        <sys_class_name>sys_ux_page_property</sys_class_name>
+        <sys_created_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2024-10-01 12:59:18</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>global</sys_domain_path>
+        <sys_id>4a729de49785121882bffaa6f053af2d</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name>globalViewerQuery</sys_name>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_ux_page_property_4a729de49785121882bffaa6f053af2d</sys_update_name>
+        <sys_updated_by>Guilherme.Sardi-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2026-04-23 16:18:30</sys_updated_on>
+        <type>string</type>
+        <unique_name>x_anbib_brew_works.8d074a512247ce10b55b48ad3168e313.root.global.globalViewerQuery</unique_name>
+        <value>u_abi_zoneDYNAMICd81f55272b90c3544581fcabf291bfd1^ORwatch_listDYNAMIC90d1921e5f510100a9ad2572f2b477fe^ORu_project_teamDYNAMIC90d1921e5f510100a9ad2572f2b477fe^ORproject_managerDYNAMIC90d1921e5f510100a9ad2572f2b477fe^ORu_pmoDYNAMIC90d1921e5f510100a9ad2572f2b477fe^ORu_coordinatorDYNAMIC90d1921e5f510100a9ad2572f2b477fe^ORu_coordinator_beDYNAMIC90d1921e5f510100a9ad2572f2b477fe^ORu_abi_package.global_ownerDYNAMIC90d1921e5f510100a9ad2572f2b477fe^ORu_parent_bucket.ownerDYNAMIC90d1921e5f510100a9ad2572f2b477fe^ORu_parent_bucket.co_ownerDYNAMIC90d1921e5f510100a9ad2572f2b477fe</value>
+    </sys_ux_page_property>
+    <sys_translated_text action="delete_multiple" query="documentkey=4a729de49785121882bffaa6f053af2d"/>
+</record_update>

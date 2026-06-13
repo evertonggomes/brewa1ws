@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_client_script">
+    <sys_ux_client_script action="INSERT_OR_UPDATE">
+        <controller_preset/>
+        <includes>8f0ec3492c5f441781f1f44f36351242</includes>
+        <macroponent display_value="1 Year Plan Record">5151f8eb971f4a1082bffaa6f053af31</macroponent>
+        <name>Apply Filter To Tab Depreciation</name>
+        <preset/>
+        <required_translations>[]</required_translations>
+        <script><![CDATA[/**
+* @param {params} params
+* @param {api} params.api
+* @param {any} params.event
+* @param {any} params.imports
+* @param {ApiHelpers} params.helpers
+*/
+function handler({api, event, helpers, imports}) {
+
+console.log(api.state.level1Query + "^planned_task_baseline.top_task=" + api.context.props.sysId);
+const mergePARFiltersV2 = imports["global.mergePARFilters"]().v2;
+
+    api.setState("parFilters", ({ currentValue, api }) => {
+        
+        const customFilter = [
+
+            {
+
+                type: "query",
+
+                apply_to: ['x_anbib_brew_asset_capex_assets_distribution'], //Access page property value
+
+                encoded_query: "depreciation_category.project=" + api.context.props.sysId
+
+            },
+            {
+
+                type: "query",
+
+                apply_to: ['x_anbib_brew_asset_business_case_financial'], //Access page property value
+
+                encoded_query: "fiscal_year.fiscal_start_date_timeRELATIVEGT@year@ago@10^fiscal_year.fiscal_start_date_timeRELATIVELT@year@ahead@10^project=" + api.context.props.sysId
+
+            },
+            {
+
+                type: "query",
+
+                apply_to: ['x_anbib_brew_asset_financial_year_metrics'], //Access page property value
+
+                encoded_query: "project=" + api.context.props.sysId
+
+            },
+            {
+
+                type: "query",
+
+                apply_to: ['cost_plan_baseline'], //Access page property value
+
+                encoded_query: api.state.level1Query + "^planned_task_baseline.top_task=" + api.context.props.sysId
+
+                
+                
+
+            },
+            {
+
+                type: "query",
+
+                apply_to: ['tsp1_project'], //Access page property value
+
+                encoded_query: "sys_id=" + api.context.props.sysId
+
+            },
+            {
+
+                type: "query",
+
+                apply_to: ['fm_expense_line'], //Access page property value
+
+                encoded_query: "source_id=" + api.context.props.sysId
+
+            },
+            {
+
+                type: "query",
+
+                apply_to: ['x_anbib_brew_asset_schedule_control_report'], //Access page property value
+
+                encoded_query: "project=" + api.context.props.sysId
+
+            },
+            {
+
+                type: "query",
+
+                apply_to: ['x_anbib_brew_asset_tm_financial_line'], //Access page property value
+
+                encoded_query: api.state.tmQuery
+
+            },
+            {
+
+                type: "query",
+
+                apply_to: ['x_anbib_brew_asset_cost_control_report'], //Access page property value
+
+                encoded_query: "project=" + api.context.props.sysId
+
+            }
+            
+
+        ];
+                
+        const { parFilters, encodedQueries } = mergePARFiltersV2(
+
+            currentValue,
+
+            customFilter
+
+        );
+
+        api.setState("encodedQueries", encodedQueries);
+        
+        return parFilters;
+
+    });
+}]]></script>
+        <script_api_version>2.0.0</script_api_version>
+        <sys_class_name>sys_ux_client_script</sys_class_name>
+        <sys_created_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2024-09-04 18:00:10</sys_created_on>
+        <sys_id>2f7ec3fbc3d85e5413c9f5cf050131dd</sys_id>
+        <sys_mod_count>113</sys_mod_count>
+        <sys_name>Apply Filter To Tab Depreciation</sys_name>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_ux_client_script_2f7ec3fbc3d85e5413c9f5cf050131dd</sys_update_name>
+        <sys_updated_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2026-01-16 14:17:09</sys_updated_on>
+        <target>macroponent</target>
+        <type>default</type>
+    </sys_ux_client_script>
+</record_update>

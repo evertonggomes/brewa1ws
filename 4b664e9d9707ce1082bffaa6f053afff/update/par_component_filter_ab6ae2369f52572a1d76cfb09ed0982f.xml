@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_component_filter">
+    <par_component_filter action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <certified>false</certified>
+        <description/>
+        <macroponent display_value="Filter">226449101138d0dff1abe0e1566c8b2a</macroponent>
+        <name>Brew Assets - ABI Zone</name>
+        <properties>{"filterId":"ff953daec32d965013c9f5cf050131c1-filter","filterName":"Brew Assets - ABI Zone","filterComponentType":"multiselect","isShowSelectedValueInPill":true,"datasource":{"type":"table","encodedQuery":"u_active=true","table":{"id":"u_abi_zone","label":"ABI Zone"}},"targets":[{"type":"table","table":{"id":"u_abi_zone","label":"ABI Zone"},"field":{"id":"u_name","type":"reference","label":"Brew Assets - ABI Zone","reference":""}}],"defaultSelectedItems":[],"dateFilterView":"calendar-reldates","sort":"ASC","enableClearFilter":true,"maxElements":500,"filterElementLayout":"vertical","filterElementType":"typeahead"}</properties>
+        <requested_by/>
+        <sys_class_name>par_component_filter</sys_class_name>
+        <sys_created_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2024-11-01 17:14:13</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>ab6ae2369f52572a1d76cfb09ed0982f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Brew Assets - ABI Zone</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>par_component_filter_ab6ae2369f52572a1d76cfb09ed0982f</sys_update_name>
+        <sys_updated_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2024-11-04 13:20:02</sys_updated_on>
+    </par_component_filter>
+</record_update>

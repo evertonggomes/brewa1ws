@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_client_script">
+    <sys_ux_client_script action="INSERT_OR_UPDATE">
+        <controller_preset/>
+        <includes/>
+        <macroponent display_value="Portfolio View page">4d3c059c9741dad482bffaa6f053af1b</macroponent>
+        <name>Send Notification Submit 1YP</name>
+        <preset/>
+        <required_translations>[
+    
+]</required_translations>
+        <script><![CDATA[/**
+* @param {params} params
+* @param {api} params.api
+* @param {any} params.event
+* @param {any} params.imports
+* @param {ApiHelpers} params.helpers
+*/
+function handler({api, event, helpers, imports}) {
+    var msgs = api.data.submit_selected_items_1yp__1.output;
+    if(msgs != true && msgs != ""){
+        api.emit("NOW_UXF_PAGE#ADD_NOTIFICATIONS", {
+            items: [{
+                id: "alert1",
+                status: "info",
+                icon: "circle-exclamation-outline",
+                content: {
+                    type: "html",
+                    value: "<div>" + api.data.submit_selected_items_1yp__1.output + "</div>"
+                },
+                action: {
+                    type: "dismiss"
+                },
+            }]
+        });
+    }
+}]]></script>
+        <script_api_version>2.0.0</script_api_version>
+        <sys_class_name>sys_ux_client_script</sys_class_name>
+        <sys_created_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2024-10-03 04:10:29</sys_created_on>
+        <sys_id>933c6541974d565882bffaa6f053af9f</sys_id>
+        <sys_mod_count>60</sys_mod_count>
+        <sys_name>Send Notification Submit 1YP</sys_name>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_ux_client_script_933c6541974d565882bffaa6f053af9f</sys_update_name>
+        <sys_updated_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2025-02-06 18:58:10</sys_updated_on>
+        <target>macroponent</target>
+        <type>default</type>
+    </sys_ux_client_script>
+</record_update>

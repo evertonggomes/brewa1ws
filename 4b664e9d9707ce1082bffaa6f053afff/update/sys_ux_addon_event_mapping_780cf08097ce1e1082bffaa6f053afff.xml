@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_addon_event_mapping">
+    <sys_ux_addon_event_mapping action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <controller/>
+        <description/>
+        <name>Event mapping click Last CBS file</name>
+        <parent_macroponent display_value="1 Year Plan Record">5151f8eb971f4a1082bffaa6f053af31</parent_macroponent>
+        <source_component/>
+        <source_da display_value="da_last_cbs_file_uploaded">ed5844f297b552d082bffaa6f053af04</source_da>
+        <source_element_id>list_related</source_element_id>
+        <sys_class_name>sys_ux_addon_event_mapping</sys_class_name>
+        <sys_created_by>Erick.Alves-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2024-11-18 15:06:37</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>780cf08097ce1e1082bffaa6f053afff</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Event mapping click Last CBS file</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_ux_addon_event_mapping_780cf08097ce1e1082bffaa6f053afff</sys_update_name>
+        <sys_updated_by>Erick.Alves-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2024-11-18 15:06:37</sys_updated_on>
+        <target_event display_value="EVENT#LAST_CBS_CLICK">3c437cc0978a1e1082bffaa6f053af02</target_event>
+        <target_payload_mapping/>
+    </sys_ux_addon_event_mapping>
+</record_update>

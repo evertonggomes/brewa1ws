@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_app_route">
+    <sys_ux_app_route action="INSERT_OR_UPDATE">
+        <app_config display_value="CSM/FSM Configurable Workspace App Config">f224e5a3530210102c30ddeeff7b128d</app_config>
+        <description/>
+        <extension_point/>
+        <fields>table</fields>
+        <icon/>
+        <name>Knowledge Article Template Selector Modal for Simple List</name>
+        <optional_parameters/>
+        <order>0</order>
+        <parent_macroponent display_value="Default">116630cf0f3b7e909bd471d800d1b261</parent_macroponent>
+        <parent_macroponent_composition_element_id>modal_viewport_1</parent_macroponent_composition_element_id>
+        <route_type>kb_template_selector_modal</route_type>
+        <screen_type display_value="Knowledge Article Template Selector Modal">b93fcaf4dd5f1010f8775c733bdb4085</screen_type>
+        <sys_class_name>sys_ux_app_route</sys_class_name>
+        <sys_created_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2026-03-27 14:36:03</sys_created_on>
+        <sys_id>ad6630cf0f3b7e909bd471d800d1b2d5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Knowledge Article Template Selector Modal for Simple List</sys_name>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_ux_app_route_ad6630cf0f3b7e909bd471d800d1b2d5</sys_update_name>
+        <sys_updated_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2026-03-27 14:36:03</sys_updated_on>
+    </sys_ux_app_route>
+</record_update>

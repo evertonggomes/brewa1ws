@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_data_broker_transform">
+    <sys_ux_data_broker_transform action="INSERT_OR_UPDATE">
+        <acl_failure_result/>
+        <api_name>x_anbib_brew_works.Fiscal Year Filter Values</api_name>
+        <batch_exclude>false</batch_exclude>
+        <description/>
+        <mutates_server_data>false</mutates_server_data>
+        <name>Fiscal Year Filter Values</name>
+        <output_schema/>
+        <private>false</private>
+        <props/>
+        <required_translations>[ ]</required_translations>
+        <schema_version>1.0.0</schema_version>
+        <script><![CDATA[function execute(){
+	var dropData = [{'id':'','label':'-- None --'}];
+	var grtsp = new GlideRecord('fiscal_period');
+	grtsp.addEncodedQuery('fiscal_type=year');
+	grtsp.query();
+	while(grtsp.next()){
+		dropData.push({
+			'id': grtsp.getValue('sys_id'),
+			'label': grtsp.getValue('name')
+		});
+	}
+	var dropFiltered = dropData.filter(function (a) {
+		return !this[JSON.stringify(a)] && (this[JSON.stringify(a)] = true);
+	}, Object.create(null)); // remove duplicados
+
+	dropFiltered.sort(function(a, b) {
+		if (a.label === '-- None --') return -1;
+		if (b.label === '-- None --') return 1;
+		return a.label.localeCompare(b.label);
+	});
+	
+	return dropFiltered;
+}]]></script>
+        <sys_class_name>sys_ux_data_broker_transform</sys_class_name>
+        <sys_created_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2026-05-29 15:18:46</sys_created_on>
+        <sys_id>c65699d72bcd4f104581fcabf291bfdd</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>Fiscal Year Filter Values</sys_name>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_ux_data_broker_transform_c65699d72bcd4f104581fcabf291bfdd</sys_update_name>
+        <sys_updated_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2026-05-29 15:31:02</sys_updated_on>
+    </sys_ux_data_broker_transform>
+</record_update>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_uib_screen_test_values">
+    <sys_uib_screen_test_values action="INSERT_OR_UPDATE">
+        <macroponent_config>{
+    "1a3364d2439d211017b739603ab8f23e": {
+        "inputData": null,
+        "sortCategoriesArray": null
+    },
+    "5865e308432021105571609dc7b8f23b": {
+        "allRecordsSelected": false,
+        "columnFilteringPopoverDisplay": "",
+        "columnLimit": 15,
+        "columns": "short_description,u_user_template_complete,u_cap_spend_start_year,u_abi_package,u_project_code,u_project_status",
+        "currentPage": 0,
+        "enableCellFiltering": true,
+        "enableColumnSorting": true,
+        "enableDeclarativeActions": true,
+        "enableDotWalk": true,
+        "enableLiveList": false,
+        "enableQuickEdit": false,
+        "enableReferenceLinks": false,
+        "fetchHighlightedValues": true,
+        "filter": "",
+        "fixedFilter": "u_abi_zoneDYNAMICd81f55272b90c3544581fcabf291bfd1^ORwatch_listDYNAMIC90d1921e5f510100a9ad2572f2b477fe^ORu_project_teamDYNAMIC90d1921e5f510100a9ad2572f2b477fe^ORproject_managerDYNAMIC90d1921e5f510100a9ad2572f2b477fe^ORu_pmoDYNAMIC90d1921e5f510100a9ad2572f2b477fe^ORu_coordinatorDYNAMIC90d1921e5f510100a9ad2572f2b477fe^ORu_coordinator_beDYNAMIC90d1921e5f510100a9ad2572f2b477fe^ORu_abi_package.global_ownerDYNAMIC90d1921e5f510100a9ad2572f2b477fe^ORu_parent_bucket.ownerDYNAMIC90d1921e5f510100a9ad2572f2b477fe^ORu_parent_bucket.co_ownerDYNAMIC90d1921e5f510100a9ad2572f2b477fe^u_project_status!=archive",
+        "groupBy": "",
+        "listId": null,
+        "onlyEnableSelectionWhenRequiredByActions": false,
+        "rowLimit": 15,
+        "table": "tsp1_project",
+        "listTitle": "Portfolio View",
+        "actionConfigId": "{ \"actionBarProps\": {     \"actionNodes\": [       {         \"animateIcon\": false,         \"children\": [           {             \"action\": {               \"actionAttributes\": \"\",               \"actionComponent\": \"\",               \"actionDispatch\": \"DA#EXPORT_MODAL\",               \"actionPayload\": \"\",               \"actionType\": \"uxf_client_action\",               \"animateIcon\": false,               \"assignmentId\": \"99c2f6b273131010a0a79329faf6a710\",               \"clientScript\": \"\",               \"color\": \"secondary\",               \"confirmationMessage\": \"\",               \"confirmationRequired\": false,               \"dependency\": \"\",               \"dynamicEvaluationEnabled\": false,               \"group\": \"\",               \"groupBy\": false,               \"icon\": \"\",               \"id\": \"99c2f6b273131010a0a79329faf6a710\",               \"label\": \"Export\",               \"modelConditions\": [],               \"modelFieldRequired\": \"\",               \"name\": \"Export\",               \"order\": 200,               \"payloadMap\": [],               \"recordSelectionRequired\": false,               \"requiresValue\": false,               \"table\": \"global\",               \"tooltip\": \"List Export\",               \"uxActionType\": \"DeclarativeAction\",               \"view\": \"\"             },             \"hint\": \"List Export\",             \"icon\": \"\",             \"id\": \"99c2f6b273131010a0a79329faf6a710\",             \"label\": \"Export\",             \"uxActionType\": \"DeclarativeAction\"           }         ],         \"color\": \"secondary\",         \"disabled\": false,         \"icon\": \"\",         \"id\": 2,         \"label\": \"\",         \"overflow\": false,         \"type\": \"Button\"       }     ],     \"daModel\": {       \"allRecordsSelected\": false,       \"columns\": null,       \"count\": 0,       \"groupBy\": \"\",       \"isM2M\": false,       \"label\": \"Portfolio View\",       \"limit\": 15,       \"listTitle\": \"Portfolio View\",       \"listType\": \"LIST\",       \"modelType\": \"LIST\",       \"page\": 0,       \"query\": \"u_abi_zoneDYNAMIC4c74cb1ec3b55e5013c9f5cf05013156^ORwatch_listDYNAMIC90d1921e5f510100a9ad2572f2b477fe^ORu_project_teamDYNAMIC90d1921e5f510100a9ad2572f2b477fe^ORproject_managerDYNAMIC90d1921e5f510100a9ad2572f2b477fe^ORu_pmoDYNAMIC90d1921e5f510100a9ad2572f2b477fe^ORu_coordinatorDYNAMIC90d1921e5f510100a9ad2572f2b477fe^ORu_coordinator_beDYNAMIC90d1921e5f510100a9ad2572f2b477fe^ORu_abi_package.global_ownerDYNAMIC90d1921e5f510100a9ad2572f2b477fe^ORu_parent_bucket.ownerDYNAMIC90d1921e5f510100a9ad2572f2b477fe^ORu_parent_bucket.co_ownerDYNAMIC90d1921e5f510100a9ad2572f2b477fe^u_project_status!=archive\",       \"relatedListName\": \"\",       \"selectionQuery\": \"\",       \"source\": \"list\",       \"sourceField\": \"\",       \"sysIds\": \"\",       \"table\": \"tsp1_project\",       \"targetField\": \"\",       \"targetTable\": \"\",       \"view\": null     },     \"dynamicConditionsListModel\": {},     \"shouldEvaluateDynamicConditions\": false   }}",
+        "highlightedValueConfigId": "8db6365c535130108e4dddeeff7b1296",
+        "showListOpenedByLinkSection": null
+    },
+    "round": "150956dd0facc7d49bd471d800d1b268",
+    "year": "7a440cc2c3cb4ad086829dac7a013136"
+}</macroponent_config>
+        <screen display_value="Default">7f584b720f704b909bd471d800d1b268</screen>
+        <sys_class_name>sys_uib_screen_test_values</sys_class_name>
+        <sys_created_by>Erick.Gomes-ext2@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2026-05-15 23:38:06</sys_created_on>
+        <sys_id>f3584b720f704b909bd471d800d1b26f</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_uib_screen_test_values_f3584b720f704b909bd471d800d1b26f</sys_update_name>
+        <sys_updated_by>Erick.Gomes-ext2@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2026-05-16 00:17:17</sys_updated_on>
+    </sys_uib_screen_test_values>
+</record_update>

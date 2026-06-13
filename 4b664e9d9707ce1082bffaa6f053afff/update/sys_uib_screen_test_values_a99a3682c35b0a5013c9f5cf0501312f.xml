@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_uib_screen_test_values">
+    <sys_uib_screen_test_values action="INSERT_OR_UPDATE">
+        <macroponent_config>{
+    "1a3364d2439d211017b739603ab8f23e": {
+        "inputData": null,
+        "sortCategoriesArray": null
+    },
+    "5865e308432021105571609dc7b8f23b": {
+        "allRecordsSelected": false,
+        "columnFilteringPopoverDisplay": "allowBoth",
+        "columnLimit": 15,
+        "columns": "short_description,u_project_code,u_bu_next_year,total_costs,u_business_case_status",
+        "currentPage": 0,
+        "enableCellFiltering": true,
+        "enableColumnSorting": true,
+        "enableDeclarativeActions": true,
+        "enableDotWalk": true,
+        "enableLiveList": false,
+        "enableQuickEdit": false,
+        "enableReferenceLinks": true,
+        "fetchHighlightedValues": true,
+        "filter": "",
+        "fixedFilter": "submitterDYNAMIC90d1921e5f510100a9ad2572f2b477fe^u_source_type=budgeted^u_yp_stage=approval^ORu_source_type=unbudgeted^state=1",
+        "onlyEnableSelectionWhenRequiredByActions": false,
+        "rowLimit": 15,
+        "table": "tsp1_demand",
+        "listTitle": "My Business Cases",
+        "actionConfigId": "@context.app.actionConfigId",
+        "highlightedValueConfigId": "8db6365c535130108e4dddeeff7b1296"
+    },
+    "query": ""
+}</macroponent_config>
+        <screen display_value="RIA Approval">6d9a3682c35b0a5013c9f5cf0501312b</screen>
+        <sys_class_name>sys_uib_screen_test_values</sys_class_name>
+        <sys_created_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2024-07-11 12:34:48</sys_created_on>
+        <sys_id>a99a3682c35b0a5013c9f5cf0501312f</sys_id>
+        <sys_mod_count>15</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_uib_screen_test_values_a99a3682c35b0a5013c9f5cf0501312f</sys_update_name>
+        <sys_updated_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2024-07-15 14:29:32</sys_updated_on>
+    </sys_uib_screen_test_values>
+</record_update>

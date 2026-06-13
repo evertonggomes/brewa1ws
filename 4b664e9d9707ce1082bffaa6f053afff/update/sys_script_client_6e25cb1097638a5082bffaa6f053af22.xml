@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="INSERT_OR_UPDATE">
+        <active>false</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description/>
+        <field>short_description</field>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>u_short_description</name>
+        <order/>
+        <script><![CDATA[function onChange(control, oldValue, newValue, isLoading) {
+   if (isLoading || newValue == '') {
+      return;
+   }
+
+   var country = g_form.getValue('u_abi_country');
+	var zone = g_form.getValue('u_abi_zone');
+	var subPackage = g_form.getValue('u_abi_subpackage')
+	var packageName = g_form.getValue('u_abi_package');
+	var startYear = g_form.getValue('u_cap_spend_start_year');
+
+	var ga = new GlideAjax('global.BrewAssetsFormAjax');
+
+	ga.addParam('sysparm_name', 'getAssetDetails');
+	ga.addParam('sysparm_country', country);
+	ga.addParam('sysparm_zone', zone);
+	ga.addParam('sysparm_packageName', packageName);
+	ga.addParam('sysparm_startYear', startYear);
+	ga.addParam('sysparam_subPackage',subPackage);
+
+	ga.getXMLAnswer(function(response) {
+		var result = JSON.parse(response);
+		
+		result.currency ? g_form.setValue('project_currency', result.currency): g_form.clearValue('project_currency');
+		result.wacc ? g_form.setValue('u_wacc', result.wacc): g_form.clearValue('u_wacc');
+		result.taxRate ? g_form.setValue('u_tax_rate', result.taxRate): g_form.clearValue('u_tax_rate');
+		result.currencyRate ? g_form.setValue('u_cu_year_budget', result.currencyRate): g_form.clearValue('u_cu_year_budget') ;
+		//result.category ? g_form.setValue('u_category', result.category) : g_form.clearValue('u_category');
+
+	});
+
+   //Type appropriate comment here, and begin script below
+   
+}]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>Harrison.Pinchieri-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2024-07-18 13:31:58</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>6e25cb1097638a5082bffaa6f053af22</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_name>u_short_description</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_script_client_6e25cb1097638a5082bffaa6f053af22</sys_update_name>
+        <sys_updated_by>Cristiano.Elias-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2025-04-04 23:10:38</sys_updated_on>
+        <table>tsp1_demand</table>
+        <type>onChange</type>
+        <ui_type>10</ui_type>
+        <view/>
+    </sys_script_client>
+</record_update>

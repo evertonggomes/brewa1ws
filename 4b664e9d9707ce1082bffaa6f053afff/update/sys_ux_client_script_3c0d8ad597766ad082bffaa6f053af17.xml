@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_client_script">
+    <sys_ux_client_script action="INSERT_OR_UPDATE">
+        <controller_preset/>
+        <includes/>
+        <macroponent display_value="1 Year Plan Record">5151f8eb971f4a1082bffaa6f053af31</macroponent>
+        <name>rich_text_5/html</name>
+        <preset/>
+        <required_translations>[]</required_translations>
+        <script><![CDATA[/**
+ * @param {params} params
+ * @param {api} params.api
+ * @param {TransformApiHelpers} params.helpers
+ */
+function evaluateProperty({
+    api,
+    helpers
+}) {
+
+    const infoHTMLTemplate = `<p>
+  <span style="display: inline; font-family: Cabin, Arial, sans-serif; font-style: normal; font-weight: 400; font-size: 16px; line-height: 22px; color: #666666; margin: 0; padding: 0;">
+    Last Update: 
+    <span style="font-weight: 500; color: #0e0e0e;">{{date}}</span>
+    &nbsp;&nbsp;
+    Actuals and Commitments from 
+    <span style="font-weight: 500; color: #0e0e0e;">{{source}}</span>
+  </span>
+</p>`;
+    //const originalDate = api.data.get_cost_control_values.results[0].actuals_commitment_log.value || '';
+    const originalDate = api.data.get_most_recent_commitment_and_actuals.output.date || '';
+
+    let formattedDate = "";
+    if (originalDate.trim() !== "") {
+    const dateObj = new Date(originalDate);
+    if (!isNaN(dateObj)) {
+        const month = String(dateObj.getMonth() + 1).padStart(2, '0');
+        const day = String(dateObj.getDate()).padStart(2, '0');
+        const year = dateObj.getFullYear();
+        const hours = String(dateObj.getHours()).padStart(2, '0');
+        const minutes = String(dateObj.getMinutes()).padStart(2, '0');
+        
+        formattedDate = `${month}/${day}/${year} ${hours}:${minutes}`;
+    }
+    }
+
+    const html = infoHTMLTemplate
+        .replace("{{date}}", formattedDate || "") // caso queira exibir N/A ou outra mensagem
+        .replace("{{source}}", api.data.get_most_recent_commitment_and_actuals.output.origin.toString() || "");
+
+    return html;
+
+}]]></script>
+        <script_api_version>2.0.0</script_api_version>
+        <sys_class_name>sys_ux_client_script</sys_class_name>
+        <sys_created_by>C150148@ab-inbev.com</sys_created_by>
+        <sys_created_on>2025-07-16 21:27:53</sys_created_on>
+        <sys_id>3c0d8ad597766ad082bffaa6f053af17</sys_id>
+        <sys_mod_count>27</sys_mod_count>
+        <sys_name>rich_text_5/html</sys_name>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_ux_client_script_3c0d8ad597766ad082bffaa6f053af17</sys_update_name>
+        <sys_updated_by>BRAOO790597@ab-inbev.com</sys_updated_by>
+        <sys_updated_on>2025-08-07 14:23:11</sys_updated_on>
+        <target>macroponent</target>
+        <type>transform</type>
+    </sys_ux_client_script>
+</record_update>

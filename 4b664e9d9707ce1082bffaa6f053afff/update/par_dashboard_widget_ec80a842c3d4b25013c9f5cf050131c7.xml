@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="INSERT_OR_UPDATE">
+        <canvas display_value="">b770e442c3d4b25013c9f5cf050131a6</canvas>
+        <component display_value="List - Simple">2b1c080881e05dc63b917044290b233f</component>
+        <component_props>{"table":"x_anbib_brew_asset_funds_transfer","columnPreferenceKey":"","fixedQuery":"from_zoneDYNAMIC4c74cb1ec3b55e5013c9f5cf05013156","followFilters":true,"listTitle":"Funds Transfer","columns":"transfer_date,from_zone,from_pkg,from_project,to_zone,to_pkg,to_project,transfer_value,status","maxColumns":9,"query":"active=true","groupByField":"","limit":1000000000,"hideViewAll":true,"hideHighlightedValues":false,"showBorder":false,"bare":true,"highlightedValueConfigId":"8db6365c535130108e4dddeeff7b1296","hideHighlightContent":false,"highlightContent":{"patterns":[],"color":""},"hideLinks":false,"nrlLandmark":true,"wordWrap":false,"overrideWordWrapUserPref":false,"maxCharLimit":4000,"hideEmptyStateImage":false,"hidePersonalization":false,"hideDotwalk":false,"hideColumnReorder":false,"hideRowSelector":false,"hideColumnGrouping":false,"hideColumnResizing":false,"hideColumnFiltering":false,"hideColumnSorting":false,"hideHeader":false,"hideTitle":false,"hideTitleRowCount":false,"hideLastRefreshedText":false,"hideRefreshButton":false,"hideInlineEditing":false,"isDashboard":true,"id":"columns","value":"transfer_date,from_zone,from_pkg,from_project,to_zone,to_pkg,to_project,transfer_value,status","propLabel":"Columns","metaForCollated":{"isFromScriptedPolicy":false,"isExternalProp":false},"noDebounce":true}</component_props>
+        <h>34</h>
+        <name/>
+        <stored_component/>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2025-10-01 10:46:43</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>ec80a842c3d4b25013c9f5cf050131c7</sys_id>
+        <sys_mod_count>9</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>par_dashboard_widget_ec80a842c3d4b25013c9f5cf050131c7</sys_update_name>
+        <sys_updated_by>Augusto.Lima-ext2@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2025-11-05 17:32:20</sys_updated_on>
+        <visualization/>
+        <w>48</w>
+        <widget_props/>
+        <x>0</x>
+        <y>4</y>
+    </par_dashboard_widget>
+</record_update>

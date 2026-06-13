@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_list_category">
+    <sys_ux_list_category action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <configuration display_value="Brew Assets_menu_config">f9078a519747ce1082bffaa6f053af8c</configuration>
+        <description/>
+        <order>100</order>
+        <sys_class_name>sys_ux_list_category</sys_class_name>
+        <sys_created_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2024-06-26 14:38:24</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>b5078a519747ce1082bffaa6f053af8f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Project Plan</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_ux_list_category_b5078a519747ce1082bffaa6f053af8f</sys_update_name>
+        <sys_updated_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2024-06-26 14:38:24</sys_updated_on>
+        <title>Project Plan</title>
+    </sys_ux_list_category>
+</record_update>

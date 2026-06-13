@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_addon_event_mapping">
+    <sys_ux_addon_event_mapping action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <controller/>
+        <description/>
+        <name>Event Mapping Open Subpage Import CBS</name>
+        <parent_macroponent display_value="1 Year Plan Record">5151f8eb971f4a1082bffaa6f053af31</parent_macroponent>
+        <source_component/>
+        <source_da display_value="da_import_cbs">382f8a779758da1882bffaa6f053af91</source_da>
+        <source_element_id>list_related</source_element_id>
+        <sys_class_name>sys_ux_addon_event_mapping</sys_class_name>
+        <sys_created_by>Marcos.Michalski-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2024-09-04 13:14:18</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>e342d67f9798da1882bffaa6f053af61</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>Event Mapping Open Subpage Import CBS</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_ux_addon_event_mapping_e342d67f9798da1882bffaa6f053af61</sys_update_name>
+        <sys_updated_by>Harrison.Pinchieri-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2024-12-17 06:51:28</sys_updated_on>
+        <target_event display_value="EVENT#IMPORT_CBS">00a05a339798da1882bffaa6f053af12</target_event>
+        <target_payload_mapping/>
+    </sys_ux_addon_event_mapping>
+</record_update>

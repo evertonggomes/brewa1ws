@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property">
+    <sys_ux_page_property action="INSERT_OR_UPDATE">
+        <choices/>
+        <description>L1 Configuration	</description>
+        <name>chrome_toolbar</name>
+        <page display_value="Brew Assets">8d074a512247ce10b55b48ad3168e313</page>
+        <required_translations>[ {
+  "message" : "1YP Hub",
+  "comment" : ""
+}, {
+  "message" : "Dashboards",
+  "comment" : ""
+}, {
+  "message" : "Home",
+  "comment" : ""
+}, {
+  "message" : "Import Management",
+  "comment" : ""
+}, {
+  "message" : "MICS",
+  "comment" : ""
+}, {
+  "message" : "My Approvals",
+  "comment" : ""
+}, {
+  "message" : "My Import Approvals",
+  "comment" : ""
+}, {
+  "message" : "My Requests",
+  "comment" : ""
+}, {
+  "message" : "PCR Approval",
+  "comment" : ""
+}, {
+  "message" : "Portfolio View",
+  "comment" : ""
+}, {
+  "message" : "RIA Approval",
+  "comment" : ""
+} ]</required_translations>
+        <route/>
+        <suffix/>
+        <sys_class_name>sys_ux_page_property</sys_class_name>
+        <sys_created_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2024-06-26 14:38:21</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>global</sys_domain_path>
+        <sys_id>74070a513147ce1015f50a984feb33f6</sys_id>
+        <sys_mod_count>130</sys_mod_count>
+        <sys_name>chrome_toolbar</sys_name>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_ux_page_property_74070a513147ce1015f50a984feb33f6</sys_update_name>
+        <sys_updated_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2026-05-15 15:20:58</sys_updated_on>
+        <type>json</type>
+        <unique_name>x_anbib_brew_works.8d074a512247ce10b55b48ad3168e313.root.global.chrome_toolbar</unique_name>
+        <value>[
+    {
+        "id": "home",
+        "label": {
+            "translatable": true,
+            "message": "Home"
+        },
+        "icon": "home-outline",
+        "routeInfo": {
+            "route": "home"
+        },
+        "group": "top",
+        "order": 0,
+        "badge": {},
+        "presence": {},
+        "availability": {},
+        "viewportInfo": {}
+    },
+    {
+        "id": "portfolio-view",
+        "label": {
+            "translatable": true,
+            "message": "Portfolio View"
+        },
+        "icon": "folder-open-outline",
+        "routeInfo": {
+            "route": "portfolio-view"
+        },
+        "group": "top",
+        "order": 200,
+        "badge": {},
+        "presence": {},
+        "availability": {},
+        "viewportInfo": {}
+    },
+    {
+        "id": "1-year-plan-hub",
+        "label": {
+            "translatable": true,
+            "message": "1YP Hub"
+        },
+        "icon": " documents-pencil-outline",
+        "routeInfo": {
+            "route": "1-year-plan-hub"
+        },
+        "group": "top",
+        "order": 300,
+        "badge": {},
+        "presence": {},
+        "availability": {},
+        "viewportInfo": {}
+    },
+    {
+        "id": "my-business-cases",
+        "label": {
+            "translatable": true,
+            "message": "RIA Approval"
+        },
+        "icon": "clipboard-check-outline",
+        "routeInfo": {
+            "route": "my-business-cases"
+        },
+        "group": "top",
+        "order": 400,
+        "badge": {},
+        "presence": {},
+        "availability": {},
+        "viewportInfo": {}
+    },
+    {
+        "id": "simplelistpcr",
+        "label": {
+            "translatable": true,
+            "message": "PCR Approval"
+        },
+        "icon": "clipboard-lines-outline",
+        "routeInfo": {
+            "route": "pcr-approval",
+            "fields": {
+                "table": "x_anbib_brew_asset_project_approvers"
+            },
+            "params": {
+                "listTitle": "PCR Approvals",
+                "query": "ORDERBYDESCproj_u_project_code^ORDERBYDESCappr_sys_created_on"
+            }
+        },
+        "group": "top",
+        "order": 450,
+        "badge": {},
+        "presence": {},
+        "availability": {
+            "roles": [
+                "approver_user"
+            ]
+        },
+        "viewportInfo": {}
+    },
+    {
+        "id": "simplelist-pcr",
+        "label": {
+            "translatable": true,
+            "message": "My Requests"
+        },
+        "icon": "publish-outline",
+        "routeInfo": {
+            "route": "my-requests",
+            "fields": {},
+            "params": {}
+        },
+        "group": "top",
+        "order": 500,
+        "badge": {},
+        "presence": {},
+        "availability": {},
+        "viewportInfo": {}
+    },
+    {
+        "id": "dashboards",
+        "label": {
+            "translatable": true,
+            "message": "Dashboards"
+        },
+        "icon": "analytics-center-outline",
+        "routeInfo": {
+            "route": "dashboards",
+            "fields": {
+                "1yp": true
+            },
+            "params": {
+                "sysId": "83702c02c3d4b25013c9f5cf050131a0"
+            }
+        },
+        "group": "top",
+        "order": 600,
+        "badge": {},
+        "presence": {},
+        "availability": {},
+        "viewportInfo": {}
+    },
+    {
+        "id": "simplelist-approval",
+        "label": {
+            "translatable": true,
+            "message": "My Approvals"
+        },
+        "icon": "user-verify-outline",
+        "routeInfo": {
+            "route": "simplelist",
+            "fields": {
+                "table": "sysapproval_approver"
+            },
+            "params": {
+                "listTitle": "My approvals",
+                "fixedFilter": "approverDYNAMIC90d1921e5f510100a9ad2572f2b477fe^source_tableINpm_project,tsp1_project,tsp1_demand,dmn_demand,project_change_request",
+                "query": "state=requested"
+            }
+        },
+        "group": "top",
+        "order": 700,
+        "badge": {},
+        "presence": {},
+        "availability": {
+            "roles": [
+                "approver_user"
+            ]
+        },
+        "viewportInfo": {}
+    },
+    {
+        "id": "import-management-list",
+        "label": {
+            "translatable": true,
+            "message": "Import Management"
+        },
+        "icon": "clipboard-outline",
+        "routeInfo": {
+            "route": "import-management",
+            "fields": {
+            }
+        },
+        "group": "top",
+        "order": 800,
+        "badge": {},
+        "presence": {},
+        "availability": {
+            "roles": [
+                "x_anbib_brew_asset.import_management"
+            ]
+        },
+        "viewportInfo": {}
+    },
+    {
+        "id": "ritm-approvals",
+        "label": {
+            "translatable": true,
+            "message": "My Import Approvals"
+        },
+        "icon": "folder-open-circle-check-outline",
+        "routeInfo": {
+            "route": "ritm-approval",
+            "fields": {},
+            "params": {}
+        },
+        "group": "top",
+        "order": 810,
+        "badge": {},
+        "presence": {},
+        "availability": {
+            "roles": [
+                "approver_user"
+            ]
+        },
+        "viewportInfo": {}
+    },
+    {
+        "id": "mics-report",
+        "label": {
+            "translatable": true,
+            "message": "MICS"
+        },
+        "icon": "document-checklist-search-outline",
+        "routeInfo": {
+            "route": "mics-simple-list",
+            "fields": {
+                "table": "x_anbib_brew_asset_project_pcr"
+            },
+            "params": {
+                "listTitle": "MICS"
+            }
+        },
+        "group": "top",
+        "order": 850,
+        "badge": {},
+        "presence": {},
+        "availability": {
+            "roles": [
+                "business_stakeholder"
+            ]
+        },
+        "viewportInfo": {}
+    }
+]</value>
+    </sys_ux_page_property>
+    <sys_translated_text action="delete_multiple" query="documentkey=74070a513147ce1015f50a984feb33f6"/>
+</record_update>

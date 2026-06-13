@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_addon_event_mapping">
+    <sys_ux_addon_event_mapping action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <controller/>
+        <description/>
+        <name>Create new cost plan event mapping</name>
+        <parent_macroponent/>
+        <source_component/>
+        <source_da display_value="create-new-uxf">8ab66ad2c3b5da5013c9f5cf050131bd</source_da>
+        <source_element_id>list_related</source_element_id>
+        <sys_class_name>sys_ux_addon_event_mapping</sys_class_name>
+        <sys_created_by>Luiz.Carlos-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2025-06-17 20:01:15</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>5ae66488c392225413c9f5cf050131fb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Create new cost plan event mapping</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_ux_addon_event_mapping_5ae66488c392225413c9f5cf050131fb</sys_update_name>
+        <sys_updated_by>Luiz.Carlos-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2025-06-17 20:01:15</sys_updated_on>
+        <target_event display_value="Related List New Button Clicked">36523a9ec3351e5013c9f5cf05013148</target_event>
+        <target_payload_mapping>{
+    "container": {
+        "params": {
+            "binding": {
+                "address": [
+                    "params"
+                ]
+            },
+            "type": "EVENT_PAYLOAD_BINDING"
+        },
+        "sys_id": {
+            "binding": {
+                "address": [
+                    "sys_id"
+                ]
+            },
+            "type": "EVENT_PAYLOAD_BINDING"
+        },
+        "table": {
+            "binding": {
+                "address": [
+                    "table"
+                ]
+            },
+            "type": "EVENT_PAYLOAD_BINDING"
+        }
+    },
+    "type": "MAP_CONTAINER"
+}</target_payload_mapping>
+    </sys_ux_addon_event_mapping>
+</record_update>

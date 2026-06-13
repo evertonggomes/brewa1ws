@@ -1,0 +1,365 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_related sys_domain="global" table="tsp1_project" version="2" view="workspace_brew_assets_0">
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="Capex Project - Workspace Brew Assets 0" name="tsp1_project" related_list="NULL" sys_domain="global" view="f4070a511347ce102cfb53edd918fafd">b6b9595d2beffa104581fcabf291bf71</list_id>
+            <order_by/>
+            <position>0</position>
+            <related_list>cost_plan.task</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>BRAOO517016@ab-inbev.com</sys_created_by>
+            <sys_created_on>2026-03-09 20:25:21</sys_created_on>
+            <sys_id>fab9595d2beffa104581fcabf291bf73</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>BRAOO517016@ab-inbev.com</sys_updated_by>
+            <sys_updated_on>2026-03-09 20:25:21</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="Capex Project - Workspace Brew Assets 0" name="tsp1_project" related_list="NULL" sys_domain="global" view="f4070a511347ce102cfb53edd918fafd">b6b9595d2beffa104581fcabf291bf71</list_id>
+            <order_by/>
+            <position>1</position>
+            <related_list>tsp1_project_task.parent</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>BRAOO517016@ab-inbev.com</sys_created_by>
+            <sys_created_on>2026-03-09 20:25:21</sys_created_on>
+            <sys_id>b6b9d19d2beffa104581fcabf291bf1f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>BRAOO517016@ab-inbev.com</sys_updated_by>
+            <sys_updated_on>2026-03-09 20:25:21</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="Capex Project - Workspace Brew Assets 0" name="tsp1_project" related_list="NULL" sys_domain="global" view="f4070a511347ce102cfb53edd918fafd">b6b9595d2beffa104581fcabf291bf71</list_id>
+            <order_by/>
+            <position>2</position>
+            <related_list>REL:3ebb1e8fb75500101326c518ee11a9d0</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>BRAOO517016@ab-inbev.com</sys_created_by>
+            <sys_created_on>2026-03-09 20:25:21</sys_created_on>
+            <sys_id>3eb9d19d2beffa104581fcabf291bf1f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>BRAOO517016@ab-inbev.com</sys_updated_by>
+            <sys_updated_on>2026-03-09 20:25:21</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="Capex Project - Workspace Brew Assets 0" name="tsp1_project" related_list="NULL" sys_domain="global" view="f4070a511347ce102cfb53edd918fafd">b6b9595d2beffa104581fcabf291bf71</list_id>
+            <order_by/>
+            <position>3</position>
+            <related_list>tsp1_project.parent</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>BRAOO517016@ab-inbev.com</sys_created_by>
+            <sys_created_on>2026-03-09 20:25:21</sys_created_on>
+            <sys_id>b2b9d19d2beffa104581fcabf291bf20</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>BRAOO517016@ab-inbev.com</sys_updated_by>
+            <sys_updated_on>2026-03-09 20:25:21</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="Capex Project - Workspace Brew Assets 0" name="tsp1_project" related_list="NULL" sys_domain="global" view="f4070a511347ce102cfb53edd918fafd">b6b9595d2beffa104581fcabf291bf71</list_id>
+            <order_by/>
+            <position>4</position>
+            <related_list>rm_story.project</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>BRAOO517016@ab-inbev.com</sys_created_by>
+            <sys_created_on>2026-03-09 20:25:21</sys_created_on>
+            <sys_id>3ab9d19d2beffa104581fcabf291bf20</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>BRAOO517016@ab-inbev.com</sys_updated_by>
+            <sys_updated_on>2026-03-09 20:25:21</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="Capex Project - Workspace Brew Assets 0" name="tsp1_project" related_list="NULL" sys_domain="global" view="f4070a511347ce102cfb53edd918fafd">b6b9595d2beffa104581fcabf291bf71</list_id>
+            <order_by/>
+            <position>5</position>
+            <related_list>REL:830f4d71b78c33001326c518ee11a9b3</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>BRAOO517016@ab-inbev.com</sys_created_by>
+            <sys_created_on>2026-03-09 20:25:21</sys_created_on>
+            <sys_id>beb9d19d2beffa104581fcabf291bf20</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>BRAOO517016@ab-inbev.com</sys_updated_by>
+            <sys_updated_on>2026-03-09 20:25:21</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="Capex Project - Workspace Brew Assets 0" name="tsp1_project" related_list="NULL" sys_domain="global" view="f4070a511347ce102cfb53edd918fafd">b6b9595d2beffa104581fcabf291bf71</list_id>
+            <order_by/>
+            <position>6</position>
+            <related_list>dmn_requirement.parent</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>BRAOO517016@ab-inbev.com</sys_created_by>
+            <sys_created_on>2026-03-09 20:25:21</sys_created_on>
+            <sys_id>36b9d19d2beffa104581fcabf291bf21</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>BRAOO517016@ab-inbev.com</sys_updated_by>
+            <sys_updated_on>2026-03-09 20:25:21</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="Capex Project - Workspace Brew Assets 0" name="tsp1_project" related_list="NULL" sys_domain="global" view="f4070a511347ce102cfb53edd918fafd">b6b9595d2beffa104581fcabf291bf71</list_id>
+            <order_by/>
+            <position>7</position>
+            <related_list>REL:1fd44d3383b10100829b45338ef622f4</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>BRAOO517016@ab-inbev.com</sys_created_by>
+            <sys_created_on>2026-03-09 20:25:21</sys_created_on>
+            <sys_id>bab9d19d2beffa104581fcabf291bf21</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>BRAOO517016@ab-inbev.com</sys_updated_by>
+            <sys_updated_on>2026-03-09 20:25:21</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="Capex Project - Workspace Brew Assets 0" name="tsp1_project" related_list="NULL" sys_domain="global" view="f4070a511347ce102cfb53edd918fafd">b6b9595d2beffa104581fcabf291bf71</list_id>
+            <order_by/>
+            <position>8</position>
+            <related_list>REL:d2cb9c809f332200598a5bb0657fcf18</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>BRAOO517016@ab-inbev.com</sys_created_by>
+            <sys_created_on>2026-03-09 20:25:21</sys_created_on>
+            <sys_id>32b9d19d2beffa104581fcabf291bf22</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>BRAOO517016@ab-inbev.com</sys_updated_by>
+            <sys_updated_on>2026-03-09 20:25:21</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="Capex Project - Workspace Brew Assets 0" name="tsp1_project" related_list="NULL" sys_domain="global" view="f4070a511347ce102cfb53edd918fafd">b6b9595d2beffa104581fcabf291bf71</list_id>
+            <order_by/>
+            <position>9</position>
+            <related_list>REL:ee244c94537260104196ddeeff7b125d</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>BRAOO517016@ab-inbev.com</sys_created_by>
+            <sys_created_on>2026-03-09 20:25:21</sys_created_on>
+            <sys_id>b6b9d19d2beffa104581fcabf291bf22</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>BRAOO517016@ab-inbev.com</sys_updated_by>
+            <sys_updated_on>2026-03-09 20:25:21</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="Capex Project - Workspace Brew Assets 0" name="tsp1_project" related_list="NULL" sys_domain="global" view="f4070a511347ce102cfb53edd918fafd">b6b9595d2beffa104581fcabf291bf71</list_id>
+            <order_by/>
+            <position>10</position>
+            <related_list>project_funding.task</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>BRAOO517016@ab-inbev.com</sys_created_by>
+            <sys_created_on>2026-03-09 20:25:21</sys_created_on>
+            <sys_id>3eb9d19d2beffa104581fcabf291bf22</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>BRAOO517016@ab-inbev.com</sys_updated_by>
+            <sys_updated_on>2026-03-09 20:25:21</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="Capex Project - Workspace Brew Assets 0" name="tsp1_project" related_list="NULL" sys_domain="global" view="f4070a511347ce102cfb53edd918fafd">b6b9595d2beffa104581fcabf291bf71</list_id>
+            <order_by/>
+            <position>11</position>
+            <related_list>planned_task_baseline.top_task</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>BRAOO517016@ab-inbev.com</sys_created_by>
+            <sys_created_on>2026-03-09 20:25:21</sys_created_on>
+            <sys_id>b2b9d19d2beffa104581fcabf291bf23</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>BRAOO517016@ab-inbev.com</sys_updated_by>
+            <sys_updated_on>2026-03-09 20:25:21</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="Capex Project - Workspace Brew Assets 0" name="tsp1_project" related_list="NULL" sys_domain="global" view="f4070a511347ce102cfb53edd918fafd">b6b9595d2beffa104581fcabf291bf71</list_id>
+            <order_by/>
+            <position>12</position>
+            <related_list>tsp1_project_status.project</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>BRAOO517016@ab-inbev.com</sys_created_by>
+            <sys_created_on>2026-03-09 20:25:21</sys_created_on>
+            <sys_id>3ab9d19d2beffa104581fcabf291bf23</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>BRAOO517016@ab-inbev.com</sys_updated_by>
+            <sys_updated_on>2026-03-09 20:25:21</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="Capex Project - Workspace Brew Assets 0" name="tsp1_project" related_list="NULL" sys_domain="global" view="f4070a511347ce102cfb53edd918fafd">b6b9595d2beffa104581fcabf291bf71</list_id>
+            <order_by/>
+            <position>13</position>
+            <related_list>risk.task</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>BRAOO517016@ab-inbev.com</sys_created_by>
+            <sys_created_on>2026-03-09 20:25:21</sys_created_on>
+            <sys_id>beb9d19d2beffa104581fcabf291bf23</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>BRAOO517016@ab-inbev.com</sys_updated_by>
+            <sys_updated_on>2026-03-09 20:25:21</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="Capex Project - Workspace Brew Assets 0" name="tsp1_project" related_list="NULL" sys_domain="global" view="f4070a511347ce102cfb53edd918fafd">b6b9595d2beffa104581fcabf291bf71</list_id>
+            <order_by/>
+            <position>14</position>
+            <related_list>issue.parent</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>BRAOO517016@ab-inbev.com</sys_created_by>
+            <sys_created_on>2026-03-09 20:25:21</sys_created_on>
+            <sys_id>36b9d19d2beffa104581fcabf291bf24</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>BRAOO517016@ab-inbev.com</sys_updated_by>
+            <sys_updated_on>2026-03-09 20:25:21</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="Capex Project - Workspace Brew Assets 0" name="tsp1_project" related_list="NULL" sys_domain="global" view="f4070a511347ce102cfb53edd918fafd">b6b9595d2beffa104581fcabf291bf71</list_id>
+            <order_by/>
+            <position>15</position>
+            <related_list>dmn_decision.parent</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>BRAOO517016@ab-inbev.com</sys_created_by>
+            <sys_created_on>2026-03-09 20:25:21</sys_created_on>
+            <sys_id>bab9d19d2beffa104581fcabf291bf24</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>BRAOO517016@ab-inbev.com</sys_updated_by>
+            <sys_updated_on>2026-03-09 20:25:21</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="Capex Project - Workspace Brew Assets 0" name="tsp1_project" related_list="NULL" sys_domain="global" view="f4070a511347ce102cfb53edd918fafd">b6b9595d2beffa104581fcabf291bf71</list_id>
+            <order_by/>
+            <position>16</position>
+            <related_list>project_action.parent</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>BRAOO517016@ab-inbev.com</sys_created_by>
+            <sys_created_on>2026-03-09 20:25:21</sys_created_on>
+            <sys_id>32b9d19d2beffa104581fcabf291bf25</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>BRAOO517016@ab-inbev.com</sys_updated_by>
+            <sys_updated_on>2026-03-09 20:25:21</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="Capex Project - Workspace Brew Assets 0" name="tsp1_project" related_list="NULL" sys_domain="global" view="f4070a511347ce102cfb53edd918fafd">b6b9595d2beffa104581fcabf291bf71</list_id>
+            <order_by/>
+            <position>17</position>
+            <related_list>project_change_request.parent</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>BRAOO517016@ab-inbev.com</sys_created_by>
+            <sys_created_on>2026-03-09 20:25:21</sys_created_on>
+            <sys_id>b6b9d19d2beffa104581fcabf291bf25</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>BRAOO517016@ab-inbev.com</sys_updated_by>
+            <sys_updated_on>2026-03-09 20:25:21</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="Capex Project - Workspace Brew Assets 0" name="tsp1_project" related_list="NULL" sys_domain="global" view="f4070a511347ce102cfb53edd918fafd">b6b9595d2beffa104581fcabf291bf71</list_id>
+            <order_by/>
+            <position>18</position>
+            <related_list>time_card.top_task</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>BRAOO517016@ab-inbev.com</sys_created_by>
+            <sys_created_on>2026-03-09 20:25:21</sys_created_on>
+            <sys_id>3eb9d19d2beffa104581fcabf291bf25</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>BRAOO517016@ab-inbev.com</sys_updated_by>
+            <sys_updated_on>2026-03-09 20:25:21</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="Capex Project - Workspace Brew Assets 0" name="tsp1_project" related_list="NULL" sys_domain="global" view="f4070a511347ce102cfb53edd918fafd">b6b9595d2beffa104581fcabf291bf71</list_id>
+            <order_by/>
+            <position>19</position>
+            <related_list>fm_expense_line.task</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>BRAOO517016@ab-inbev.com</sys_created_by>
+            <sys_created_on>2026-03-09 20:25:21</sys_created_on>
+            <sys_id>b2b9d19d2beffa104581fcabf291bf26</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>BRAOO517016@ab-inbev.com</sys_updated_by>
+            <sys_updated_on>2026-03-09 20:25:21</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="Capex Project - Workspace Brew Assets 0" name="tsp1_project" related_list="NULL" sys_domain="global" view="f4070a511347ce102cfb53edd918fafd">b6b9595d2beffa104581fcabf291bf71</list_id>
+            <order_by/>
+            <position>20</position>
+            <related_list>pm_m2m_project_stakeholder.project</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>BRAOO517016@ab-inbev.com</sys_created_by>
+            <sys_created_on>2026-03-09 20:25:21</sys_created_on>
+            <sys_id>3ab9d19d2beffa104581fcabf291bf26</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>BRAOO517016@ab-inbev.com</sys_updated_by>
+            <sys_updated_on>2026-03-09 20:25:21</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="Capex Project - Workspace Brew Assets 0" name="tsp1_project" related_list="NULL" sys_domain="global" view="f4070a511347ce102cfb53edd918fafd">b6b9595d2beffa104581fcabf291bf71</list_id>
+            <order_by/>
+            <position>21</position>
+            <related_list>sn_plng_att_core_resource_assignment.task</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>BRAOO517016@ab-inbev.com</sys_created_by>
+            <sys_created_on>2026-03-09 20:25:21</sys_created_on>
+            <sys_id>beb9d19d2beffa104581fcabf291bf26</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>BRAOO517016@ab-inbev.com</sys_updated_by>
+            <sys_updated_on>2026-03-09 20:25:21</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="Capex Project - Workspace Brew Assets 0" name="tsp1_project" related_list="NULL" sys_domain="global" view="f4070a511347ce102cfb53edd918fafd">b6b9595d2beffa104581fcabf291bf71</list_id>
+            <order_by/>
+            <position>22</position>
+            <related_list>x_anbib_brew_asset_investment_order.parent</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>BRAOO517016@ab-inbev.com</sys_created_by>
+            <sys_created_on>2026-03-09 20:25:21</sys_created_on>
+            <sys_id>36b9d19d2beffa104581fcabf291bf27</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>BRAOO517016@ab-inbev.com</sys_updated_by>
+            <sys_updated_on>2026-03-09 20:25:21</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="Capex Project - Workspace Brew Assets 0" name="tsp1_project" related_list="NULL" sys_domain="global" view="f4070a511347ce102cfb53edd918fafd">b6b9595d2beffa104581fcabf291bf71</list_id>
+            <order_by/>
+            <position>23</position>
+            <related_list>x_anbib_brew_asset_investment_order.universal_request</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>BRAOO517016@ab-inbev.com</sys_created_by>
+            <sys_created_on>2026-03-09 20:25:21</sys_created_on>
+            <sys_id>bab9d19d2beffa104581fcabf291bf27</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>BRAOO517016@ab-inbev.com</sys_updated_by>
+            <sys_updated_on>2026-03-09 20:25:21</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list action="INSERT_OR_UPDATE">
+            <calculated_name>Capex Project - Workspace Brew Assets 0</calculated_name>
+            <filter/>
+            <name>tsp1_project</name>
+            <order_by/>
+            <position/>
+            <related_list/>
+            <sys_class_name>sys_ui_related_list</sys_class_name>
+            <sys_created_by>BRAOO517016@ab-inbev.com</sys_created_by>
+            <sys_created_on>2026-03-09 20:25:21</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>b6b9595d2beffa104581fcabf291bf71</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Capex Project - Workspace Brew Assets 0</sys_name>
+            <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+            <sys_update_name>sys_ui_related_tsp1_project_workspace_brew_assets_0</sys_update_name>
+            <sys_updated_by>BRAOO517016@ab-inbev.com</sys_updated_by>
+            <sys_updated_on>2026-03-09 20:25:21</sys_updated_on>
+            <sys_user/>
+            <view display_value="Workspace Brew Assets 0" name="workspace_brew_assets_0">f4070a511347ce102cfb53edd918fafd</view>
+            <view_name/>
+        </sys_ui_related_list>
+    </sys_ui_related>
+</record_update>

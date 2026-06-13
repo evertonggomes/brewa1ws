@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_client_script">
+    <sys_ux_client_script action="INSERT_OR_UPDATE">
+        <controller_preset/>
+        <includes/>
+        <macroponent display_value="1 Year Plan Record">5151f8eb971f4a1082bffaa6f053af31</macroponent>
+        <name>Hide Attachment Tab for Deliverables</name>
+        <preset/>
+        <required_translations>[
+    
+]</required_translations>
+        <script><![CDATA[/**
+* @param {params} params
+* @param {api} params.api
+* @param {any} params.event
+* @param {any} params.imports
+* @param {ApiHelpers} params.helpers
+*/
+function handler({api, event, helpers, imports}) {
+    const indexSelectedTab = Number(api.context.props.selectedTabIndex);
+    const tabTable = api.data.record.relatedLists[indexSelectedTab - 1].table;
+
+    const isDeliverableTable = tabTable == "x_anbib_brew_asset_project_deliverables";
+
+    api.setState("hideAttachmentTab", isDeliverableTable);
+}]]></script>
+        <script_api_version>2.0.0</script_api_version>
+        <sys_class_name>sys_ux_client_script</sys_class_name>
+        <sys_created_by>Pedro.Terencio-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2025-01-22 21:44:52</sys_created_on>
+        <sys_id>f374054997d75e1082bffaa6f053af06</sys_id>
+        <sys_mod_count>11</sys_mod_count>
+        <sys_name>Hide Attachment Tab for Deliverables</sys_name>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_ux_client_script_f374054997d75e1082bffaa6f053af06</sys_update_name>
+        <sys_updated_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2025-02-25 16:33:09</sys_updated_on>
+        <target>macroponent</target>
+        <type>default</type>
+    </sys_ux_client_script>
+</record_update>

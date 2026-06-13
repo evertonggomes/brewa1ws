@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_event">
+    <sys_ux_event action="INSERT_OR_UPDATE">
+        <description/>
+        <event_name>CONTENT_UPDATED_RELAY_814f97df977c7ad082bffaa6f053afd3</event_name>
+        <explicit_api_name/>
+        <interfaces/>
+        <label>Content updated relay</label>
+        <props>[
+    {
+        "fieldType": "json",
+        "label": "Optional parameters",
+        "name": "params",
+        "valueType": "string"
+    }
+]</props>
+        <required_translations>[ {
+  "message" : "Optional parameters",
+  "comment" : ""
+} ]</required_translations>
+        <schema_version>1.0.0</schema_version>
+        <sys_class_name>sys_ux_event</sys_class_name>
+        <sys_created_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2025-10-30 18:23:57</sys_created_on>
+        <sys_id>c14f1bdf977c7ad082bffaa6f053af1c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Content updated relay</sys_name>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_ux_event_c14f1bdf977c7ad082bffaa6f053af1c</sys_update_name>
+        <sys_updated_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2025-10-30 18:23:57</sys_updated_on>
+    </sys_ux_event>
+</record_update>

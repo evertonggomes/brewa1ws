@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_form_action">
+    <sys_ux_form_action action="INSERT_OR_UPDATE">
+        <action_type>declarative_action</action_type>
+        <active>true</active>
+        <declarative_action display_value="da_to_project_management">4570624c97f492d082bffaa6f053af24</declarative_action>
+        <description/>
+        <name>Go to Project Management</name>
+        <specificity>40</specificity>
+        <sys_class_name>sys_ux_form_action</sys_class_name>
+        <sys_created_by>Pedro.Coletta-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2024-09-17 19:07:29</sys_created_on>
+        <sys_id>2090ee4c97f492d082bffaa6f053af77</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Go to Project Management</sys_name>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_ux_form_action_2090ee4c97f492d082bffaa6f053af77</sys_update_name>
+        <sys_updated_by>Pedro.Coletta-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2024-09-17 19:07:29</sys_updated_on>
+        <table>tsp1_project</table>
+        <ui_action/>
+    </sys_ux_form_action>
+</record_update>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_declarative_action_payload_mapping">
+    <sys_declarative_action_payload_mapping action="INSERT_OR_UPDATE">
+        <action_payload_definition display_value="BREW_PAYLOAD#OPEN_PROJECT">16a78666c3055e1013c9f5cf0501312a</action_payload_definition>
+        <label>BREW_PAYLOAD#OPEN_PROJECT Form</label>
+        <model display_value="Form">360935e9534723003eddddeeff7b127d</model>
+        <payload_map>sysId=^table=^EQ</payload_map>
+        <required_translations/>
+        <sys_class_name>sys_declarative_action_payload_mapping</sys_class_name>
+        <sys_created_by>Marcos.Michalski-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2024-10-07 21:59:29</sys_created_on>
+        <sys_id>0fb70e26c3055e1013c9f5cf0501315c</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>BREW_PAYLOAD#OPEN_PROJECT Form</sys_name>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_declarative_action_payload_mapping_0fb70e26c3055e1013c9f5cf0501315c</sys_update_name>
+        <sys_updated_by>Marcos.Michalski-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2024-10-07 22:04:50</sys_updated_on>
+    </sys_declarative_action_payload_mapping>
+</record_update>

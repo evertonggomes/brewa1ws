@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_applicability">
+    <sys_ux_applicability action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <api_name>x_anbib_brew_works.Engineering Audiences</api_name>
+        <description>Roles for Engineering</description>
+        <name>Engineering Audiences</name>
+        <role_names/>
+        <roles name="Engineering - PMO">a47557d6c3678a1013c9f5cf0501314d,377b1ccb9743469082bffaa6f053aff9,01db904f9743469082bffaa6f053af51,be5a58c79743469082bffaa6f053af39,ce2fcbd6c3e38a1013c9f5cf050131d9</roles>
+        <sys_class_name>sys_ux_applicability</sys_class_name>
+        <sys_created_by>Pedro.Terencio-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2024-09-02 14:08:10</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>bdfbccd7c394d25413c9f5cf0501314d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Engineering Audiences</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_ux_applicability_bdfbccd7c394d25413c9f5cf0501314d</sys_update_name>
+        <sys_updated_by>Pedro.Terencio-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2024-09-02 14:08:10</sys_updated_on>
+    </sys_ux_applicability>
+</record_update>

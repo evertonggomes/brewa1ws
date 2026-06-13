@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_uib_screen_test_values">
+    <sys_uib_screen_test_values action="INSERT_OR_UPDATE">
+        <macroponent_config>{
+    "1a3364d2439d211017b739603ab8f23e": {},
+    "5865e308432021105571609dc7b8f23b": {}
+}</macroponent_config>
+        <screen display_value="1YP Hub">9e6da77dc317865013c9f5cf05013178</screen>
+        <sys_class_name>sys_uib_screen_test_values</sys_class_name>
+        <sys_created_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2024-07-10 21:38:22</sys_created_on>
+        <sys_id>5a6da77dc317865013c9f5cf05013189</sys_id>
+        <sys_mod_count>13</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_uib_screen_test_values_5a6da77dc317865013c9f5cf05013189</sys_update_name>
+        <sys_updated_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2024-07-19 13:35:09</sys_updated_on>
+    </sys_uib_screen_test_values>
+</record_update>

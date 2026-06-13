@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_data_broker_transform">
+    <sys_ux_data_broker_transform action="INSERT_OR_UPDATE">
+        <acl_failure_result/>
+        <api_name>x_anbib_brew_works.Update BC Approval Register - Brew Assets Workspace</api_name>
+        <batch_exclude>false</batch_exclude>
+        <description/>
+        <mutates_server_data>false</mutates_server_data>
+        <name>Update BC Approval Register - Brew Assets Workspace</name>
+        <output_schema/>
+        <private>false</private>
+        <props>[&#13;
+    {&#13;
+        "name": "registerID",&#13;
+        "label": "Register ID",&#13;
+        "description": "",&#13;
+        "readOnly": false,&#13;
+        "fieldType": "string",&#13;
+        "mandatory": true,&#13;
+        "defaultValue": ""&#13;
+    }&#13;
+]</props>
+        <required_translations>[ {
+  "message" : "Register ID",
+  "comment" : ""
+} ]</required_translations>
+        <schema_version>1.0.0</schema_version>
+        <script><![CDATA[function updateRegister(input){
+	var register = input.registerID;
+	
+	var grTD = new GlideRecord('tsp1_project');
+	grTD.addQuery('sys_id', register);
+	grTD.addEncodedQuery('u_business_case_statusINready_for_approval,rejected_by_zone,rejected_by_global^ORu_project_status=execution');
+	grTD.query();
+	if (grTD.next()){
+		grTD.setValue('u_business_case_status','approval_process');
+		grTD.update();
+	}
+	return true;
+}]]></script>
+        <sys_class_name>sys_ux_data_broker_transform</sys_class_name>
+        <sys_created_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2024-07-29 16:21:33</sys_created_on>
+        <sys_id>7e2a904497b3ce5082bffaa6f053afe0</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_name>Update BC Approval Register - Brew Assets Workspace</sys_name>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_ux_data_broker_transform_7e2a904497b3ce5082bffaa6f053afe0</sys_update_name>
+        <sys_updated_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2024-10-08 12:58:58</sys_updated_on>
+    </sys_ux_data_broker_transform>
+</record_update>

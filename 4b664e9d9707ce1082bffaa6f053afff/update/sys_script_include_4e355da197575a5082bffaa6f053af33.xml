@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <active>true</active>
+        <api_name>x_anbib_brew_works.BrewAssetsStepperPersistence</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description>Glide Records for Project Stepper in Brew Assets Workspace.</description>
+        <mobile_callable>false</mobile_callable>
+        <name>BrewAssetsStepperPersistence</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var BrewAssetsStepperPersistence = Class.create();
+BrewAssetsStepperPersistence.prototype = {
+    initialize: function(projectID) {
+		this.PROJECT = this.getProjectRecord(projectID);
+		this.CONFIG = {
+			PHASES : {
+				"conceptualization" :	{
+											currentStep : "step1",
+											configStepper : [
+												{ id: "step1", type: "stage", label: "Conceptualization", progress: "partial", disabled: false },
+												{ id: "separator1", type: "separator", label: "Scoping Gate", progress: "none", disabled: true },
+												{ id: "step2", type: "stage", label: "Scoping and Funding", progress: "none", disabled: true },
+												{ id: "separator2", type: "separator", label: "RIA Approved", progress: "none", disabled: true },
+												{ id: "step3", type: "stage", label: "Sourcing and Detailed Engineering", progress: "none", disabled: true },
+												{ id: "separator3", type: "separator", label: "Construction Gate", progress: "none", disabled: true },
+												{ id: "step4", type: "stage", label: "Construction", progress: "none", disabled: true },
+												{ id: "separator4", type: "separator", label: "Startup Gate", progress: "none", disabled: true },
+												{ id: "step5", type: "stage", label: "Startup and SAT", progress: "none", disabled: true },
+												{ id: "separator5", type: "separator", label: "Handover to Operation Gate", progress: "none", disabled: true },
+												{ id: "step6", type: "stage", label: "Nursing Backlog, Final Acceptance", progress: "none", disabled: true },
+												{ id: "separator6", type: "separator", label: "Close out", progress: "none", disabled: true },											
+											]
+										},
+				"funding" :				{
+											currentStep : "step2",
+											configStepper : [
+												{ id: "step1", type: "stage", label: "Conceptualization", progress: "done", disabled: false },
+												{ id: "separator1", type: "separator", label: "Scoping Gate", progress: "done", disabled: false },
+												{ id: "step2", type: "stage", label: "Scoping and Funding", progress: "partial", disabled: false },
+												{ id: "separator2", type: "separator", label: "RIA Approved", progress: "none", disabled: true },
+												{ id: "step3", type: "stage", label: "Sourcing and Detailed Engineering", progress: "none", disabled: true },
+												{ id: "separator3", type: "separator", label: "Construction Gate", progress: "none", disabled: true },
+												{ id: "step4", type: "stage", label: "Construction", progress: "none", disabled: true },
+												{ id: "separator4", type: "separator", label: "Startup Gate", progress: "none", disabled: true },
+												{ id: "step5", type: "stage", label: "Startup and SAT", progress: "none", disabled: true },
+												{ id: "separator5", type: "separator", label: "Handover to Operation Gate", progress: "none", disabled: true },
+												{ id: "step6", type: "stage", label: "Nursing Backlog, Final Acceptance", progress: "none", disabled: true },
+												{ id: "separator6", type: "separator", label: "Close out", progress: "none", disabled: true },											
+											]
+										},
+				"sourcing_detailed_engineering" :
+										{
+											currentStep : "step3",
+											configStepper : [
+												{ id: "step1", type: "stage", label: "Conceptualization", progress: "done", disabled: false },
+												{ id: "separator1", type: "separator", label: "Scoping Gate", progress: "done", disabled: false },
+												{ id: "step2", type: "stage", label: "Scoping and Funding", progress: "done", disabled: false },
+												{ id: "separator2", type: "separator", label: "RIA Approved", progress: "done", disabled: false },
+												{ id: "step3", type: "stage", label: "Sourcing and Detailed Engineering", progress: "partial", disabled: false },
+												{ id: "separator3", type: "separator", label: "Construction Gate", progress: "none", disabled: true },
+												{ id: "step4", type: "stage", label: "Construction", progress: "none", disabled: true },
+												{ id: "separator4", type: "separator", label: "Startup Gate", progress: "none", disabled: true },
+												{ id: "step5", type: "stage", label: "Startup and SAT", progress: "none", disabled: true },
+												{ id: "separator5", type: "separator", label: "Handover to Operation Gate", progress: "none", disabled: true },
+												{ id: "step6", type: "stage", label: "Nursing Backlog, Final Acceptance", progress: "none", disabled: true },
+												{ id: "separator6", type: "separator", label: "Close out", progress: "none", disabled: true },											
+											]
+										},
+				"construction" :		{
+											currentStep : "step4",
+											configStepper : [
+												{ id: "step1", type: "stage", label: "Conceptualization", progress: "done", disabled: false },
+												{ id: "separator1", type: "separator", label: "Scoping Gate", progress: "done", disabled: false },
+												{ id: "step2", type: "stage", label: "Scoping and Funding", progress: "done", disabled: false },
+												{ id: "separator2", type: "separator", label: "RIA Approved", progress: "done", disabled: false },
+												{ id: "step3", type: "stage", label: "Sourcing and Detailed Engineering", progress: "done", disabled: false },
+												{ id: "separator3", type: "separator", label: "Construction Gate", progress: "done", disabled: false },
+												{ id: "step4", type: "stage", label: "Construction", progress: "partial", disabled: false },
+												{ id: "separator4", type: "separator", label: "Startup Gate", progress: "none", disabled: true },
+												{ id: "step5", type: "stage", label: "Startup and SAT", progress: "none", disabled: true },
+												{ id: "separator5", type: "separator", label: "Handover to Operation Gate", progress: "none", disabled: true },
+												{ id: "step6", type: "stage", label: "Nursing Backlog, Final Acceptance", progress: "none", disabled: true },
+												{ id: "separator6", type: "separator", label: "Close out", progress: "none", disabled: true },											
+											]
+										},
+				"startup_sat" :			{
+											currentStep : "step5",
+											configStepper : [
+												{ id: "step1", type: "stage", label: "Conceptualization", progress: "done", disabled: false },
+												{ id: "separator1", type: "separator", label: "Scoping Gate", progress: "done", disabled: false },
+												{ id: "step2", type: "stage", label: "Scoping and Funding", progress: "done", disabled: false },
+												{ id: "separator2", type: "separator", label: "RIA Approved", progress: "done", disabled: false },
+												{ id: "step3", type: "stage", label: "Sourcing and Detailed Engineering", progress: "done", disabled: false },
+												{ id: "separator3", type: "separator", label: "Construction Gate", progress: "done", disabled: false },
+												{ id: "step4", type: "stage", label: "Construction", progress: "done", disabled: false },
+												{ id: "separator4", type: "separator", label: "Startup Gate", progress: "done", disabled: false },
+												{ id: "step5", type: "stage", label: "Startup and SAT", progress: "partial", disabled: false },
+												{ id: "separator5", type: "separator", label: "Handover to Operation Gate", progress: "none", disabled: true },
+												{ id: "step6", type: "stage", label: "Nursing Backlog, Final Acceptance", progress: "none", disabled: true },
+												{ id: "separator6", type: "separator", label: "Close out", progress: "none", disabled: true },											
+											]
+										},
+				"final_acpt" :			{
+											currentStep : "step6",
+											configStepper : [
+												{ id: "step1", type: "stage", label: "Conceptualization", progress: "done", disabled: false },
+												{ id: "separator1", type: "separator", label: "Scoping Gate", progress: "done", disabled: false },
+												{ id: "step2", type: "stage", label: "Scoping and Funding", progress: "done", disabled: false },
+												{ id: "separator2", type: "separator", label: "RIA Approved", progress: "done", disabled: false },
+												{ id: "step3", type: "stage", label: "Sourcing and Detailed Engineering", progress: "done", disabled: false },
+												{ id: "separator3", type: "separator", label: "Construction Gate", progress: "done", disabled: false },
+												{ id: "step4", type: "stage", label: "Construction", progress: "done", disabled: false },
+												{ id: "separator4", type: "separator", label: "Startup Gate", progress: "done", disabled: false },
+												{ id: "step5", type: "stage", label: "Startup and SAT", progress: "done", disabled: false },
+												{ id: "separator5", type: "separator", label: "Handover to Operation Gate", progress: "done", disabled: false },
+												{ id: "step6", type: "stage", label: "Nursing Backlog, Final Acceptance", progress: "partial", disabled: false },
+												{ id: "separator6", type: "separator", label: "Close out", progress: "none", disabled: true },											
+											]
+										},	
+				"close_out" :			{
+											currentStep : "",
+											configStepper : [
+												{ id: "step1", type: "stage", label: "Conceptualization", progress: "done", disabled: false },
+												{ id: "separator1", type: "separator", label: "Scoping Gate", progress: "done", disabled: false },
+												{ id: "step2", type: "stage", label: "Scoping and Funding", progress: "done", disabled: false },
+												{ id: "separator2", type: "separator", label: "RIA Approved", progress: "done", disabled: false },
+												{ id: "step3", type: "stage", label: "Sourcing and Detailed Engineering", progress: "done", disabled: false },
+												{ id: "separator3", type: "separator", label: "Construction Gate", progress: "done", disabled: false },
+												{ id: "step4", type: "stage", label: "Construction", progress: "done", disabled: false },
+												{ id: "separator4", type: "separator", label: "Startup Gate", progress: "done", disabled: false },
+												{ id: "step5", type: "stage", label: "Startup and SAT", progress: "done", disabled: false },
+												{ id: "separator5", type: "separator", label: "Handover to Operation Gate", progress: "done", disabled: false },
+												{ id: "step6", type: "stage", label: "Nursing Backlog, Final Acceptance", progress: "done", disabled: false },
+												{ id: "separator6", type: "separator", label: "Close out", progress: "done", disabled: false },											
+											]
+										}							
+			}
+		};
+
+    },
+
+	getStepperConfig: function() {
+		if (!this.PROJECT)
+			return "";
+
+		const projectPhase = this.PROJECT.phase.toString();
+		const stepperConfig = this.CONFIG.PHASES[projectPhase];
+
+		return stepperConfig;
+	},
+
+	getProjectRecord: function(projectID) {
+		if (!projectID)
+			return "";
+	
+		const gaProject = new GlideAggregate("tsp1_project");
+		gaProject.addQuery("sys_id", projectID);
+		gaProject.query();
+
+		return gaProject.next() ? gaProject : "";
+	},
+
+    type: 'BrewAssetsStepperPersistence'
+};]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2025-01-24 12:07:37</sys_created_on>
+        <sys_id>4e355da197575a5082bffaa6f053af33</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>BrewAssetsStepperPersistence</sys_name>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_script_include_4e355da197575a5082bffaa6f053af33</sys_update_name>
+        <sys_updated_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2025-02-07 13:13:13</sys_updated_on>
+    </sys_script_include>
+</record_update>

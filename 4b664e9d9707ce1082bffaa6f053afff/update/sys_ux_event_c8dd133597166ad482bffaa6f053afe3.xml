@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_event">
+    <sys_ux_event action="INSERT_OR_UPDATE">
+        <description/>
+        <event_name>EVENT#OPEN_CREATE_FASTPCR</event_name>
+        <explicit_api_name/>
+        <interfaces/>
+        <label>EVENT#OPEN_CREATE_FASTPCR</label>
+        <props>[]</props>
+        <required_translations>[ ]</required_translations>
+        <schema_version>1.0.0</schema_version>
+        <sys_class_name>sys_ux_event</sys_class_name>
+        <sys_created_by>Harrison.Pinchieri-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2025-06-23 20:08:13</sys_created_on>
+        <sys_id>c8dd133597166ad482bffaa6f053afe3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>EVENT#OPEN_CREATE_FASTPCR</sys_name>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_ux_event_c8dd133597166ad482bffaa6f053afe3</sys_update_name>
+        <sys_updated_by>Harrison.Pinchieri-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2025-06-23 20:08:13</sys_updated_on>
+    </sys_ux_event>
+</record_update>

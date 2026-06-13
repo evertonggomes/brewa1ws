@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_data_broker_transform">
+    <sys_ux_data_broker_transform action="INSERT_OR_UPDATE">
+        <acl_failure_result/>
+        <api_name>x_anbib_brew_works.Submit Selected Items 1YP </api_name>
+        <batch_exclude>false</batch_exclude>
+        <description/>
+        <mutates_server_data>false</mutates_server_data>
+        <name>Submit Selected Items 1YP </name>
+        <output_schema/>
+        <private>false</private>
+        <props>[&#13;
+    {&#13;
+        "name": "selectedItems",&#13;
+        "label": "Selected Items",&#13;
+        "description": "",&#13;
+        "readOnly": false,&#13;
+        "fieldType": "string",&#13;
+        "mandatory": true,&#13;
+        "defaultValue": ""&#13;
+    }&#13;
+]</props>
+        <required_translations>[ {
+  "message" : "Selected Items",
+  "comment" : ""
+} ]</required_translations>
+        <schema_version>1.0.0</schema_version>
+        <script><![CDATA[function updateItems(input){
+	var items = input.selectedItems.length > 0 ? JSON.parse(input.selectedItems) : [];
+	var msgs = "";
+	var currentRound = "";
+	var user = gs.getUserID();
+
+	var grRound = new GlideRecord('x_anbib_brew_asset_round');
+	grRound.addEncodedQuery('stage=submission');
+	grRound.query();
+	if(grRound.next()){
+		currentRound = grRound.getValue('year');
+	}
+
+	if(currentRound != ""){
+		items.forEach(function(item){
+
+			var grConsult = new GlideRecord('tsp1_project');
+			if(grConsult.get(item)){
+				var missingFields = [];
+
+				var fieldsToCheck = {
+					short_description: 'Project Name',
+					project_manager: 'Project Manager',
+					u_user_template_complete: 'Template Completed By',
+					u_abi_zone: 'Zone',
+					u_benefits_start_date: 'Benefits Start Date',
+					u_business_stream: 'Business Stream',
+					u_cap_spend_start_year: 'Capex Execution Year',
+					u_carryover: 'Carryover',
+					u_category: 'Category',
+					u_abi_country: 'Country',
+					u_expec_cap_date: 'Expected Capitalization Date',
+					u_global_initiative: 'Global Initiative',
+					u_cap_initial_spend_date: 'Initial Capex Spend Date',
+					u_pl_line: 'P&L Line',
+					u_abi_package: 'Package Name',
+					u_planned_golive: 'Planned GoLive',
+					u_primary_type: 'Primary Type of Asset',
+					u_abi_subpackage: 'Subpackage',
+					u_vop_mapping: 'VOP Mapping',
+					u_engineering_project: 'ZBS Involved',
+					project_currency: 'Local Currency (LC)',
+					u_spend_before_fiscal_year_lc: 'Spend Before Fiscal Year (LC)',
+					u_spend_during_fiscal_year_lc: 'Spend During Fiscal Year (LC)',
+					u_spend_after_fiscal_year_lc: 'Spend After Fiscal Year (LC)'
+				};
+
+				for (var field in fieldsToCheck) {
+					var value = grConsult.getValue(field);
+					if (!value || value === "0") {
+						missingFields.push(fieldsToCheck[field]);
+					}
+				}
+
+				if (missingFields.length > 0) {
+					msgs = msgs + "<p><strong>"+ grConsult.getValue('u_project_code') + ": Are the mandatory fields filled?</strong><br>" + missingFields.join(', ') + "</p>";
+				}
+
+				if(grConsult.getValue('u_project_status') == 'open' && grConsult.getValue('u_cap_spend_start_year') == currentRound && missingFields.length == 0){
+					msgs = msgs + "<p><strong>"+ grConsult.getValue('u_project_code') +":</strong> Submitted</p>";
+					grConsult.setValue('u_project_status','1yp_pending');
+					grConsult.setValue('u_1yp','yes');
+					grConsult.setValue('u_yp_stage','submission');
+					grConsult.update();
+					return msgs;
+				}
+				
+				if(grConsult.getValue('u_project_status') != 'open'){
+					msgs = msgs + "<p><strong>"+ grConsult.getValue('u_project_code') +":</strong> The project Status is unable to be submitted to 1YP</p>";
+					
+				}
+
+				if(grConsult.getValue('u_cap_spend_start_year') != currentRound){
+					msgs = msgs + "<p><strong>"+ grConsult.getValue('u_project_code') +":</strong> Project submission to 1YP is outside the round period of current Fiscal Year</p>";
+				}
+
+				
+			}
+			
+		});	
+	}else{
+		msgs = msgs + "<p> Project submission to 1YP is outside the round period</p>";
+	}
+
+	return msgs;
+	
+}]]></script>
+        <sys_class_name>sys_ux_data_broker_transform</sys_class_name>
+        <sys_created_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2024-10-03 03:48:59</sys_created_on>
+        <sys_id>6b57a181970d565882bffaa6f053afa3</sys_id>
+        <sys_mod_count>53</sys_mod_count>
+        <sys_name>Submit Selected Items 1YP </sys_name>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_ux_data_broker_transform_6b57a181970d565882bffaa6f053afa3</sys_update_name>
+        <sys_updated_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2025-07-01 18:25:17</sys_updated_on>
+    </sys_ux_data_broker_transform>
+</record_update>

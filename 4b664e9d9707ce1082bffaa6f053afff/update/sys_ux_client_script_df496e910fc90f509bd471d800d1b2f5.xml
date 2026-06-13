@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_client_script">
+    <sys_ux_client_script action="INSERT_OR_UPDATE">
+        <controller_preset/>
+        <includes/>
+        <macroponent display_value="Default">bf584b720f704b909bd471d800d1b261</macroponent>
+        <name>rich_text_1/now_default/html</name>
+        <preset/>
+        <required_translations>[]</required_translations>
+        <script><![CDATA[/**
+  * @param {params} params
+  * @param {api} params.api
+  * @param {TransformApiHelpers} params.helpers
+  */
+function evaluateProperty({api, helpers}) {
+  return `
+    <div style="display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding: 0px; gap: 12px; width: 100%; flex: none; order: 1; align-self: stretch; flex-grow: 1;">
+      <div style="display: flex; flex-direction: column; align-items: flex-start; padding: 0px; gap: 4px; width: 100%; flex: none; order: 0; align-self: stretch; flex-grow: 0;">
+        <span style="font-family: 'Cabin', sans-serif; font-style: normal; font-weight: 700; font-size: 32px; line-height: 39px; color: #0E0E0E; white-space: nowrap; flex: none; order: 0; flex-grow: 0;">1YP Submission</span>
+        <span style="width: 100%; height: 24px; font-family: 'IBM Plex Sans', sans-serif; font-style: normal; font-weight: 400; font-size: 16px; line-height: 150%; color: #292929; flex: none; order: 1; align-self: stretch; flex-grow: 0;">Select and submit your projects to the current 1YP round.</span>
+      </div>
+    </div>
+  `;
+}]]></script>
+        <script_api_version>2.0.0</script_api_version>
+        <sys_class_name>sys_ux_client_script</sys_class_name>
+        <sys_created_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2026-05-23 15:55:51</sys_created_on>
+        <sys_id>df496e910fc90f509bd471d800d1b2f5</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>rich_text_1/now_default/html</sys_name>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_ux_client_script_df496e910fc90f509bd471d800d1b2f5</sys_update_name>
+        <sys_updated_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2026-05-23 15:58:09</sys_updated_on>
+        <target>macroponent</target>
+        <type>transform</type>
+    </sys_ux_client_script>
+</record_update>

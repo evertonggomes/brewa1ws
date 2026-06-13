@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_list parent="" relationship="" sys_domain="global" table="project_change_request" version="2" view="workspace_brew_assets">
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>number</element>
+            <list_id display_value="project_change_request" element="NULL" name="project_change_request" parent="NULL" relationship="NULL" sys_domain="global" view="1c930df1c3e8d61013c9f5cf0501315e">64697d3197d3a25082bffaa6f053afd2</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>0</position>
+            <sum>false</sum>
+            <sys_created_by>BRAOO023959@ab-inbev.com</sys_created_by>
+            <sys_created_on>2025-08-12 05:33:45</sys_created_on>
+            <sys_id>ac697d3197d3a25082bffaa6f053afd3</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>BRAOO023959@ab-inbev.com</sys_updated_by>
+            <sys_updated_on>2025-08-12 05:33:45</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>short_description</element>
+            <list_id display_value="project_change_request" element="NULL" name="project_change_request" parent="NULL" relationship="NULL" sys_domain="global" view="1c930df1c3e8d61013c9f5cf0501315e">64697d3197d3a25082bffaa6f053afd2</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>1</position>
+            <sum>false</sum>
+            <sys_created_by>BRAOO023959@ab-inbev.com</sys_created_by>
+            <sys_created_on>2025-08-12 05:33:45</sys_created_on>
+            <sys_id>a0697d3197d3a25082bffaa6f053afd4</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>BRAOO023959@ab-inbev.com</sys_updated_by>
+            <sys_updated_on>2025-08-12 05:33:45</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>category</element>
+            <list_id display_value="project_change_request" element="NULL" name="project_change_request" parent="NULL" relationship="NULL" sys_domain="global" view="1c930df1c3e8d61013c9f5cf0501315e">64697d3197d3a25082bffaa6f053afd2</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>2</position>
+            <sum>false</sum>
+            <sys_created_by>BRAOO023959@ab-inbev.com</sys_created_by>
+            <sys_created_on>2025-08-12 05:33:45</sys_created_on>
+            <sys_id>a4697d3197d3a25082bffaa6f053afd4</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>BRAOO023959@ab-inbev.com</sys_updated_by>
+            <sys_updated_on>2025-08-12 05:33:45</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>impact</element>
+            <list_id display_value="project_change_request" element="NULL" name="project_change_request" parent="NULL" relationship="NULL" sys_domain="global" view="1c930df1c3e8d61013c9f5cf0501315e">64697d3197d3a25082bffaa6f053afd2</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>3</position>
+            <sum>false</sum>
+            <sys_created_by>BRAOO023959@ab-inbev.com</sys_created_by>
+            <sys_created_on>2025-08-12 05:33:45</sys_created_on>
+            <sys_id>a8697d3197d3a25082bffaa6f053afd4</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>BRAOO023959@ab-inbev.com</sys_updated_by>
+            <sys_updated_on>2025-08-12 05:33:45</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>priority</element>
+            <list_id display_value="project_change_request" element="NULL" name="project_change_request" parent="NULL" relationship="NULL" sys_domain="global" view="1c930df1c3e8d61013c9f5cf0501315e">64697d3197d3a25082bffaa6f053afd2</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>4</position>
+            <sum>false</sum>
+            <sys_created_by>BRAOO023959@ab-inbev.com</sys_created_by>
+            <sys_created_on>2025-08-12 05:33:45</sys_created_on>
+            <sys_id>ac697d3197d3a25082bffaa6f053afd4</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>BRAOO023959@ab-inbev.com</sys_updated_by>
+            <sys_updated_on>2025-08-12 05:33:45</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>approval</element>
+            <list_id display_value="project_change_request" element="NULL" name="project_change_request" parent="NULL" relationship="NULL" sys_domain="global" view="1c930df1c3e8d61013c9f5cf0501315e">64697d3197d3a25082bffaa6f053afd2</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>5</position>
+            <sum>false</sum>
+            <sys_created_by>BRAOO023959@ab-inbev.com</sys_created_by>
+            <sys_created_on>2025-08-12 05:33:45</sys_created_on>
+            <sys_id>a0697d3197d3a25082bffaa6f053afd5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>BRAOO023959@ab-inbev.com</sys_updated_by>
+            <sys_updated_on>2025-08-12 05:33:45</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element/>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <name>project_change_request</name>
+            <parent/>
+            <position/>
+            <relationship/>
+            <sum>false</sum>
+            <sys_class_name>sys_ui_list</sys_class_name>
+            <sys_created_by>BRAOO023959@ab-inbev.com</sys_created_by>
+            <sys_created_on>2025-08-12 05:33:45</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>64697d3197d3a25082bffaa6f053afd2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>project_change_request</sys_name>
+            <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+            <sys_update_name>sys_ui_list_project_change_request_workspace_brew_assets</sys_update_name>
+            <sys_updated_by>BRAOO023959@ab-inbev.com</sys_updated_by>
+            <sys_updated_on>2025-08-12 05:33:45</sys_updated_on>
+            <sys_user/>
+            <view display_value="Workspace Brew Assets" name="workspace_brew_assets">1c930df1c3e8d61013c9f5cf0501315e</view>
+            <view_name/>
+        </sys_ui_list>
+    </sys_ui_list>
+</record_update>

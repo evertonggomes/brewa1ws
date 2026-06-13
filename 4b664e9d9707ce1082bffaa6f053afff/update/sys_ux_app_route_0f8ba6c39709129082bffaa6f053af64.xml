@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_app_route">
+    <sys_ux_app_route action="INSERT_OR_UPDATE">
+        <app_config/>
+        <description/>
+        <extension_point display_value="Brew Asset List Controller">1a2b26cf97c5129082bffaa6f053af81</extension_point>
+        <fields>table</fields>
+        <icon/>
+        <name>List</name>
+        <optional_parameters>fixedFilter,view,query</optional_parameters>
+        <order>0</order>
+        <parent_macroponent display_value="UXR Base Experience Shell">76a83a645b122010b913030a1d81c780</parent_macroponent>
+        <parent_macroponent_composition_element_id/>
+        <route_type>list</route_type>
+        <screen_type display_value="List Default">038be2c39709129082bffaa6f053af52</screen_type>
+        <sys_class_name>sys_ux_app_route</sys_class_name>
+        <sys_created_by>Marcos.Michalski-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2024-10-09 13:52:54</sys_created_on>
+        <sys_id>0f8ba6c39709129082bffaa6f053af64</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>List</sys_name>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_ux_app_route_0f8ba6c39709129082bffaa6f053af64</sys_update_name>
+        <sys_updated_by>Marcos.Michalski-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2024-10-09 13:53:57</sys_updated_on>
+    </sys_ux_app_route>
+</record_update>

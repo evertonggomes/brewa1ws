@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_m2m_workspace_header_ux_header_config">
+    <sys_ux_m2m_workspace_header_ux_header_config action="INSERT_OR_UPDATE">
+        <header_config display_value="Brew Assets Workspace - header configuration">5c34799ec3a83e1013c9f5cf05013101</header_config>
+        <sys_class_name>sys_ux_m2m_workspace_header_ux_header_config</sys_class_name>
+        <sys_created_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2025-10-14 21:47:41</sys_created_on>
+        <sys_id>1174f112c3e83e1013c9f5cf0501319b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_ux_m2m_workspace_header_ux_header_config_1174f112c3e83e1013c9f5cf0501319b</sys_update_name>
+        <sys_updated_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2025-10-14 21:47:41</sys_updated_on>
+        <workspace_form_header display_value="x_anbib_brew_asset_investment_order">4554b59ec3a83e1013c9f5cf0501310d</workspace_form_header>
+    </sys_ux_m2m_workspace_header_ux_header_config>
+</record_update>

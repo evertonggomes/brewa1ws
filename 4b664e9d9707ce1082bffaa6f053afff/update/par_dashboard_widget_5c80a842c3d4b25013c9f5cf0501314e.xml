@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="INSERT_OR_UPDATE">
+        <canvas display_value="">ff70a442c3d4b25013c9f5cf050131fd</canvas>
+        <component display_value="Filter">226449101138d0dff1abe0e1566c8b2a</component>
+        <component_props>{"filterId":"1id5qvjafrpuus3ij5h","filterName":"Package","filterComponentType":"multiselect","datasource":{"type":"table","table":{"id":"x_anbib_brew_asset_package"}},"targets":[{"type":"table","table":{"id":"tsp1_project"},"field":{"id":"u_abi_package","type":"reference","reference":"x_anbib_brew_asset_package"}}],"defaultSelectedItems":[],"dateFilterView":"calendar-reldates","sort":"ASC","filterElementType":"pill","isShowSelectedValueInPill":true,"filterElementLayout":"vertical","enableResetToDefault":false,"enableClearFilter":true,"maxElements":500,"filterConfigurations":"@state.parFilters","cascadeScope":"1b4c0cf4c342925013c9f5cf050131c4","id":"filterComponentType","value":"multiselect","noDebounce":true,"propLabel":"Filter type","selectedElements":[]}</component_props>
+        <h>4</h>
+        <name/>
+        <stored_component/>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2025-10-01 10:46:43</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>5c80a842c3d4b25013c9f5cf0501314e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>par_dashboard_widget_5c80a842c3d4b25013c9f5cf0501314e</sys_update_name>
+        <sys_updated_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2025-10-01 10:46:43</sys_updated_on>
+        <visualization/>
+        <w>4</w>
+        <widget_props/>
+        <x>12</x>
+        <y>0</y>
+    </par_dashboard_widget>
+</record_update>

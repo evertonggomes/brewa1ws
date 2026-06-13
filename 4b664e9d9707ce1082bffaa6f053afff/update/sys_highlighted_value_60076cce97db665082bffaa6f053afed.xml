@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_highlighted_value">
+    <sys_highlighted_value action="INSERT_OR_UPDATE">
+        <field>approval</field>
+        <sys_class_name>sys_highlighted_value</sys_class_name>
+        <sys_created_by>BRAOO023959@ab-inbev.com</sys_created_by>
+        <sys_created_on>2025-08-12 18:12:56</sys_created_on>
+        <sys_id>60076cce97db665082bffaa6f053afed</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>approval</sys_name>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_highlighted_value_60076cce97db665082bffaa6f053afed</sys_update_name>
+        <sys_updated_by>BRAOO023959@ab-inbev.com</sys_updated_by>
+        <sys_updated_on>2025-08-12 18:12:56</sys_updated_on>
+        <table>project_change_request</table>
+        <workspace/>
+    </sys_highlighted_value>
+</record_update>

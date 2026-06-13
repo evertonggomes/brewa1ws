@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_aw_global_search_config">
+    <sys_aw_global_search_config action="INSERT_OR_UPDATE">
+        <default>false</default>
+        <name>Brew Assets Search Configurations</name>
+        <recent_items_count>5</recent_items_count>
+        <recent_terms_count>5</recent_terms_count>
+        <recent_ttl_in_days>30</recent_ttl_in_days>
+        <sys_class_name>sys_aw_global_search_config</sys_class_name>
+        <sys_created_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2024-11-14 20:48:52</sys_created_on>
+        <sys_id>36d3a57a97fdd2d082bffaa6f053af5d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Brew Assets Search Configurations</sys_name>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_aw_global_search_config_36d3a57a97fdd2d082bffaa6f053af5d</sys_update_name>
+        <sys_updated_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2024-11-14 20:48:52</sys_updated_on>
+        <tab_drilldown_items_per_page>20</tab_drilldown_items_per_page>
+        <tab_overview_items_per_section>10</tab_overview_items_per_section>
+    </sys_aw_global_search_config>
+</record_update>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_client_script">
+    <sys_ux_client_script action="INSERT_OR_UPDATE">
+        <controller_preset/>
+        <includes/>
+        <macroponent display_value="1 Year Plan Record">5151f8eb971f4a1082bffaa6f053af31</macroponent>
+        <name>stylized_text_75/text</name>
+        <preset/>
+        <required_translations>[]</required_translations>
+        <script><![CDATA[/**
+  * @param {params} params
+  * @param {api} params.api
+  * @param {TransformApiHelpers} params.helpers
+  */
+function evaluateProperty({api, helpers}) {
+  // var baselineEndDate = api.data.get_ria_approved_baseline.results[0].end.displayValue;
+  // var splitDateTime = baselineEndDate.split(" ");
+  
+	// return splitDateTime[0];
+
+  var baselineEndDate = api.data.get_baseline_ria_approved.results[0].finish_date.displayValue;
+  return baselineEndDate;
+}]]></script>
+        <script_api_version>2.0.0</script_api_version>
+        <sys_class_name>sys_ux_client_script</sys_class_name>
+        <sys_created_by>Pedro.Terencio-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2025-05-26 20:38:56</sys_created_on>
+        <sys_id>e3d957b097bdaa1482bffaa6f053af08</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_name>stylized_text_75/text</sys_name>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_ux_client_script_e3d957b097bdaa1482bffaa6f053af08</sys_update_name>
+        <sys_updated_by>Augusto.Lima-ext2@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2025-07-29 17:47:59</sys_updated_on>
+        <target>macroponent</target>
+        <type>transform</type>
+    </sys_ux_client_script>
+</record_update>

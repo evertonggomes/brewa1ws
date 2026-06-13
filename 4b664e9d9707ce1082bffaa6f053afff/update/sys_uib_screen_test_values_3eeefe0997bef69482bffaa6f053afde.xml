@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_uib_screen_test_values">
+    <sys_uib_screen_test_values action="INSERT_OR_UPDATE">
+        <macroponent_config>{
+    "1a3364d2439d211017b739603ab8f23e": {
+        "inputData": null,
+        "sortCategoriesArray": null
+    },
+    "5865e308432021105571609dc7b8f23b": {
+        "allRecordsSelected": false,
+        "columnFilteringPopoverDisplay": "allowBoth",
+        "columnLimit": 15,
+        "columns": "short_description,u_project_code,u_abi_zone,u_bunext_year,u_global_initiative,u_full_ria,u_isfull_ria,u_status_approval,u_zone_approval,u_global_approval",
+        "currentPage": 0,
+        "enableCellFiltering": true,
+        "enableColumnSorting": true,
+        "enableDeclarativeActions": true,
+        "enableDotWalk": true,
+        "enableLiveList": false,
+        "enableQuickEdit": false,
+        "enableReferenceLinks": true,
+        "fetchHighlightedValues": true,
+        "filter": "",
+        "fixedFilter": "u_source_type=budgeted^u_yp_stage=approval^state!=4^u_parent_bucket.ownerDYNAMIC90d1921e5f510100a9ad2572f2b477fe^ORu_parent_bucket.co_ownerLIKEfe44f38697e5295071adb9b0f053afea^NQu_source_type=budgeted^u_yp_stage=approval^state!=4^u_abi_package.global_ownerDYNAMIC90d1921e5f510100a9ad2572f2b477fe^u_zone_approval!=no^NQu_source_type=budgeted^u_yp_stage=final_aproval^state!=4^u_zone_approval=yes^u_abi_package.global_ownerDYNAMIC90d1921e5f510100a9ad2572f2b477fe",
+        "groupBy": "",
+        "onlyEnableSelectionWhenRequiredByActions": true,
+        "rowLimit": 15,
+        "table": "tsp1_project",
+        "listTitle": "My Approvals",
+        "actionConfigId": "@context.app.actionConfigId",
+        "highlightedValueConfigId": "8db6365c535130108e4dddeeff7b1296"
+    },
+    "table": "sysapproval_approver",
+    "listTitle": "My Approvals",
+    "query": null,
+    "disableInlineEditing": null,
+    "fixedFilter": null
+}</macroponent_config>
+        <screen display_value="Simple List Approvals">314ef20597bef69482bffaa6f053af1e</screen>
+        <sys_class_name>sys_uib_screen_test_values</sys_class_name>
+        <sys_created_by>Erick.Gomes-ext2@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2026-01-31 02:21:51</sys_created_on>
+        <sys_id>3eeefe0997bef69482bffaa6f053afde</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_uib_screen_test_values_3eeefe0997bef69482bffaa6f053afde</sys_update_name>
+        <sys_updated_by>Erick.Gomes-ext2@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2026-01-31 02:21:51</sys_updated_on>
+    </sys_uib_screen_test_values>
+</record_update>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ui_application">
+    <sys_ui_application action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <hint/>
+        <name> CBS Cost Items</name>
+        <order/>
+        <roles>tsp1_project_user</roles>
+        <sys_class_name>sys_ui_application</sys_class_name>
+        <sys_created_by>Harrison.Pinchieri-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2024-12-06 19:20:23</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>21b26635979a1a1082bffaa6f053afa1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name> CBS Cost Items</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_ui_application_21b26635979a1a1082bffaa6f053afa1</sys_update_name>
+        <sys_updated_by>Harrison.Pinchieri-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2024-12-06 19:20:23</sys_updated_on>
+    </sys_ui_application>
+</record_update>

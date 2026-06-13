@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ui_action">
+    <sys_ui_action action="INSERT_OR_UPDATE">
+        <action_name/>
+        <active>false</active>
+        <client>true</client>
+        <client_script_v2><![CDATA[function onClick(g_form) {
+    var register = g_form.getUniqueValue();
+    var ga = new GlideAjax('global.BrewAssetsFormAjax');
+    ga.addParam('sysparm_name', 'submitYP');
+    ga.addParam('sysparm_register', register);
+    ga.getXMLAnswer(function(response) {
+        var answer = JSON.parse(response);
+		if('missing_fields' in answer){
+			g_form.addErrorMessage(answer.error);
+			g_form.addErrorMessage('Mandatory fields: ' + answer.missing_fields.join(", "));
+		}
+		if('error' in answer){
+			g_form.addErrorMessage(answer.error);
+		}
+
+		if('submit' in answer){
+			g_form.addInfoMessage('Project Submited');
+		}
+    });
+}]]></client_script_v2>
+        <comments/>
+        <condition>new global.BrewAssetsFormUtils().querySubmitYP(current);</condition>
+        <form_action>true</form_action>
+        <form_button>true</form_button>
+        <form_button_v2>true</form_button_v2>
+        <form_context_menu>false</form_context_menu>
+        <form_link>false</form_link>
+        <form_menu_button_v2>true</form_menu_button_v2>
+        <form_style/>
+        <format_for_configurable_workspace>true</format_for_configurable_workspace>
+        <hint/>
+        <isolate_script>true</isolate_script>
+        <list_action>false</list_action>
+        <list_banner_button>false</list_banner_button>
+        <list_button>false</list_button>
+        <list_choice>false</list_choice>
+        <list_context_menu>false</list_context_menu>
+        <list_link>false</list_link>
+        <list_save_with_form_button>false</list_save_with_form_button>
+        <list_style/>
+        <messages/>
+        <name>Submit 1YP</name>
+        <onclick/>
+        <order>100</order>
+        <script/>
+        <show_insert>false</show_insert>
+        <show_multiple_update>false</show_multiple_update>
+        <show_query>false</show_query>
+        <show_update>true</show_update>
+        <sys_class_name>sys_ui_action</sys_class_name>
+        <sys_created_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2024-10-09 13:41:56</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>ccd8eecb9785129082bffaa6f053af82</sys_id>
+        <sys_mod_count>20</sys_mod_count>
+        <sys_name>Submit 1YP</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_ui_action_ccd8eecb9785129082bffaa6f053af82</sys_update_name>
+        <sys_updated_by>BRALP674744@ab-inbev.com</sys_updated_by>
+        <sys_updated_on>2026-05-14 13:57:17</sys_updated_on>
+        <table>tsp1_project</table>
+        <ui11_compatible>true</ui11_compatible>
+        <ui16_compatible>false</ui16_compatible>
+    </sys_ui_action>
+</record_update>

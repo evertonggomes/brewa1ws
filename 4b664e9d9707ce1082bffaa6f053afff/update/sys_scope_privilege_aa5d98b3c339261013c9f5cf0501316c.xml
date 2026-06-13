@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_scope_privilege">
+    <sys_scope_privilege action="INSERT_OR_UPDATE">
+        <operation>execute</operation>
+        <source_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</source_scope>
+        <status>allowed</status>
+        <sys_class_name>sys_scope_privilege</sys_class_name>
+        <sys_created_by>Cristiano.Elias-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2025-06-04 14:25:19</sys_created_on>
+        <sys_id>aa5d98b3c339261013c9f5cf0501316c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>BrewAssetsFundPersistence</sys_name>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_scope_privilege_aa5d98b3c339261013c9f5cf0501316c</sys_update_name>
+        <sys_updated_by>Cristiano.Elias-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2025-06-04 14:25:19</sys_updated_on>
+        <target_name>BrewAssetsFundPersistence</target_name>
+        <target_scope display_value="Financials Core">f220fdbd5fad201048b8ea552f466620</target_scope>
+        <target_type>sys_script_include</target_type>
+    </sys_scope_privilege>
+</record_update>

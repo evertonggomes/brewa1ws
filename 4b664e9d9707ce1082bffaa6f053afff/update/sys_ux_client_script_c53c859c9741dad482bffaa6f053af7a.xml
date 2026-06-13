@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_client_script">
+    <sys_ux_client_script action="INSERT_OR_UPDATE">
+        <controller_preset/>
+        <includes/>
+        <macroponent display_value="Portfolio View page">4d3c059c9741dad482bffaa6f053af1b</macroponent>
+        <name>Update Costs</name>
+        <preset/>
+        <required_translations>[
+    
+]</required_translations>
+        <script><![CDATA[/**
+* @param {params} params
+* @param {api} params.api
+* @param {any} params.event
+* @param {any} params.imports
+* @param {ApiHelpers} params.helpers
+*/
+function handler({api, event, helpers, imports}) {
+    var fiscal = api.state.fiscalYear;
+    var globalQuery = api.context.app.globalViewerQuery;
+    var totalCost = "";
+    var totalPending = "";
+    var totalReproved = "";
+
+    if(fiscal == ""){
+        totalCost = globalQuery + "^u_project_status!=archive^u_zone_approval=yes^u_global_approval=yes";
+        totalPending = globalQuery + "^u_project_status!=archive^u_zone_approval=yes";
+        totalReproved = globalQuery + "^u_project_status!=archive^u_zone_approval=no";
+    }else{
+        totalCost = globalQuery + "^u_project_status!=archive^u_zone_approval=yes^u_global_approval=yes^u_cap_spend_start_year=" + fiscal;
+        totalPending = globalQuery + "^u_project_status!=archive^u_zone_approval=yes^u_cap_spend_start_year=" + fiscal;
+        totalReproved = globalQuery + "^u_project_status!=archive^u_zone_approval=no^u_cap_spend_start_year=" + fiscal;
+    }
+
+    api.setState('globalApprovedQuery', totalCost);
+    api.setState('zoneApprovedQuery', totalPending);
+    api.setState('totalReprovedQuery', totalReproved);
+}]]></script>
+        <script_api_version>2.0.0</script_api_version>
+        <sys_class_name>sys_ux_client_script</sys_class_name>
+        <sys_created_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2024-09-30 17:53:03</sys_created_on>
+        <sys_id>c53c859c9741dad482bffaa6f053af7a</sys_id>
+        <sys_mod_count>9</sys_mod_count>
+        <sys_name>Update Costs</sys_name>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_ux_client_script_c53c859c9741dad482bffaa6f053af7a</sys_update_name>
+        <sys_updated_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2024-10-01 15:29:09</sys_updated_on>
+        <target>macroponent</target>
+        <type>default</type>
+    </sys_ux_client_script>
+</record_update>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="INSERT_OR_UPDATE">
+        <canvas display_value="">3dab62d7972a265082bffaa6f053aff9</canvas>
+        <component display_value="Filter">226449101138d0dff1abe0e1566c8b2a</component>
+        <component_props>{"filterId":"1ivqqtiqq11dugt4nfss","filterName":"TO Zone","filterComponentType":"singleselect","datasource":{"type":"table","payload":{"table":"u_abi_zone","primaryKey":"sys_id"}},"targets":[{"type":"table","payload":{"field":"to_zone","table":"x_anbib_brew_asset_pcr_funds_transfer","primaryKey":"sys_id"}}],"allowedDateRanges":null,"defaultSelectedItems":[],"cascadingConfig":null,"defaultSelectedDateRange":{"range":""},"defaultDateStart":null,"defaultDateEnd":null,"allowTimeSelection":null,"dateFilterView":"calendar-reldates","defaultBoolean":null,"sort":"ASC","filterElementType":"pill","isShowSelectedValueInPill":true,"filterElementLayout":"vertical","booleanLabelTrue":null,"booleanLabelFalse":null,"enableResetToDefault":null,"enableClearFilter":true,"primaryActionLabel":"Apply","maxElements":500,"filterConfigurations":"@state.parFilters","filterProperties":null,"cascadeScope":"2dab2a97972a265082bffaa6f053afb9","isDashboard":true,"isGroup":false,"id":"targets","value":[{"type":"table","payload":{"field":"to_zone","table":"x_anbib_brew_asset_pcr_funds_transfer","primaryKey":"sys_id"}}],"noDebounce":true,"propLabel":"Data to filter","metaForCollated":{"isFromScriptedPolicy":false,"isExternalProp":false,"isOverridingPreset":null}}</component_props>
+        <h>4</h>
+        <name/>
+        <stored_component/>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>BRAOO489176@ab-inbev.com</sys_created_by>
+        <sys_created_on>2025-07-10 18:59:33</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>ae557ad3972e265082bffaa6f053afef</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>par_dashboard_widget_ae557ad3972e265082bffaa6f053afef</sys_update_name>
+        <sys_updated_by>BRAOO489176@ab-inbev.com</sys_updated_by>
+        <sys_updated_on>2025-07-10 18:59:33</sys_updated_on>
+        <visualization/>
+        <w>4</w>
+        <widget_props/>
+        <x>4</x>
+        <y>0</y>
+    </par_dashboard_widget>
+</record_update>

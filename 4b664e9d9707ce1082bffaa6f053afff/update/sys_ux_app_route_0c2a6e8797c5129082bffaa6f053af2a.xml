@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_app_route">
+    <sys_ux_app_route action="INSERT_OR_UPDATE">
+        <app_config display_value="Service Operations Workspace">4d69d0ed73c4301045216238edf6a7ea</app_config>
+        <description/>
+        <extension_point/>
+        <fields>table,sysId,pageTitle,pageSubTitle,useDomain</fields>
+        <icon/>
+        <name>Interceptor</name>
+        <optional_parameters/>
+        <order>0</order>
+        <parent_macroponent display_value="List with Viewport">771aea8797c5129082bffaa6f053afaa</parent_macroponent>
+        <parent_macroponent_composition_element_id>modalContainerViewport</parent_macroponent_composition_element_id>
+        <route_type>interceptor</route_type>
+        <screen_type display_value="Interceptor">9f5b1c8b0b8330106237818393673a6c</screen_type>
+        <sys_class_name>sys_ux_app_route</sys_class_name>
+        <sys_created_by>Marcos.Michalski-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2024-10-09 13:46:42</sys_created_on>
+        <sys_id>0c2a6e8797c5129082bffaa6f053af2a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Interceptor</sys_name>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_ux_app_route_0c2a6e8797c5129082bffaa6f053af2a</sys_update_name>
+        <sys_updated_by>Marcos.Michalski-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2024-10-09 13:46:42</sys_updated_on>
+    </sys_ux_app_route>
+</record_update>

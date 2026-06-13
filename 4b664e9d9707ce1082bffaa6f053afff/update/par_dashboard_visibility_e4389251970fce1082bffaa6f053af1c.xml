@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_visibility">
+    <par_dashboard_visibility action="INSERT_OR_UPDATE">
+        <dashboard display_value="Brew Assets Workspace - My approvals">a0385211970fce1082bffaa6f053afd2</dashboard>
+        <experience display_value="Brew Assets">8d074a512247ce10b55b48ad3168e313</experience>
+        <sys_class_name>par_dashboard_visibility</sys_class_name>
+        <sys_created_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2024-06-26 15:53:25</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>e4389251970fce1082bffaa6f053af1c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>par_dashboard_visibility_e4389251970fce1082bffaa6f053af1c</sys_update_name>
+        <sys_updated_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2024-06-26 15:53:25</sys_updated_on>
+    </par_dashboard_visibility>
+</record_update>

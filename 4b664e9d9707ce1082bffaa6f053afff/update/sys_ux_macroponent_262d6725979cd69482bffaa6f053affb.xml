@@ -1,0 +1,318 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_macroponent">
+    <sys_ux_macroponent action="INSERT_OR_UPDATE">
+        <associated_types/>
+        <bundles/>
+        <category>page</category>
+        <component_dependencies/>
+        <composition>[
+    {
+        "elementId": "container_1",
+        "definition": {
+            "id": "d356d14b6e293a3020a244b63d278d8f",
+            "type": "MACROPONENT"
+        },
+        "preset": null,
+        "elementLabel": "Container 1",
+        "eventMappings": [
+            
+        ],
+        "propertyValues": {
+            "ariaRegionName": {
+                "type": "TRANSLATION_LITERAL",
+                "value": {
+                    "code": null,
+                    "message": "",
+                    "comment": ""
+                }
+            },
+            "includeAriaHeading": {
+                "type": "JSON_LITERAL",
+                "value": false
+            },
+            "ariaRegionHeadingLevel": {
+                "type": "JSON_LITERAL",
+                "value": "1"
+            },
+            "type": {
+                "type": "JSON_LITERAL",
+                "value": "section"
+            },
+            "ariaRole": {
+                "type": "JSON_LITERAL",
+                "value": ""
+            },
+            "hideEmptyStateUi": {
+                "type": "JSON_LITERAL",
+                "value": true
+            },
+            "slotWrapperBehavior": {
+                "type": "JSON_LITERAL",
+                "value": "fullheight"
+            }
+        },
+        "isHidden": {
+            "type": "JSON_LITERAL",
+            "value": null
+        },
+        "slot": null,
+        "styles": null,
+        "overrides": {
+            "composition": [
+                {
+                    "definition": {
+                        "id": "afeef20635001010f877265d86f080df",
+                        "type": "MACROPONENT"
+                    },
+                    "elementLabel": "Catalog Item 1",
+                    "elementId": "catalog_item_1",
+                    "eventMappings": [
+                        {
+                            "eventMappingId": "cmaamycffihaaddvdddffhhslcpeidbk",
+                            "isConfiguration": false,
+                            "offRowStorageId": null,
+                            "sourceEventApiName": "sn_sc_record_form.SN_CATALOG_FORM_CONNECTED#REQUEST_GENERATED",
+                            "sourceEventCorrelationId": null,
+                            "sourceEventSysId": null,
+                            "targets": [
+                                {
+                                    "targetId": "cmaamycffihaaddveddffhhskhtausrc",
+                                    "type": "CLIENT_SCRIPT",
+                                    "declarativeAction": null,
+                                    "event": null,
+                                    "operation": null,
+                                    "clientScript": {
+                                        "sysId": "cc56fa6397181a1882bffaa6f053af3c",
+                                        "payload": {
+                                            "type": "JSON_LITERAL",
+                                            "value": {}
+                                        }
+                                    },
+                                    "conditional": null,
+                                    "broker": null
+                                }
+                            ],
+                            "sourceEventDefinition": {
+                                "id": null,
+                                "apiName": "sn_sc_record_form.SN_CATALOG_FORM_CONNECTED#REQUEST_GENERATED",
+                                "type": "UXEVENT"
+                            }
+                        },
+                        {
+                            "eventMappingId": "cmaamzbbbbvxaaddyeddffhhszirlyjjrt",
+                            "isConfiguration": false,
+                            "offRowStorageId": null,
+                            "sourceEventApiName": "sn_uxf_page.NOW_UXF_PAGE#NOTIFICATIONS_UPDATED",
+                            "sourceEventCorrelationId": null,
+                            "sourceEventSysId": null,
+                            "targets": [
+                                {
+                                    "targetId": "cmaamzbbbbvxaaddyfddffhhsaeqnjjelhh",
+                                    "type": "CLIENT_SCRIPT",
+                                    "declarativeAction": null,
+                                    "event": null,
+                                    "operation": null,
+                                    "clientScript": {
+                                        "sysId": "cc56fa6397181a1882bffaa6f053af3c",
+                                        "payload": {
+                                            "type": "JSON_LITERAL",
+                                            "value": {}
+                                        }
+                                    },
+                                    "conditional": null,
+                                    "broker": null
+                                }
+                            ],
+                            "sourceEventDefinition": {
+                                "id": null,
+                                "apiName": "sn_uxf_page.NOW_UXF_PAGE#NOTIFICATIONS_UPDATED",
+                                "type": "UXEVENT"
+                            }
+                        }
+                    ],
+                    "propertyValues": {
+                        "sysId": {
+                            "type": "JSON_LITERAL",
+                            "value": "85b41bff47460210d023eb02d16d4300"
+                        },
+                        "requestedForId": {
+                            "type": "JSON_LITERAL",
+                            "value": null
+                        },
+                        "referrer": {
+                            "type": "JSON_LITERAL",
+                            "value": "default"
+                        },
+                        "engagementChannel": {
+                            "type": "JSON_LITERAL",
+                            "value": "seismic"
+                        },
+                        "showRequestForHeader": {
+                            "type": "JSON_LITERAL",
+                            "value": false
+                        },
+                        "submitPosition": {
+                            "type": "JSON_LITERAL",
+                            "value": "right"
+                        },
+                        "hideOptionsLabel": {
+                            "type": "JSON_LITERAL",
+                            "value": true
+                        },
+                        "label": {
+                            "type": "TRANSLATION_LITERAL",
+                            "value": {
+                                "code": null,
+                                "message": "",
+                                "comment": ""
+                            }
+                        },
+                        "bare": {
+                            "type": "JSON_LITERAL",
+                            "value": true
+                        },
+                        "scrollable": {
+                            "type": "JSON_LITERAL",
+                            "value": "none"
+                        },
+                        "headerLevel": {
+                            "type": "JSON_LITERAL",
+                            "value": "1"
+                        },
+                        "headingOnlyVisibleToScreenReaders": {
+                            "type": "JSON_LITERAL",
+                            "value": false
+                        },
+                        "interceptNotifications": {
+                            "type": "JSON_LITERAL",
+                            "value": false
+                        },
+                        "propagateNotifications": {
+                            "type": "JSON_LITERAL",
+                            "value": false
+                        }
+                    },
+                    "isHidden": {
+                        "type": "JSON_LITERAL",
+                        "value": null
+                    },
+                    "preset": null,
+                    "slot": null,
+                    "styles": null
+                }
+            ],
+            "layout": {
+                "default": {
+                    "type": "flex",
+                    "root": null,
+                    "children": null,
+                    "rules": null,
+                    "styles": {
+                        "flex-direction": "column",
+                        "width": "100%",
+                        "align-items": "center",
+                        "justify-content": "center"
+                    },
+                    "items": [
+                        {
+                            "element_id": "catalog_item_1",
+                            "styles": {
+                                "flex": "none",
+                                "width": "",
+                                "min-height": "",
+                                "margin-top": "var(--now-scalable-space--3xl)",
+                                "padding-right": "var(--now-scalable-space--md)",
+                                "padding-top": "var(--now-scalable-space--md)",
+                                "padding-bottom": "var(--now-scalable-space--md)",
+                                "padding-left": "var(--now-scalable-space--md)",
+                                "height": "",
+                                "align-self": "stretch",
+                                "margin-left": "var(--now-scalable-space--xl)",
+                                "margin-right": "var(--now-scalable-space--xl)"
+                            }
+                        }
+                    ],
+                    "templateId": "5832fd4d53c31010e6bcddeeff7b12db"
+                },
+                "version": "3.0.0"
+            }
+        }
+    }
+]</composition>
+        <da_relay_models/>
+        <data/>
+        <description/>
+        <disable_auto_reflow>false</disable_auto_reflow>
+        <dispatched_events/>
+        <events/>
+        <ext_controller_dep/>
+        <extends display_value="Page Template">19be392623033300f4b4c50947bf65ba</extends>
+        <extension_point/>
+        <form_factors>{}</form_factors>
+        <handled_events/>
+        <interactions/>
+        <interfaces/>
+        <internal_event_mappings>{
+    "MACROPONENT_READY": [
+        {
+            "broker": null,
+            "clientScript": {
+                "payload": {
+                    "type": "JSON_LITERAL",
+                    "value": {}
+                },
+                "sysId": "cc56fa6397181a1882bffaa6f053af3c"
+            },
+            "conditional": null,
+            "declarativeAction": null,
+            "event": null,
+            "operation": null,
+            "targetId": "cmaanaaseeggwaaeeczddffhhsyageeewsh",
+            "type": "CLIENT_SCRIPT"
+        }
+    ]
+}</internal_event_mappings>
+        <layout>{
+    "default": {
+        "type": "flex",
+        "root": null,
+        "children": null,
+        "rules": null,
+        "styles": {
+            "flex-direction": "column"
+        },
+        "items": [
+            {
+                "element_id": "container_1",
+                "styles": {}
+            }
+        ],
+        "templateId": "5832fd4d53c31010e6bcddeeff7b12db"
+    },
+    "version": "3.0.0"
+}</layout>
+        <macroponent_dependencies/>
+        <name>Default</name>
+        <output_prop_mapping/>
+        <props/>
+        <required_translations>[ ]</required_translations>
+        <root_component/>
+        <root_component_config/>
+        <root_component_definition/>
+        <schema_version>1.0.0</schema_version>
+        <state_persistence_config/>
+        <state_properties/>
+        <style_config>{}</style_config>
+        <sys_class_name>sys_ux_macroponent</sys_class_name>
+        <sys_created_by>Marcos.Michalski-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2024-08-28 20:01:36</sys_created_on>
+        <sys_id>262d6725979cd69482bffaa6f053affb</sys_id>
+        <sys_mod_count>23</sys_mod_count>
+        <sys_name>Default</sys_name>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_ux_macroponent_262d6725979cd69482bffaa6f053affb</sys_update_name>
+        <sys_updated_by>Pedro.Terencio-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2024-09-03 22:48:42</sys_updated_on>
+    </sys_ux_macroponent>
+</record_update>

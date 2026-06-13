@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_client_script">
+    <sys_ux_client_script action="INSERT_OR_UPDATE">
+        <controller_preset/>
+        <includes/>
+        <macroponent display_value="1 Year Plan Record">5151f8eb971f4a1082bffaa6f053af31</macroponent>
+        <name>rich_text_4/html</name>
+        <preset/>
+        <required_translations>[]</required_translations>
+        <script><![CDATA[/**
+  * @param {params} params
+  * @param {api} params.api
+  * @param {TransformApiHelpers} params.helpers
+  */
+function evaluateProperty({api, helpers}) {
+
+    var strategic = api.data.values_tsp1_project.result.u_strategic_project.value;
+    var zbs = api.data.values_tsp1_project.result.u_engineering_project.value;
+
+  let htmlContent = `
+<style>
+    .question {
+        display: flex;
+        align-items: center;
+        font-size: 18px;
+        margin: 10px 0;
+    }
+    .icon {
+        margin-right: 10px;
+        font-size: 20px;
+        font-weight: bold;
+    }
+    .success {
+        color: limegreen;
+    }
+    .error {
+        color: orangered;
+    }
+    .missing-fields {
+        margin-left: 26px;
+        font-size: 16px;
+        font-weight: normal;
+        color: red;
+    }
+</style>
+
+<div id="questions-container">
+    <div class="question"><span class="icon" id="icon-pcr"></span> Is there a pending PCR?</div>
+    <div class="question"><span class="icon" id="icon-cbs"></span> Is there an uploaded CBS?</div>
+    <div class="question"><span class="icon" id="icon-benefit"></span> Is there an uploaded Business Case?</div>
+    <div class="question"><span class="icon" id="icon-hasProjectTask"></span> Is there an uploaded Schedule?</div>`;
+
+    if(strategic == 'yes' && zbs == 'yes'){
+        htmlContent += `<div class="question"><span class="icon" id="icon-fepScoping"></span> Is every discipline of the FEP checklist validated by the global SME (Area Owner) during Scoping?</div>`;
+    }
+
+    htmlContent += `
+    <div class="question"><span class="icon" id="icon-projectFields"></span> Are all fields on project charter completed?</div>
+    </div>
+    <div id="missing-fields" class="missing-fields"></div>
+    `;
+
+var dataB = api.data.get_pcr_validation.output;
+
+const validationResults = {
+    pcr: dataB.pcr,
+    cbs: dataB.cbs,
+    benefit: dataB.benefit,
+    hasProjectTask: dataB.hasProjectTask,
+    projectFields: dataB.projectFields,
+    checkFEPScoping: dataB.checkFEPScoping,
+};
+
+// Campos obrigatórios ausentes
+const missingFields = dataB.emptyFields;
+
+// Função para gerar o HTML do ícone ✔ ou ✘
+function getIconHtml(isValid) {
+    return `<span class="${isValid ? 'success icon' : 'error icon'}">${isValid ? '✔' : '✘'}</span>`;
+}
+
+// Substitui os placeholders pelos ícones corretos
+const processedHtml = htmlContent
+    .replace('<span class="icon" id="icon-pcr"></span>', getIconHtml(validationResults.pcr))
+    .replace('<span class="icon" id="icon-cbs"></span>', getIconHtml(validationResults.cbs))
+    .replace('<span class="icon" id="icon-benefit"></span>', getIconHtml(validationResults.benefit))
+    .replace('<span class="icon" id="icon-hasProjectTask"></span>', getIconHtml(validationResults.hasProjectTask))
+    .replace('<span class="icon" id="icon-fepScoping"></span>',getIconHtml(validationResults.checkFEPScoping))
+    .replace('<span class="icon" id="icon-projectFields"></span>', getIconHtml(validationResults.projectFields))
+    .replace('<div id="missing-fields" class="missing-fields"></div>', 
+        missingFields.length > 0 
+            ? `<div id="missing-fields" class="missing-fields">Missing fields: ${missingFields.join(", ")}</div>` 
+            : ''
+    );
+
+
+
+
+	return processedHtml;
+}]]></script>
+        <script_api_version>2.0.0</script_api_version>
+        <sys_class_name>sys_ux_client_script</sys_class_name>
+        <sys_created_by>Harrison.Pinchieri-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2025-06-24 03:09:30</sys_created_on>
+        <sys_id>fabf7c02c3d662d413c9f5cf050131a7</sys_id>
+        <sys_mod_count>11</sys_mod_count>
+        <sys_name>rich_text_4/html</sys_name>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_ux_client_script_fabf7c02c3d662d413c9f5cf050131a7</sys_update_name>
+        <sys_updated_by>Augusto.Lima-ext2@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2025-11-12 18:28:39</sys_updated_on>
+        <target>macroponent</target>
+        <type>transform</type>
+    </sys_ux_client_script>
+</record_update>

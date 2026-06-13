@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_applicability_m2m_screen">
+    <sys_ux_applicability_m2m_screen action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applicability display_value="Engineering Audiences">bdfbccd7c394d25413c9f5cf0501314d</applicability>
+        <order>0</order>
+        <screen display_value="Default">262d6725979cd69482bffaa6f053affe</screen>
+        <sys_class_name>sys_ux_applicability_m2m_screen</sys_class_name>
+        <sys_created_by>Pedro.Terencio-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2024-09-02 14:09:00</sys_created_on>
+        <sys_id>166c8c9bc394d25413c9f5cf05013181</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_ux_applicability_m2m_screen_166c8c9bc394d25413c9f5cf05013181</sys_update_name>
+        <sys_updated_by>Pedro.Terencio-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2024-09-02 14:09:00</sys_updated_on>
+    </sys_ux_applicability_m2m_screen>
+</record_update>

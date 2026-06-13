@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="" section_id="b83da041c3381ed013c9f5cf05013123" sys_domain="global" table="tsp1_project" version="3" view="brew_assets">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.begin_split</element>
+            <position>0</position>
+            <sys_created_by>Cristiano.Elias-ext@ab-Inbev.com</sys_created_by>
+            <sys_created_on>2024-09-20 13:17:53</sys_created_on>
+            <sys_id>7c5d2081c3381ed013c9f5cf050131b4</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="tsp1_project" sys_domain="global" view="383da801c3381ed013c9f5cf050131c4">b83da041c3381ed013c9f5cf05013123</sys_ui_section>
+            <sys_updated_by>Cristiano.Elias-ext@ab-Inbev.com</sys_updated_by>
+            <sys_updated_on>2024-09-20 13:17:53</sys_updated_on>
+            <sys_user/>
+            <type>.begin_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>u_abi_zone</element>
+            <position>1</position>
+            <sys_created_by>Cristiano.Elias-ext@ab-Inbev.com</sys_created_by>
+            <sys_created_on>2024-09-20 13:17:53</sys_created_on>
+            <sys_id>745d2081c3381ed013c9f5cf050131b5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="tsp1_project" sys_domain="global" view="383da801c3381ed013c9f5cf050131c4">b83da041c3381ed013c9f5cf05013123</sys_ui_section>
+            <sys_updated_by>Cristiano.Elias-ext@ab-Inbev.com</sys_updated_by>
+            <sys_updated_on>2024-09-20 13:17:53</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>2</position>
+            <sys_created_by>Cristiano.Elias-ext@ab-Inbev.com</sys_created_by>
+            <sys_created_on>2024-09-20 13:17:53</sys_created_on>
+            <sys_id>7c5d2081c3381ed013c9f5cf050131b5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="tsp1_project" sys_domain="global" view="383da801c3381ed013c9f5cf050131c4">b83da041c3381ed013c9f5cf05013123</sys_ui_section>
+            <sys_updated_by>Cristiano.Elias-ext@ab-Inbev.com</sys_updated_by>
+            <sys_updated_on>2024-09-20 13:17:53</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>u_project_code</element>
+            <position>3</position>
+            <sys_created_by>Cristiano.Elias-ext@ab-Inbev.com</sys_created_by>
+            <sys_created_on>2024-09-20 13:17:53</sys_created_on>
+            <sys_id>745d2081c3381ed013c9f5cf050131b6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="tsp1_project" sys_domain="global" view="383da801c3381ed013c9f5cf050131c4">b83da041c3381ed013c9f5cf05013123</sys_ui_section>
+            <sys_updated_by>Cristiano.Elias-ext@ab-Inbev.com</sys_updated_by>
+            <sys_updated_on>2024-09-20 13:17:53</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption/>
+            <header>false</header>
+            <name>tsp1_project</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>Cristiano.Elias-ext@ab-Inbev.com</sys_created_by>
+            <sys_created_on>2024-09-20 13:17:20</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>b83da041c3381ed013c9f5cf05013123</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>tsp1_project</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+            <sys_update_name>sys_ui_section_b83da041c3381ed013c9f5cf05013123</sys_update_name>
+            <sys_updated_by>Cristiano.Elias-ext@ab-Inbev.com</sys_updated_by>
+            <sys_updated_on>2024-09-20 13:17:20</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Brew Assets" name="brew_assets">383da801c3381ed013c9f5cf050131c4</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

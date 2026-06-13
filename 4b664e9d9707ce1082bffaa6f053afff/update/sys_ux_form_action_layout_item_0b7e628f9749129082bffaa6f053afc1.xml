@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_form_action_layout_item">
+    <sys_ux_form_action_layout_item action="INSERT_OR_UPDATE">
+        <action display_value="Submit RIA">437e628f9749129082bffaa6f053afbe</action>
+        <active>true</active>
+        <animate_icon>false</animate_icon>
+        <color>secondary</color>
+        <description/>
+        <icon/>
+        <item_type>action</item_type>
+        <label>Submit RIA</label>
+        <layout_group/>
+        <name>Submit RIA</name>
+        <order>100</order>
+        <overflow>true</overflow>
+        <sys_class_name>sys_ux_form_action_layout_item</sys_class_name>
+        <sys_created_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2024-10-09 14:05:44</sys_created_on>
+        <sys_id>0b7e628f9749129082bffaa6f053afc1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Submit RIA</sys_name>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_ux_form_action_layout_item_0b7e628f9749129082bffaa6f053afc1</sys_update_name>
+        <sys_updated_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2024-10-09 14:05:44</sys_updated_on>
+        <table>tsp1_project</table>
+    </sys_ux_form_action_layout_item>
+</record_update>

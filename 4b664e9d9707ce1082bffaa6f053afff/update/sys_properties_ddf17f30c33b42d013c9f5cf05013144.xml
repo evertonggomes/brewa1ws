@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_properties">
+    <sys_properties action="INSERT_OR_UPDATE">
+        <choices/>
+        <description>true = hide element / false = show element</description>
+        <ignore_cache>true</ignore_cache>
+        <is_private>false</is_private>
+        <name>x_anbib_brew_works.brewassetswk_hide_my_projects</name>
+        <read_roles/>
+        <suffix>brewassetswk_hide_my_projects</suffix>
+        <sys_class_name>sys_properties</sys_class_name>
+        <sys_created_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2024-08-01 15:57:08</sys_created_on>
+        <sys_id>ddf17f30c33b42d013c9f5cf05013144</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name>x_anbib_brew_works.brewassetswk_hide_my_projects</sys_name>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_properties_ddf17f30c33b42d013c9f5cf05013144</sys_update_name>
+        <sys_updated_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2024-08-27 13:40:53</sys_updated_on>
+        <type>boolean</type>
+        <value>true</value>
+        <write_roles/>
+    </sys_properties>
+    <sys_translated_text action="delete_multiple" query="documentkey=ddf17f30c33b42d013c9f5cf05013144"/>
+</record_update>

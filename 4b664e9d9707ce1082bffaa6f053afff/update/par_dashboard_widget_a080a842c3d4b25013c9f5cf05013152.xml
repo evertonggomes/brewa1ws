@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="INSERT_OR_UPDATE">
+        <canvas display_value="">ff70a442c3d4b25013c9f5cf050131fd</canvas>
+        <component display_value="Pivot Table">06f6aacbd1818110f877d87436272684</component>
+        <component_props>{"freezeHeader":true,"freezeFooter":false,"showPivotExpanded":true,"freezeFirstColumn":true,"showAlternateRowColors":true,"showAlternateColumnColors":false,"showRowDividers":false,"truncateFirstColumn":true,"wrapColumnHeader":false,"truncateColumnHeader":true,"showColumnDividers":true,"showRowAggregate":true,"showColumnAggregate":true,"showSubAggregate":false,"colorConfig":{"type":"default"},"enableDrilldown":true,"showZero":true,"newReporting":true,"additionalGroupByConfig":null,"dataSources":[{"isDatabaseView":false,"allowRealTime":true,"label":"Capex Project","sourceType":"table","tableOrViewName":"tsp1_project","filterQuery":"u_abi_packageISNOTEMPTY^u_abi_zoneISNOTEMPTY^u_abi_zoneDYNAMIC4c74cb1ec3b55e5013c9f5cf05013156","preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"id":"dGFibGV0c3AxX3Byb2plY3QxNzMyMTQwMzkwNjg3","dataCategories":["trend","group","simple"]}],"showHeader":false,"showTotalAggregate":true,"showFirstGroupAggregate":true,"showSecondGroupAggregate":true,"hideMatrixAggregate":false,"wrapTitle":false,"showHeaderSeparator":false,"headingLevel":2,"showBorder":true,"bareBorder":false,"dataCategory":"group","telemetry":null,"showDataPassthrough":false,"showAdditionalGroupBySelector":false,"dataPassthrough":null,"metrics":[{"dataSource":"dGFibGV0c3AxX3Byb2plY3QxNzMyMTQwMzkwNjg3","id":"ZEdGaWJHVjBjM0F4WDNCeWIycGxZM1F4TnpNeU1UUXdNemt3TmpnMzE3MzIxNDAzOTMyODA=","aggregateFunction":"SUM","numberFormat":{"customFormat":true,"rounding":"HALF_UP","decimalPrecision":2,"abbreviationEnabled":false,"numberInTooltipsEnabled":false,"thousandSeparatorEnabled":true},"axisId":"primary","aggregateField":"budget_cost"}],"groupBy":[{"groupBy":[{"dataSource":"dGFibGV0c3AxX3Byb2plY3QxNzMyMTQwMzkwNjg3","groupByField":"u_abi_zone","isRange":false,"isChoice":false,"isPaBucket":false}],"categoryIndex":0,"maxNumberOfGroups":10,"numberOfGroupsBasedOn":"NO_OF_GROUP_BASED_ON_PER_METRIC","showOthers":false,"hideZeroValues":false,"disableRanges":true},{"groupBy":[{"dataSource":"dGFibGV0c3AxX3Byb2plY3QxNzMyMTQwMzkwNjg3","groupByField":"u_abi_package","isRange":false,"isChoice":false,"isPaBucket":false}],"categoryIndex":1,"maxNumberOfGroups":10,"numberOfGroupsBasedOn":"NO_OF_GROUP_BASED_ON_PER_METRIC","showOthers":false,"hideZeroValues":false,"disableRanges":true}],"sortBy":"value","sortByOrder":"desc","trendBy":null,"showChange":false,"showChangePercentage":false,"showTarget":false,"showForecast":false,"showForecastRange":false,"showTrend":false,"showConfidenceBand":false,"showGapPercentage":false,"showSparkline":false,"showMetricLabel":false,"showThreshold":false,"showComment":false,"followFilters":true,"showFilterIcon":true,"enableRealTimeUpdate":false,"enableClickAndStay":false,"enableCustomEmptyState":false,"componentId":"j4huxywp","emptyStateIllustration":"no-data","emptyStateHeading":"No data available.","emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateAlignment":"vertical-centered","hideDevSettings":false,"filterConfigurations":"@state.parFilters","contextMenuActions":[],"showMaximumRange":false,"allowChangeDateRange":false,"showDateRangeByDefault":false,"applyDateRange":false,"numberOfPeriods":3,"showAbsolutePeriod":false,"scoreType":"latest","showChangeFrom":"previous","period":"M","dateFormat":"default","id":"showHeader","value":false,"noDebounce":true,"propLabel":"Show header","selectedElements":[]}</component_props>
+        <h>38</h>
+        <name/>
+        <stored_component/>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2025-10-01 10:46:43</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>a080a842c3d4b25013c9f5cf05013152</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>par_dashboard_widget_a080a842c3d4b25013c9f5cf05013152</sys_update_name>
+        <sys_updated_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2025-10-01 10:46:43</sys_updated_on>
+        <visualization/>
+        <w>48</w>
+        <widget_props/>
+        <x>0</x>
+        <y>30</y>
+    </par_dashboard_widget>
+</record_update>

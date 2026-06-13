@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_screen_type">
+    <sys_ux_screen_type action="INSERT_OR_UPDATE">
+        <description/>
+        <name>UX Tests</name>
+        <sys_class_name>sys_ux_screen_type</sys_class_name>
+        <sys_created_by>Sergio.Junior-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2026-04-16 15:15:01</sys_created_on>
+        <sys_id>6f1f77950fd8cf909bd471d800d1b2ec</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>UX Tests</sys_name>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_ux_screen_type_6f1f77950fd8cf909bd471d800d1b2ec</sys_update_name>
+        <sys_updated_by>Sergio.Junior-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2026-04-16 15:15:01</sys_updated_on>
+    </sys_ux_screen_type>
+</record_update>

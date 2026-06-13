@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_filter">
+    <sys_filter action="INSERT_OR_UPDATE">
+        <filter table="tsp1_demand">u_source_type=budgeted^u_yp_stage=approval^state!=7^u_parent_bucket.owner={{|bindings|eyJ0eXBlIjoiQ09OVEVYVF9CSU5ESU5HIiwiYmluZGluZyI6eyJhZGRyZXNzIjpbInVzZXIiLCJzeXNfaWQiXSwiY2F0ZWdvcnkiOiJzZXNzaW9uIn19}}^ORu_parent_bucket.co_ownerLIKE{{|bindings|eyJ0eXBlIjoiQ09OVEVYVF9CSU5ESU5HIiwiYmluZGluZyI6eyJhZGRyZXNzIjpbInVzZXIiLCJzeXNfaWQiXSwiY2F0ZWdvcnkiOiJzZXNzaW9uIn19}}^NQu_source_type=budgeted^u_yp_stage=approval^state!=7^u_abi_package.global_owner={{|bindings|eyJ0eXBlIjoiQ09OVEVYVF9CSU5ESU5HIiwiYmluZGluZyI6eyJjYXRlZ29yeSI6InNlc3Npb24iLCJhZGRyZXNzIjpbInVzZXIiLCJzeXNfaWQiXX19}}^u_zone_approve!=no^NQu_source_type=budgeted^u_yp_stage=final_aproval^state!=7^u_zone_approve=yes^u_abi_package.global_owner={{|bindings|eyJ0eXBlIjoiQ09OVEVYVF9CSU5ESU5HIiwiYmluZGluZyI6eyJjYXRlZ29yeSI6InNlc3Npb24iLCJhZGRyZXNzIjpbInVzZXIiLCJzeXNfaWQiXX19}}<item display_value="Budgeted" endquery="false" field="u_source_type" goto="false" newquery="false" operator="=" or="false" value="budgeted"/>
+            <item display_value="Approval" endquery="false" field="u_yp_stage" goto="false" newquery="false" operator="=" or="false" value="approval"/>
+            <item display_value="Rejected" endquery="false" field="state" goto="false" newquery="false" operator="!=" or="false" value="7"/>
+            <item endquery="false" field="u_parent_bucket.owner" goto="false" newquery="false" operator="=" or="false" value="{{|bindings|eyJ0eXBlIjoiQ09OVEVYVF9CSU5ESU5HIiwiYmluZGluZyI6eyJhZGRyZXNzIjpbInVzZXIiLCJzeXNfaWQiXSwiY2F0ZWdvcnkiOiJzZXNzaW9uIn19}}"/>
+            <item endquery="false" field="u_parent_bucket.co_owner" goto="false" newquery="false" operator="LIKE" or="true" value="{{|bindings|eyJ0eXBlIjoiQ09OVEVYVF9CSU5ESU5HIiwiYmluZGluZyI6eyJhZGRyZXNzIjpbInVzZXIiLCJzeXNfaWQiXSwiY2F0ZWdvcnkiOiJzZXNzaW9uIn19}}"/>
+            <item display_value="Budgeted" endquery="false" field="u_source_type" goto="false" newquery="true" operator="=" or="false" value="budgeted"/>
+            <item display_value="Approval" endquery="false" field="u_yp_stage" goto="false" newquery="false" operator="=" or="false" value="approval"/>
+            <item display_value="Rejected" endquery="false" field="state" goto="false" newquery="false" operator="!=" or="false" value="7"/>
+            <item endquery="false" field="u_abi_package.global_owner" goto="false" newquery="false" operator="=" or="false" value="{{|bindings|eyJ0eXBlIjoiQ09OVEVYVF9CSU5ESU5HIiwiYmluZGluZyI6eyJjYXRlZ29yeSI6InNlc3Npb24iLCJhZGRyZXNzIjpbInVzZXIiLCJzeXNfaWQiXX19}}"/>
+            <item display_value="No" endquery="false" field="u_zone_approve" goto="false" newquery="false" operator="!=" or="false" value="no"/>
+            <item display_value="Budgeted" endquery="false" field="u_source_type" goto="false" newquery="true" operator="=" or="false" value="budgeted"/>
+            <item display_value="Final Approval" endquery="false" field="u_yp_stage" goto="false" newquery="false" operator="=" or="false" value="final_aproval"/>
+            <item display_value="Rejected" endquery="false" field="state" goto="false" newquery="false" operator="!=" or="false" value="7"/>
+            <item display_value="Yes" endquery="false" field="u_zone_approve" goto="false" newquery="false" operator="=" or="false" value="yes"/>
+            <item endquery="false" field="u_abi_package.global_owner" goto="false" newquery="false" operator="=" or="false" value="{{|bindings|eyJ0eXBlIjoiQ09OVEVYVF9CSU5ESU5HIiwiYmluZGluZyI6eyJjYXRlZ29yeSI6InNlc3Npb24iLCJhZGRyZXNzIjpbInVzZXIiLCJzeXNfaWQiXX19}}"/>
+        </filter>
+        <group/>
+        <last_used/>
+        <mobile>false</mobile>
+        <roles/>
+        <sys_class_name>sys_filter</sys_class_name>
+        <sys_created_by>Harrison.Pinchieri-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2024-09-09 18:41:42</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>b0fd49e59720961082bffaa6f053af3b</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>ApprovalFixedQuery</sys_name>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_filter_b0fd49e59720961082bffaa6f053af3b</sys_update_name>
+        <sys_updated_by>Harrison.Pinchieri-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2024-09-09 19:37:42</sys_updated_on>
+        <table>tsp1_demand</table>
+        <title>ApprovalFixedQuery</title>
+        <user/>
+    </sys_filter>
+    <sys_translated_text action="delete_multiple" query="documentkey=b0fd49e59720961082bffaa6f053af3b"/>
+</record_update>

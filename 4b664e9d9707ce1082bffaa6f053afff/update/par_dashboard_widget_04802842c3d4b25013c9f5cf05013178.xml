@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="INSERT_OR_UPDATE">
+        <canvas display_value="">df702442c3d4b25013c9f5cf050131ea</canvas>
+        <component display_value="Filter">226449101138d0dff1abe0e1566c8b2a</component>
+        <component_props>{"filterId":"1ibrl99gv8sgqvmsdob8","filterName":"Zone","filterComponentType":"multiselect","datasource":{"type":"table","payload":{"table":"u_abi_zone","field":null,"primaryKey":null},"encodedQuery":"u_active=true^sys_idINjavascript: new BrewAssetsFormAjax().getZoneByUser()","emptyOption":null,"choices":null},"targets":[{"type":"table","payload":{"table":"tsp1_project","field":"u_abi_zone","primaryKey":null,"applyToHierarchy":true,"fieldType":"reference"},"encodedQuery":null,"emptyOption":null,"choices":null}],"defaultSelectedItems":[],"dateFilterView":"calendar-reldates","sort":"ASC","filterElementType":"pill","isShowSelectedValueInPill":true,"filterElementLayout":"vertical","enableResetToDefault":false,"enableClearFilter":true,"maxElements":500,"filterConfigurations":"@state.parFilters","cascadeScope":"d65d21e6c3e9965013c9f5cf05013171","id":"targets","value":[{"type":"table","payload":{"table":"tsp1_project","field":"u_abi_zone","primaryKey":null,"applyToHierarchy":true,"fieldType":"reference"},"encodedQuery":null,"emptyOption":null,"choices":null}],"noDebounce":true,"propLabel":"Data to filter","selectedElements":[],"metaForCollated":{"isFromScriptedPolicy":true,"isExternalProp":false,"isOverridingPreset":null}}</component_props>
+        <h>4</h>
+        <name/>
+        <stored_component/>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2025-10-01 10:46:41</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>04802842c3d4b25013c9f5cf05013178</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>par_dashboard_widget_04802842c3d4b25013c9f5cf05013178</sys_update_name>
+        <sys_updated_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2025-10-01 10:46:41</sys_updated_on>
+        <visualization/>
+        <w>4</w>
+        <widget_props/>
+        <x>4</x>
+        <y>0</y>
+    </par_dashboard_widget>
+</record_update>

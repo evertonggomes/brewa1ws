@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_uib_screen_test_values">
+    <sys_uib_screen_test_values action="INSERT_OR_UPDATE">
+        <macroponent_config>{
+    "029f04e053610110ac9bddeeff7b1294": {
+        "inputTable": "sysapproval_approver",
+        "inputSysId": "5e0e1dbd97b5565082bffaa6f053af9f",
+        "inputQuery": null,
+        "view": "workspace_brew_assets",
+        "forcedViewName": null,
+        "detailsContext": null,
+        "activityLogs": null,
+        "inputExtraParams": null,
+        "screen": null,
+        "fields": null,
+        "userPrefs": null,
+        "selectedTabIndex": null
+    },
+    "table": "sysapproval_approver",
+    "sysId": "5e0e1dbd97b5565082bffaa6f053af9f",
+    "query": null,
+    "extraParams": null,
+    "views": null,
+    "selectedTabIndex": null
+}</macroponent_config>
+        <screen display_value="Approval Record">b716ca2ec3c15e1013c9f5cf0501311c</screen>
+        <sys_class_name>sys_uib_screen_test_values</sys_class_name>
+        <sys_created_by>Marcos.Michalski-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2024-10-07 21:52:26</sys_created_on>
+        <sys_id>7b16ca2ec3c15e1013c9f5cf0501311f</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_uib_screen_test_values_7b16ca2ec3c15e1013c9f5cf0501311f</sys_update_name>
+        <sys_updated_by>Cristiano.Elias-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2024-11-18 16:46:49</sys_updated_on>
+    </sys_uib_screen_test_values>
+</record_update>

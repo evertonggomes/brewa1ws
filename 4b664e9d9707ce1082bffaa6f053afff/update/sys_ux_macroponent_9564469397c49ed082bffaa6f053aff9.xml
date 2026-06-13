@@ -1,0 +1,1252 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_macroponent">
+    <sys_ux_macroponent action="INSERT_OR_UPDATE">
+        <associated_types/>
+        <bundles>[
+    {
+        "definitionId": "69785d8f4725211030576848946d43e3",
+        "instanceId": "recordlist_1",
+        "useByReference": false
+    },
+    {
+        "definitionId": "69785d8f4725211030576848946d43e3",
+        "instanceId": "recordlist_2",
+        "useByReference": false
+    }
+]</bundles>
+        <category>page</category>
+        <component_dependencies/>
+        <composition>[
+    {
+        "elementId": "list_viewport_modal_2",
+        "definition": {
+            "id": "61c315e9ccb8970546c30f3e2da41a32",
+            "type": "MACROPONENT_VIEWPORT"
+        },
+        "preset": null,
+        "conditionals": null,
+        "elementLabel": "List Viewport Modal 2",
+        "eventMappings": [
+            
+        ],
+        "extensionPoints": [
+            {
+                "sysId": "33d76156b7312110a2cb18075e11a9d8",
+                "name": "List page modals",
+                "controllerElementId": "list_controller_2"
+            }
+        ],
+        "isHidden": null,
+        "overrides": null,
+        "propertyValues": {
+            "size": {
+                "type": "JSON_LITERAL",
+                "value": "md"
+            },
+            "disableDismiss": {
+                "type": "JSON_LITERAL",
+                "value": false
+            },
+            "enableResizable": {
+                "type": "JSON_LITERAL",
+                "value": false
+            },
+            "resizableMinHeight": {
+                "type": "JSON_LITERAL",
+                "value": 133
+            },
+            "resizableMaxHeight": {
+                "type": "JSON_LITERAL",
+                "value": null
+            },
+            "resizableMinWidth": {
+                "type": "JSON_LITERAL",
+                "value": 420
+            },
+            "resizableMaxWidth": {
+                "type": "JSON_LITERAL",
+                "value": null
+            },
+            "contents": {
+                "type": "JSON_LITERAL",
+                "value": {
+                    "route": "",
+                    "fields": {}
+                }
+            },
+            "displayOptions": {
+                "type": "JSON_LITERAL",
+                "value": {}
+            },
+            "bare": {
+                "type": "JSON_LITERAL",
+                "value": true
+            },
+            "labelledby": {
+                "type": "JSON_LITERAL",
+                "value": ""
+            }
+        },
+        "slot": null,
+        "styles": null,
+        "bundleLink": {
+            "bundleInstanceId": "recordlist_2",
+            "elementType": "member"
+        }
+    },
+    {
+        "conditionals": null,
+        "definition": {
+            "id": "61c315e9ccb8970546c30f3e2da41a32",
+            "type": "MACROPONENT_VIEWPORT"
+        },
+        "elementId": "list_viewport_modal",
+        "elementLabel": "List Viewport Modal",
+        "eventMappings": [
+            
+        ],
+        "extensionPoints": [
+            {
+                "controllerElementId": "list_controller",
+                "name": "List page modals",
+                "sysId": "33d76156b7312110a2cb18075e11a9d8"
+            }
+        ],
+        "isHidden": null,
+        "overrides": null,
+        "preset": {
+            "controllerElementId": "list_controller",
+            "disabledEventTargetIds": [
+                
+            ],
+            "id": "431df4d94fc3e404af2a7a1604dd08d6"
+        },
+        "propertyValues": {
+            "disableDismiss": {
+                "type": "JSON_LITERAL",
+                "value": false
+            },
+            "size": {
+                "type": "JSON_LITERAL",
+                "value": "md"
+            }
+        },
+        "slot": null,
+        "styles": null,
+        "bundleLink": {
+            "bundleInstanceId": "recordlist_1",
+            "elementType": "member"
+        }
+    },
+    {
+        "definition": {
+            "id": "d356d14b6e293a3020a244b63d278d8f",
+            "type": "MACROPONENT"
+        },
+        "elementLabel": "Column layout 1",
+        "elementId": "column_layout_1",
+        "eventMappings": [
+            
+        ],
+        "propertyValues": {
+            "slotWrapperBehavior": {
+                "type": "JSON_LITERAL",
+                "value": "contents"
+            },
+            "hideEmptyStateUi": {
+                "type": "JSON_LITERAL",
+                "value": true
+            }
+        },
+        "isHidden": {
+            "type": "JSON_LITERAL",
+            "value": null
+        },
+        "preset": null,
+        "slot": null,
+        "styles": null,
+        "overrides": {
+            "composition": [
+                {
+                    "definition": {
+                        "id": "d356d14b6e293a3020a244b63d278d8f",
+                        "type": "MACROPONENT"
+                    },
+                    "elementLabel": "Column 1",
+                    "elementId": "__cmaadduaeeyraabbvsddffiibbtagghddpvf__column_1",
+                    "eventMappings": [
+                        
+                    ],
+                    "propertyValues": {
+                        "slotWrapperBehavior": {
+                            "type": "JSON_LITERAL",
+                            "value": "contents"
+                        },
+                        "hideEmptyStateUi": {
+                            "type": "JSON_LITERAL",
+                            "value": true
+                        }
+                    },
+                    "isHidden": {
+                        "type": "JSON_LITERAL",
+                        "value": null
+                    },
+                    "preset": null,
+                    "slot": null,
+                    "styles": null,
+                    "overrides": {
+                        "composition": [
+                            {
+                                "conditionals": null,
+                                "definition": {
+                                    "id": "d356d14b6e293a3020a244b63d278d8f",
+                                    "type": "MACROPONENT"
+                                },
+                                "elementId": "record_list",
+                                "elementLabel": "Record List",
+                                "eventMappings": [
+                                    
+                                ],
+                                "isHidden": null,
+                                "overrides": {
+                                    "composition": [
+                                        {
+                                            "conditionals": null,
+                                            "definition": {
+                                                "id": "b685c9c6773ab64a2c11c88564fc9f62",
+                                                "type": "MACROPONENT"
+                                            },
+                                            "elementId": "record_list_header",
+                                            "elementLabel": "Record List Header",
+                                            "eventMappings": [
+                                                {
+                                                    "eventMappingId": "clwggerddqyaaaacchhzrzhhbxqohwna",
+                                                    "isConfiguration": false,
+                                                    "offRowStorageId": null,
+                                                    "sourceEventApiName": "sn_now_list_common.NOW_RECORD_LIST_HEADER#SEARCH_REQUESTED",
+                                                    "sourceEventCorrelationId": null,
+                                                    "sourceEventSysId": null,
+                                                    "targets": [
+                                                        {
+                                                            "targetId": "cmaaeeeerpiihhaabbxvddffhhtnjjccfhhvzl",
+                                                            "type": "CLIENT_SCRIPT",
+                                                            "declarativeAction": null,
+                                                            "event": null,
+                                                            "operation": null,
+                                                            "clientScript": {
+                                                                "sysId": "57668f9f970cded082bffaa6f053af77",
+                                                                "payload": {
+                                                                    "type": "JSON_LITERAL",
+                                                                    "value": {}
+                                                                }
+                                                            },
+                                                            "conditional": null,
+                                                            "broker": null
+                                                        },
+                                                        {
+                                                            "targetId": "cmaaeehhzohwaaccddjjddffhhtziireenpccw",
+                                                            "type": "DATABROKER_OP",
+                                                            "declarativeAction": null,
+                                                            "event": null,
+                                                            "operation": {
+                                                                "dataBrokerId": "83b97b30773300108d070d74c81061f7",
+                                                                "payload": {
+                                                                    "type": "JSON_LITERAL",
+                                                                    "value": {}
+                                                                },
+                                                                "operationName": "REFRESH",
+                                                                "parentResourceId": "evam_project_cards_metada"
+                                                            },
+                                                            "clientScript": null,
+                                                            "conditional": null,
+                                                            "broker": null
+                                                        }
+                                                    ],
+                                                    "sourceEventDefinition": {
+                                                        "id": null,
+                                                        "apiName": "sn_now_list_common.NOW_RECORD_LIST_HEADER#SEARCH_REQUESTED",
+                                                        "type": "UXEVENT"
+                                                    }
+                                                },
+                                                {
+                                                    "eventMappingId": "clwggerddqyaaaaccbzrzhhfschbblhe",
+                                                    "isConfiguration": false,
+                                                    "offRowStorageId": null,
+                                                    "sourceEventApiName": "sn_now_list_common.NOW_RECORD_LIST_HEADER#REFRESH_BUTTON_CLICKED",
+                                                    "sourceEventCorrelationId": null,
+                                                    "sourceEventSysId": null,
+                                                    "targets": [
+                                                        {
+                                                            "targetId": "cmaaeehhiizueaabbvuddffhhtbffzomzjjff",
+                                                            "type": "DATABROKER_OP",
+                                                            "declarativeAction": null,
+                                                            "event": null,
+                                                            "operation": {
+                                                                "dataBrokerId": "83b97b30773300108d070d74c81061f7",
+                                                                "payload": {
+                                                                    "type": "JSON_LITERAL",
+                                                                    "value": {}
+                                                                },
+                                                                "operationName": "REFRESH",
+                                                                "parentResourceId": "evam_project_cards_metada"
+                                                            },
+                                                            "clientScript": null,
+                                                            "conditional": null,
+                                                            "broker": null
+                                                        }
+                                                    ],
+                                                    "sourceEventDefinition": {
+                                                        "id": null,
+                                                        "apiName": "sn_now_list_common.NOW_RECORD_LIST_HEADER#REFRESH_BUTTON_CLICKED",
+                                                        "type": "UXEVENT"
+                                                    }
+                                                }
+                                            ],
+                                            "isHidden": null,
+                                            "preset": {
+                                                "controllerElementId": "list_controller",
+                                                "disabledEventTargetIds": [
+                                                    
+                                                ],
+                                                "id": "7390b78659717406599eca6a55e68c44"
+                                            },
+                                            "propertyValues": {
+                                                "showEditColumnsButton": {
+                                                    "type": "JSON_LITERAL",
+                                                    "value": false
+                                                }
+                                            },
+                                            "slot": null,
+                                            "styles": null,
+                                            "bundleLink": {
+                                                "bundleInstanceId": "recordlist_1",
+                                                "elementType": "member"
+                                            }
+                                        },
+                                        {
+                                            "conditionals": null,
+                                            "definition": {
+                                                "id": "eee2590820335fa22d8fb7319a825a82",
+                                                "type": "MACROPONENT"
+                                            },
+                                            "elementId": "presentational_list",
+                                            "elementLabel": "Presentational List",
+                                            "eventMappings": [
+                                                
+                                            ],
+                                            "isHidden": {
+                                                "type": "JSON_LITERAL",
+                                                "value": true
+                                            },
+                                            "preset": {
+                                                "controllerElementId": "list_controller",
+                                                "disabledEventTargetIds": [
+                                                    
+                                                ],
+                                                "id": "33f6672f7d096e5a32e4e96b497748e4"
+                                            },
+                                            "propertyValues": {
+                                                "options": {
+                                                    "type": "JSON_LITERAL",
+                                                    "value": {}
+                                                }
+                                            },
+                                            "slot": "left",
+                                            "styles": null,
+                                            "bundleLink": {
+                                                "bundleInstanceId": "recordlist_2",
+                                                "elementType": "member"
+                                            }
+                                        }
+                                    ],
+                                    "layout": {
+                                        "default": {
+                                            "children": null,
+                                            "items": [
+                                                {
+                                                    "element_id": "record_list_header",
+                                                    "styles": {
+                                                        "width": "90%",
+                                                        "margin-top": "0px",
+                                                        "position": "absolute",
+                                                        "margin-right": "0",
+                                                        "padding-right": "var(--now-scalable-space--3xl)"
+                                                    }
+                                                },
+                                                {
+                                                    "element_id": "presentational_list",
+                                                    "styles": {
+                                                        "height": "fit-content"
+                                                    }
+                                                }
+                                            ],
+                                            "root": null,
+                                            "rules": null,
+                                            "styles": {
+                                                "flex-direction": "column",
+                                                "height": "100%"
+                                            },
+                                            "templateId": "5832fd4d53c31010e6bcddeeff7b12db",
+                                            "type": "flex"
+                                        },
+                                        "version": "3.0.0"
+                                    }
+                                },
+                                "preset": null,
+                                "propertyValues": {
+                                    "ariaRegionHeadingLevel": {
+                                        "type": "JSON_LITERAL",
+                                        "value": "1"
+                                    },
+                                    "ariaRegionName": {
+                                        "type": "TRANSLATION_LITERAL",
+                                        "value": {
+                                            "code": null,
+                                            "comment": "",
+                                            "message": ""
+                                        }
+                                    },
+                                    "ariaRole": {
+                                        "type": "JSON_LITERAL",
+                                        "value": ""
+                                    },
+                                    "hideEmptyStateUi": {
+                                        "type": "JSON_LITERAL",
+                                        "value": true
+                                    },
+                                    "includeAriaHeading": {
+                                        "type": "JSON_LITERAL",
+                                        "value": false
+                                    },
+                                    "type": {
+                                        "type": "JSON_LITERAL",
+                                        "value": "section"
+                                    }
+                                },
+                                "slot": null,
+                                "styles": null,
+                                "bundleLink": {
+                                    "bundleInstanceId": "recordlist_1",
+                                    "elementType": "root"
+                                }
+                            },
+                            {
+                                "definition": {
+                                    "id": "dec0b89ec87f44e66126f8cc78e53891",
+                                    "type": "MACROPONENT"
+                                },
+                                "elementLabel": "Data set 1",
+                                "elementId": "data_set_1",
+                                "eventMappings": [
+                                    {
+                                        "eventMappingId": "cmaaeeffpeejjhaabbwrddffhhtaaqeesccciiff",
+                                        "isConfiguration": false,
+                                        "offRowStorageId": null,
+                                        "sourceEventApiName": "now_data_set.NOW_DATA_SET#PAGINATION_BUTTON_CLICKED",
+                                        "sourceEventCorrelationId": null,
+                                        "sourceEventSysId": null,
+                                        "targets": [
+                                            {
+                                                "targetId": "cmaaeeffpeejjhaabbwsddffhhtzbxfitaabb",
+                                                "type": "CLIENT_SCRIPT",
+                                                "declarativeAction": null,
+                                                "event": null,
+                                                "operation": null,
+                                                "clientScript": {
+                                                    "sysId": "b41b0b9b978cded082bffaa6f053aff6",
+                                                    "payload": {
+                                                        "type": "JSON_LITERAL",
+                                                        "value": {}
+                                                    }
+                                                },
+                                                "conditional": null,
+                                                "broker": null
+                                            }
+                                        ],
+                                        "sourceEventDefinition": {
+                                            "id": null,
+                                            "apiName": "now_data_set.NOW_DATA_SET#PAGINATION_BUTTON_CLICKED",
+                                            "type": "UXEVENT"
+                                        }
+                                    }
+                                ],
+                                "propertyValues": {
+                                    "title": {
+                                        "type": "TRANSLATION_LITERAL",
+                                        "value": {
+                                            "code": null,
+                                            "message": "",
+                                            "comment": ""
+                                        }
+                                    },
+                                    "titleHeadingLevel": {
+                                        "type": "JSON_LITERAL",
+                                        "value": "1"
+                                    },
+                                    "titleStyleVariant": {
+                                        "type": "JSON_LITERAL",
+                                        "value": "header-tertiary"
+                                    },
+                                    "data": {
+                                        "type": "DATA_OUTPUT_BINDING",
+                                        "binding": {
+                                            "address": [
+                                                "transform_evam_project_cards_data",
+                                                "output"
+                                            ]
+                                        }
+                                    },
+                                    "toggleView": {
+                                        "type": "JSON_LITERAL",
+                                        "value": true
+                                    },
+                                    "defaultView": {
+                                        "type": "JSON_LITERAL",
+                                        "value": "grid"
+                                    },
+                                    "cardHeight": {
+                                        "type": "JSON_LITERAL",
+                                        "value": "sm"
+                                    },
+                                    "maxCardsPerRow": {
+                                        "type": "JSON_LITERAL",
+                                        "value": "4"
+                                    },
+                                    "minCardWidth": {
+                                        "type": "JSON_LITERAL",
+                                        "value": "150"
+                                    },
+                                    "dataBrokerIsLoading": {
+                                        "type": "JSON_LITERAL",
+                                        "value": false
+                                    },
+                                    "emptyMessage": {
+                                        "type": "TRANSLATION_LITERAL",
+                                        "value": {
+                                            "code": null,
+                                            "message": "No content to display",
+                                            "comment": ""
+                                        }
+                                    },
+                                    "hideFilter": {
+                                        "type": "JSON_LITERAL",
+                                        "value": true
+                                    },
+                                    "hidePaginationControls": {
+                                        "type": "JSON_LITERAL",
+                                        "value": false
+                                    },
+                                    "daClientActionContract": {
+                                        "type": "JSON_LITERAL",
+                                        "value": null
+                                    }
+                                },
+                                "isHidden": {
+                                    "type": "JSON_LITERAL",
+                                    "value": null
+                                },
+                                "preset": null,
+                                "slot": null,
+                                "styles": null
+                            }
+                        ],
+                        "layout": {
+                            "default": {
+                                "type": "flex",
+                                "root": null,
+                                "children": null,
+                                "styles": {
+                                    "flex-direction": "column",
+                                    "align-items": "stretch",
+                                    "justify-content": "flex-start",
+                                    "height": "100%",
+                                    "overflow": "auto",
+                                    "box-sizing": "border-box"
+                                },
+                                "rules": {
+                                    "flex-direction": "row"
+                                },
+                                "items": [
+                                    {
+                                        "element_id": "record_list",
+                                        "styles": {}
+                                    },
+                                    {
+                                        "element_id": "data_set_1",
+                                        "styles": {
+                                            "padding-top": "0",
+                                            "margin-top": "0"
+                                        }
+                                    }
+                                ]
+                            },
+                            "version": "3.0.0"
+                        }
+                    },
+                    "scratchPad": {
+                        "uib": {
+                            "version": "1.0.0",
+                            "layout": {
+                                "type": "column",
+                                "column": {
+                                    "id": "default",
+                                    "columnNumber": 0,
+                                    "styleConfig": {
+                                        "internal": {
+                                            "flex-direction": "column",
+                                            "align-items": "stretch",
+                                            "justify-content": "flex-start",
+                                            "height": "100%",
+                                            "overflow": "auto",
+                                            "box-sizing": "border-box"
+                                        },
+                                        "external": {
+                                            "display": "contents",
+                                            "width": "100%"
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            ],
+            "layout": {
+                "default": {
+                    "children": null,
+                    "isInline": null,
+                    "items": [
+                        {
+                            "element_id": "__cmaadduaeeyraabbvsddffiibbtagghddpvf__column_1",
+                            "styles": {
+                                "display": "contents",
+                                "width": "100%"
+                            }
+                        }
+                    ],
+                    "root": null,
+                    "rules": null,
+                    "styles": {
+                        "width": "auto",
+                        "grid-template-rows": "1fr",
+                        "box-sizing": "border-box",
+                        "margin-right": "var(--now-scalable-space--xl)",
+                        "margin-left": "var(--now-scalable-space--xxl)",
+                        "grid-template-columns": "100fr"
+                    },
+                    "type": "grid"
+                },
+                "version": "3.0.0",
+                "queries": [
+                    {
+                        "query": {
+                            "max-width": 640
+                        },
+                        "layout": {
+                            "children": null,
+                            "isInline": null,
+                            "items": [
+                                
+                            ],
+                            "root": null,
+                            "rules": null,
+                            "styles": {
+                                "width": "auto",
+                                "grid-template-rows": "1fr",
+                                "box-sizing": "border-box",
+                                "margin-right": "var(--now-scalable-space--xl)",
+                                "margin-left": "var(--now-scalable-space--xxl)",
+                                "grid-template-columns": "1fr",
+                                "height": "fit-content",
+                                "min-height": "min-content",
+                                "max-height": "max-content"
+                            },
+                            "type": "grid"
+                        }
+                    }
+                ]
+            }
+        },
+        "scratchPad": {
+            "uib": {
+                "version": "1.0.0",
+                "layout": {
+                    "type": "columnSection",
+                    "columnSection": {
+                        "id": "UIB_COLUMN_SECTION_SINGLE_COLUMN_SECTION",
+                        "breakpoints": [
+                            {
+                                "max-width": 640,
+                                "behavior": "stack",
+                                "styles": {
+                                    "width": "auto",
+                                    "grid-template-rows": "1fr",
+                                    "box-sizing": "border-box",
+                                    "grid-template-columns": "1fr",
+                                    "height": "fit-content",
+                                    "min-height": "min-content",
+                                    "max-height": "max-content"
+                                }
+                            }
+                        ],
+                        "children": [
+                            {
+                                "width": 100,
+                                "unit": "%",
+                                "columnNumber": 1
+                            }
+                        ],
+                        "styleConfig": {
+                            "internal": {
+                                "width": "auto",
+                                "grid-template-rows": "1fr",
+                                "box-sizing": "border-box",
+                                "margin-right": "var(--now-scalable-space--xl)",
+                                "margin-left": "var(--now-scalable-space--xxl)"
+                            },
+                            "external": {
+                                "display": "contents",
+                                "width": "100%"
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+]</composition>
+        <da_relay_models/>
+        <data>[
+    {
+        "definition": {
+            "id": "5865e308432021105571609dc7b8f23b",
+            "type": "CONTROLLER"
+        },
+        "dependencies": {},
+        "elementId": "list_controller",
+        "elementLabel": "List Controller",
+        "eventMappings": [
+            {
+                "eventMappingId": "cmaaeeffhhhpiiaacccchhddffhhtcrrkvggxo",
+                "isConfiguration": false,
+                "offRowStorageId": null,
+                "sourceEventApiName": "sn_now_list_common.LIST_CTRL#QUERY_UPDATED",
+                "sourceEventCorrelationId": null,
+                "sourceEventSysId": null,
+                "targets": [
+                    {
+                        "targetId": "cmaaeeffhhhpiiaacccciiddffhhtvvccthhpmb",
+                        "type": "CLIENT_SCRIPT",
+                        "declarativeAction": null,
+                        "event": null,
+                        "operation": null,
+                        "clientScript": {
+                            "sysId": "97668f9f970cded082bffaa6f053af77",
+                            "payload": {
+                                "type": "JSON_LITERAL",
+                                "value": {}
+                            }
+                        },
+                        "conditional": null,
+                        "broker": null
+                    },
+                    {
+                        "targetId": "cmaaeeiiccltffaaccddwddffhhtccbbxdggyddg",
+                        "type": "DATABROKER_OP",
+                        "declarativeAction": null,
+                        "event": null,
+                        "operation": {
+                            "dataBrokerId": "83b97b30773300108d070d74c81061f7",
+                            "payload": {
+                                "type": "JSON_LITERAL",
+                                "value": {}
+                            },
+                            "operationName": "REFRESH",
+                            "parentResourceId": "evam_project_cards_metada"
+                        },
+                        "clientScript": null,
+                        "conditional": null,
+                        "broker": null
+                    }
+                ],
+                "sourceEventDefinition": {
+                    "id": null,
+                    "apiName": "sn_now_list_common.LIST_CTRL#QUERY_UPDATED",
+                    "type": "UXEVENT"
+                }
+            }
+        ],
+        "inputValues": {
+            "allRecordsSelected": {
+                "type": "JSON_LITERAL",
+                "value": false
+            },
+            "columnFilteringPopoverDisplay": {
+                "type": "JSON_LITERAL",
+                "value": "allowBoth"
+            },
+            "columnLimit": {
+                "type": "JSON_LITERAL",
+                "value": 0
+            },
+            "columns": {
+                "type": "JSON_LITERAL",
+                "value": ""
+            },
+            "currentPage": {
+                "type": "JSON_LITERAL",
+                "value": 0
+            },
+            "enableCellFiltering": {
+                "type": "JSON_LITERAL",
+                "value": false
+            },
+            "enableColumnSorting": {
+                "type": "JSON_LITERAL",
+                "value": false
+            },
+            "enableDeclarativeActions": {
+                "type": "JSON_LITERAL",
+                "value": false
+            },
+            "enableDotWalk": {
+                "type": "JSON_LITERAL",
+                "value": true
+            },
+            "enableLiveList": {
+                "type": "JSON_LITERAL",
+                "value": false
+            },
+            "enableQuickEdit": {
+                "type": "JSON_LITERAL",
+                "value": false
+            },
+            "enableReferenceLinks": {
+                "type": "JSON_LITERAL",
+                "value": true
+            },
+            "fetchHighlightedValues": {
+                "type": "JSON_LITERAL",
+                "value": false
+            },
+            "filter": {
+                "type": "JSON_LITERAL",
+                "value": ""
+            },
+            "fixedFilter": {
+                "type": "JSON_LITERAL",
+                "value": ""
+            },
+            "groupBy": {
+                "type": "JSON_LITERAL",
+                "value": ""
+            },
+            "listId": {
+                "type": "JSON_LITERAL"
+            },
+            "onlyEnableSelectionWhenRequiredByActions": {
+                "type": "JSON_LITERAL",
+                "value": true
+            },
+            "rowLimit": {
+                "type": "JSON_LITERAL"
+            },
+            "table": {
+                "type": "JSON_LITERAL",
+                "value": "pm_project"
+            },
+            "transformScriptSysId": {
+                "type": "JSON_LITERAL"
+            },
+            "view": {
+                "type": "JSON_LITERAL"
+            },
+            "columnPreferenceKey": {
+                "type": "JSON_LITERAL"
+            }
+        },
+        "readEvaluationMode": "EAGER",
+        "bundleLinks": [
+            {
+                "bundleInstanceId": "recordlist_1",
+                "elementType": "controller"
+            }
+        ],
+        "def": {
+            "sysId": "5865e308432021105571609dc7b8f23b",
+            "type": "CONTROLLER"
+        }
+    },
+    {
+        "elementId": "evam_project_cards_metada",
+        "elementLabel": "EVAM Project Cards Metadata",
+        "readEvaluationMode": "EAGER",
+        "definition": {
+            "id": "83b97b30773300108d070d74c81061f7",
+            "type": "GRAPHQL"
+        },
+        "inputValues": {
+            "evamDefinitionId": {
+                "type": "JSON_LITERAL",
+                "value": "9f5ddcbe507b3010f8779f35ba0d7452"
+            }
+        },
+        "eventMappings": [
+            {
+                "eventMappingId": "cmaaeehhaahhbjaaccaafddffhhtjjcuezddxc",
+                "isConfiguration": false,
+                "offRowStorageId": null,
+                "sourceEventApiName": "sn_uxf.DATA_FETCH_SUCCEEDED",
+                "sourceEventCorrelationId": null,
+                "sourceEventSysId": null,
+                "targets": [
+                    {
+                        "targetId": "cmaaeehhadluaabbwmddffhhtcddddzipccc",
+                        "type": "EVENT",
+                        "declarativeAction": null,
+                        "event": {
+                            "sysId": "0404f68486f1baab1dc7ef2a27a3de50",
+                            "payload": {
+                                "type": "JSON_LITERAL",
+                                "value": {
+                                    "loading": false,
+                                    "label": null,
+                                    "action": null,
+                                    "nonBlocking": false
+                                }
+                            },
+                            "apiName": "sn_uxf_page.NOW_UXF_PAGE#SET_LOADING_STATE"
+                        },
+                        "operation": null,
+                        "clientScript": null,
+                        "conditional": null,
+                        "broker": null
+                    }
+                ],
+                "sourceEventDefinition": {
+                    "id": null,
+                    "apiName": "sn_uxf.DATA_FETCH_SUCCEEDED",
+                    "type": "UXEVENT"
+                }
+            },
+            {
+                "eventMappingId": "cmaaeehhjjfddqaabbvwddffhhtqiibbeiiwiiii",
+                "isConfiguration": false,
+                "offRowStorageId": null,
+                "sourceEventApiName": "sn_uxf.DATA_FETCH_INITIATED",
+                "sourceEventCorrelationId": null,
+                "sourceEventSysId": null,
+                "targets": [
+                    {
+                        "targetId": "cmaaeehhjjfddqaabbvxddffhhtanggbvnus",
+                        "type": "EVENT",
+                        "declarativeAction": null,
+                        "event": {
+                            "sysId": "0404f68486f1baab1dc7ef2a27a3de50",
+                            "payload": {
+                                "type": "JSON_LITERAL",
+                                "value": {
+                                    "loading": true,
+                                    "label": "Fetching Projects",
+                                    "action": null,
+                                    "nonBlocking": false
+                                }
+                            },
+                            "apiName": "sn_uxf_page.NOW_UXF_PAGE#SET_LOADING_STATE"
+                        },
+                        "operation": null,
+                        "clientScript": null,
+                        "conditional": null,
+                        "broker": null
+                    }
+                ],
+                "sourceEventDefinition": {
+                    "id": null,
+                    "apiName": "sn_uxf.DATA_FETCH_INITIATED",
+                    "type": "UXEVENT"
+                }
+            }
+        ]
+    },
+    {
+        "elementId": "transfrom_project_cards_metadata_update_query",
+        "elementLabel": " EVAM Project Cards Metadata - Update Query  1",
+        "readEvaluationMode": "EAGER",
+        "definition": {
+            "id": "74b0270f94b7b010f877693d8e7248e5",
+            "type": "TRANSFORM"
+        },
+        "inputValues": {
+            "evam_metadata": {
+                "type": "DATA_OUTPUT_BINDING",
+                "binding": {
+                    "address": [
+                        "evam_project_cards_metada",
+                        "output",
+                        "data",
+                        "GlideCompositeDataMetadata_Query"
+                    ]
+                }
+            },
+            "query": {
+                "type": "STATE_BINDING",
+                "binding": {
+                    "address": [
+                        "searchQuery"
+                    ]
+                }
+            },
+            "tableQuery": {
+                "type": "STATE_BINDING",
+                "binding": {
+                    "address": [
+                        "tableQuery"
+                    ]
+                }
+            },
+            "fixedFilter": {
+                "type": "STATE_BINDING",
+                "binding": {
+                    "address": [
+                        "fixedFilter"
+                    ]
+                }
+            },
+            "selectedTab": {
+                "type": "JSON_LITERAL",
+                "value": ""
+            },
+            "sortColumn": {
+                "type": "JSON_LITERAL",
+                "value": "sys_updated_by"
+            },
+            "sortType": {
+                "type": "JSON_LITERAL",
+                "value": "descend"
+            },
+            "subProjects": {
+                "type": "JSON_LITERAL",
+                "value": false
+            }
+        },
+        "eventMappings": [
+            
+        ]
+    },
+    {
+        "elementId": "evam_project_cards_data",
+        "elementLabel": "EVAM Project Cards Data",
+        "readEvaluationMode": "EAGER",
+        "definition": {
+            "id": "eaafa603773300108d070d74c81061b6",
+            "type": "GRAPHQL"
+        },
+        "inputValues": {
+            "evamMetadata": {
+                "type": "DATA_OUTPUT_BINDING",
+                "binding": {
+                    "address": [
+                        "transfrom_project_cards_metadata_update_query",
+                        "output"
+                    ]
+                }
+            },
+            "pageCursor": {
+                "type": "STATE_BINDING",
+                "binding": {
+                    "address": [
+                        "pageCursor"
+                    ]
+                }
+            },
+            "pageSize": {
+                "type": "STATE_BINDING",
+                "binding": {
+                    "address": [
+                        "pageSize"
+                    ]
+                }
+            },
+            "pageNumber": {
+                "type": "STATE_BINDING",
+                "binding": {
+                    "address": [
+                        "pageNumber"
+                    ]
+                }
+            },
+            "filterPreference": {
+                "type": "JSON_LITERAL",
+                "value": ""
+            }
+        },
+        "eventMappings": [
+            
+        ]
+    },
+    {
+        "elementId": "transform_evam_project_cards_data",
+        "elementLabel": "Transform EVAM Project Cards Data ",
+        "readEvaluationMode": "EAGER",
+        "definition": {
+            "id": "8fbda74b94f7b010f877693d8e7248d9",
+            "type": "TRANSFORM"
+        },
+        "inputValues": {
+            "evamData": {
+                "type": "DATA_OUTPUT_BINDING",
+                "binding": {
+                    "address": [
+                        "evam_project_cards_data",
+                        "output"
+                    ]
+                }
+            }
+        },
+        "eventMappings": [
+            
+        ]
+    }
+]</data>
+        <description/>
+        <disable_auto_reflow>false</disable_auto_reflow>
+        <dispatched_events>0a979f579780121482bffaa6f053af62</dispatched_events>
+        <events/>
+        <ext_controller_dep/>
+        <extends display_value="Page Template">19be392623033300f4b4c50947bf65ba</extends>
+        <extension_point/>
+        <form_factors>{}</form_factors>
+        <handled_events>c6979f579780121482bffaa6f053af62</handled_events>
+        <interactions/>
+        <interfaces/>
+        <internal_event_mappings>{
+    "x_anbib_brew_works.OPEN_PROJECT": [
+        {
+            "broker": null,
+            "clientScript": null,
+            "conditional": null,
+            "declarativeAction": null,
+            "event": {
+                "apiName": "x_anbib_brew_works.NAV_ITEM_SELECTED_RELAY_9564469397c49ed082bffaa6f053aff9",
+                "payload": {
+                    "script": {
+                        "apiVersion": "1.0.0",
+                        "controllerElementId": null,
+                        "inlineScript": "/**\n* @param {params} params\n* @param {api} params.api\n* @param {any} params.event\n*/\nfunction evaluateEvent({api, event}) {\n\treturn {\n\t\troute: null,\n\t\tfields: null,\n\t\tparams: null,\n\t\tredirect: null,\n\t\tpassiveNavigation: null,\n\t\ttitle: null,\n\t\tmultiInstField: null,\n\t\ttargetRoute: null,\n\t\texternal: {\n\t\t\turl: `/now/workspace/project/home/sub/planning/${event.payload.tableName}/${event.payload.sysId}/${Date.now()}/params/page-name/planning`\n\t\t},\n\t\tnavigationOptions: null\n\t};\n}",
+                        "scriptSysId": null,
+                        "target": null
+                    },
+                    "type": "CLIENT_TRANSFORM_SCRIPT"
+                },
+                "sysId": "0a979f579780121482bffaa6f053af62"
+            },
+            "operation": null,
+            "targetId": "cmaaeehhpymaaabbzaddffhhtvfddffhhyeeee",
+            "type": "EVENT"
+        }
+    ]
+}</internal_event_mappings>
+        <layout>{
+    "default": {
+        "type": "flex",
+        "root": null,
+        "children": null,
+        "rules": null,
+        "styles": {
+            "flex-direction": "column"
+        },
+        "items": [
+            {
+                "element_id": "column_layout_1",
+                "styles": {
+                    "display": "contents",
+                    "width": "100%"
+                }
+            }
+        ],
+        "templateId": "5832fd4d53c31010e6bcddeeff7b12db"
+    },
+    "version": "3.0.0"
+}</layout>
+        <macroponent_dependencies/>
+        <name>Default</name>
+        <output_prop_mapping/>
+        <props/>
+        <required_translations>[ {
+  "message" : "No content to display",
+  "comment" : ""
+} ]</required_translations>
+        <root_component/>
+        <root_component_config/>
+        <root_component_definition/>
+        <schema_version>1.0.0</schema_version>
+        <state_persistence_config/>
+        <state_properties>[
+    {
+        "id": "",
+        "initialValue": null,
+        "name": "searchQuery",
+        "shape": "",
+        "valueType": "string"
+    },
+    {
+        "id": "",
+        "initialValue": null,
+        "name": "tableQuery",
+        "shape": "",
+        "valueType": "string"
+    },
+    {
+        "id": "",
+        "initialValue": {
+            "type": "JSON_LITERAL",
+            "value": ""
+        },
+        "name": "fixedFilter",
+        "shape": "",
+        "valueType": "string"
+    },
+    {
+        "fieldType": "number",
+        "id": "",
+        "initialValue": {
+            "type": "JSON_LITERAL",
+            "value": 1
+        },
+        "name": "pageNumber",
+        "shape": "",
+        "valueType": "number"
+    },
+    {
+        "fieldType": "number",
+        "id": "",
+        "initialValue": null,
+        "name": "pageCursor",
+        "shape": "",
+        "valueType": "number"
+    },
+    {
+        "id": "",
+        "initialValue": {
+            "type": "JSON_LITERAL",
+            "value": "20"
+        },
+        "name": "pageSize",
+        "shape": "",
+        "valueType": "string"
+    }
+]</state_properties>
+        <style_config>{}</style_config>
+        <sys_class_name>sys_ux_macroponent</sys_class_name>
+        <sys_created_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2024-08-21 12:37:32</sys_created_on>
+        <sys_id>9564469397c49ed082bffaa6f053aff9</sys_id>
+        <sys_mod_count>54</sys_mod_count>
+        <sys_name>Default</sys_name>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_ux_macroponent_9564469397c49ed082bffaa6f053aff9</sys_update_name>
+        <sys_updated_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2024-08-21 19:05:15</sys_updated_on>
+    </sys_ux_macroponent>
+</record_update>

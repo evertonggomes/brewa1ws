@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_m2m_action_layout_item">
+    <sys_ux_m2m_action_layout_item action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <animate_icon>false</animate_icon>
+        <display_type>0</display_type>
+        <icon/>
+        <order>100</order>
+        <sys_class_name>sys_ux_m2m_action_layout_item</sys_class_name>
+        <sys_created_by>Marcos.Michalski-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2024-10-15 19:02:49</sys_created_on>
+        <sys_id>d50c2e4d975d929482bffaa6f053af9a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_ux_m2m_action_layout_item_d50c2e4d975d929482bffaa6f053af9a</sys_update_name>
+        <sys_updated_by>Marcos.Michalski-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2024-10-15 19:02:49</sys_updated_on>
+        <table>sysapproval_approver</table>
+        <ux_form_action_layout display_value="Brew Approval Layout">c4db2ec9975d929482bffaa6f053af85</ux_form_action_layout>
+        <ux_form_action_layout_item display_value="Save">2725d8e2c364925013c9f5cf05013186</ux_form_action_layout_item>
+        <variant>secondary</variant>
+    </sys_ux_m2m_action_layout_item>
+</record_update>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_form_action_layout_item">
+    <sys_ux_form_action_layout_item action="INSERT_OR_UPDATE">
+        <action display_value="Go to Project Management">2090ee4c97f492d082bffaa6f053af77</action>
+        <active>true</active>
+        <animate_icon>false</animate_icon>
+        <color>secondary</color>
+        <description/>
+        <icon/>
+        <item_type>action</item_type>
+        <label>View in Project Management</label>
+        <layout_group/>
+        <name>Go to Project Management</name>
+        <order>0</order>
+        <overflow>false</overflow>
+        <sys_class_name>sys_ux_form_action_layout_item</sys_class_name>
+        <sys_created_by>Pedro.Coletta-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2024-09-17 19:07:29</sys_created_on>
+        <sys_id>2890ee4c97f492d082bffaa6f053af7a</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>View in Project Management</sys_name>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_ux_form_action_layout_item_2890ee4c97f492d082bffaa6f053af7a</sys_update_name>
+        <sys_updated_by>Harrison.Pinchieri-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2024-10-28 14:38:15</sys_updated_on>
+        <table>tsp1_project</table>
+    </sys_ux_form_action_layout_item>
+</record_update>

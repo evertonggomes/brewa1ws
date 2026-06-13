@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_list parent="tsp1_project" relationship="" sys_domain="global" table="x_anbib_brew_asset_investment_order" version="2" view="workspace_brew_assets">
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>number</element>
+            <list_id display_value="x_anbib_brew_asset_investment_order" element="NULL" name="x_anbib_brew_asset_investment_order" parent="tsp1_project" relationship="NULL" sys_domain="global" view="1c930df1c3e8d61013c9f5cf0501315e">47220fbc0f9407909bd471d800d1b249</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>0</position>
+            <sum>false</sum>
+            <sys_created_by>Guilherme.Sardi-ext@ab-Inbev.com</sys_created_by>
+            <sys_created_on>2026-04-14 21:31:46</sys_created_on>
+            <sys_id>83220fbc0f9407909bd471d800d1b24b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>Guilherme.Sardi-ext@ab-Inbev.com</sys_updated_by>
+            <sys_updated_on>2026-04-14 21:31:46</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>description</element>
+            <list_id display_value="x_anbib_brew_asset_investment_order" element="NULL" name="x_anbib_brew_asset_investment_order" parent="tsp1_project" relationship="NULL" sys_domain="global" view="1c930df1c3e8d61013c9f5cf0501315e">47220fbc0f9407909bd471d800d1b249</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>1</position>
+            <sum>false</sum>
+            <sys_created_by>Guilherme.Sardi-ext@ab-Inbev.com</sys_created_by>
+            <sys_created_on>2026-04-14 21:31:46</sys_created_on>
+            <sys_id>0b220fbc0f9407909bd471d800d1b24b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>Guilherme.Sardi-ext@ab-Inbev.com</sys_updated_by>
+            <sys_updated_on>2026-04-14 21:31:46</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>io_mask</element>
+            <list_id display_value="x_anbib_brew_asset_investment_order" element="NULL" name="x_anbib_brew_asset_investment_order" parent="tsp1_project" relationship="NULL" sys_domain="global" view="1c930df1c3e8d61013c9f5cf0501315e">47220fbc0f9407909bd471d800d1b249</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>2</position>
+            <sum>false</sum>
+            <sys_created_by>Guilherme.Sardi-ext@ab-Inbev.com</sys_created_by>
+            <sys_created_on>2026-04-14 21:31:46</sys_created_on>
+            <sys_id>8f220fbc0f9407909bd471d800d1b24b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>Guilherme.Sardi-ext@ab-Inbev.com</sys_updated_by>
+            <sys_updated_on>2026-04-14 21:31:46</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>u_location</element>
+            <list_id display_value="x_anbib_brew_asset_investment_order" element="NULL" name="x_anbib_brew_asset_investment_order" parent="tsp1_project" relationship="NULL" sys_domain="global" view="1c930df1c3e8d61013c9f5cf0501315e">47220fbc0f9407909bd471d800d1b249</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>3</position>
+            <sum>false</sum>
+            <sys_created_by>Guilherme.Sardi-ext@ab-Inbev.com</sys_created_by>
+            <sys_created_on>2026-04-14 21:31:46</sys_created_on>
+            <sys_id>07220fbc0f9407909bd471d800d1b24c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>Guilherme.Sardi-ext@ab-Inbev.com</sys_updated_by>
+            <sys_updated_on>2026-04-14 21:31:46</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>u_opened_by</element>
+            <list_id display_value="x_anbib_brew_asset_investment_order" element="NULL" name="x_anbib_brew_asset_investment_order" parent="tsp1_project" relationship="NULL" sys_domain="global" view="1c930df1c3e8d61013c9f5cf0501315e">47220fbc0f9407909bd471d800d1b249</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>4</position>
+            <sum>false</sum>
+            <sys_created_by>Guilherme.Sardi-ext@ab-Inbev.com</sys_created_by>
+            <sys_created_on>2026-04-14 21:31:46</sys_created_on>
+            <sys_id>8b220fbc0f9407909bd471d800d1b24c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>Guilherme.Sardi-ext@ab-Inbev.com</sys_updated_by>
+            <sys_updated_on>2026-04-14 21:31:46</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>u_requested_value_lc</element>
+            <list_id display_value="x_anbib_brew_asset_investment_order" element="NULL" name="x_anbib_brew_asset_investment_order" parent="tsp1_project" relationship="NULL" sys_domain="global" view="1c930df1c3e8d61013c9f5cf0501315e">47220fbc0f9407909bd471d800d1b249</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>5</position>
+            <sum>false</sum>
+            <sys_created_by>Guilherme.Sardi-ext@ab-Inbev.com</sys_created_by>
+            <sys_created_on>2026-04-14 21:31:46</sys_created_on>
+            <sys_id>03220fbc0f9407909bd471d800d1b24d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>Guilherme.Sardi-ext@ab-Inbev.com</sys_updated_by>
+            <sys_updated_on>2026-04-14 21:31:46</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>u_requested_value_usd</element>
+            <list_id display_value="x_anbib_brew_asset_investment_order" element="NULL" name="x_anbib_brew_asset_investment_order" parent="tsp1_project" relationship="NULL" sys_domain="global" view="1c930df1c3e8d61013c9f5cf0501315e">47220fbc0f9407909bd471d800d1b249</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>6</position>
+            <sum>false</sum>
+            <sys_created_by>Guilherme.Sardi-ext@ab-Inbev.com</sys_created_by>
+            <sys_created_on>2026-04-14 21:31:46</sys_created_on>
+            <sys_id>87220fbc0f9407909bd471d800d1b24d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>Guilherme.Sardi-ext@ab-Inbev.com</sys_updated_by>
+            <sys_updated_on>2026-04-14 21:31:46</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element/>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <name>x_anbib_brew_asset_investment_order</name>
+            <parent>tsp1_project</parent>
+            <position/>
+            <relationship/>
+            <sum>false</sum>
+            <sys_class_name>sys_ui_list</sys_class_name>
+            <sys_created_by>Guilherme.Sardi-ext@ab-Inbev.com</sys_created_by>
+            <sys_created_on>2026-04-14 21:31:46</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>47220fbc0f9407909bd471d800d1b249</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_anbib_brew_asset_investment_order</sys_name>
+            <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+            <sys_update_name>sys_ui_list_x_anbib_brew_asset_investment_order_tsp1_project_workspace_brew_assets</sys_update_name>
+            <sys_updated_by>Guilherme.Sardi-ext@ab-Inbev.com</sys_updated_by>
+            <sys_updated_on>2026-04-14 21:31:46</sys_updated_on>
+            <sys_user/>
+            <view display_value="Workspace Brew Assets" name="workspace_brew_assets">1c930df1c3e8d61013c9f5cf0501315e</view>
+            <view_name/>
+        </sys_ui_list>
+    </sys_ui_list>
+</record_update>

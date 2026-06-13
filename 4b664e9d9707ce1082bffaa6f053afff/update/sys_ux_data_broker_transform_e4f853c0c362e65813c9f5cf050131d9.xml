@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_data_broker_transform">
+    <sys_ux_data_broker_transform action="INSERT_OR_UPDATE">
+        <acl_failure_result/>
+        <api_name>x_anbib_brew_works.create Project Schedule Updates</api_name>
+        <batch_exclude>false</batch_exclude>
+        <description/>
+        <mutates_server_data>true</mutates_server_data>
+        <name>create Project Schedule Updates</name>
+        <output_schema/>
+        <private>false</private>
+        <props>[&#13;
+    {&#13;
+        "name": "projectID",&#13;
+        "label": "Project ID",&#13;
+        "description": "",&#13;
+        "readOnly": false,&#13;
+        "fieldType": "string",&#13;
+        "mandatory": true,&#13;
+        "defaultValue": ""&#13;
+    },&#13;
+    {&#13;
+        "name": "valuePopUp",&#13;
+        "label": "value Pop Up",&#13;
+        "description": "",&#13;
+        "readOnly": false,&#13;
+        "fieldType": "string",&#13;
+        "mandatory": true,&#13;
+        "defaultValue": ""&#13;
+    },&#13;
+    {&#13;
+        "name": "createdBy",&#13;
+        "label": "Created By",&#13;
+        "description": "",&#13;
+        "readOnly": false,&#13;
+        "fieldType": "string",&#13;
+        "mandatory": true,&#13;
+        "defaultValue": ""&#13;
+    }&#13;
+]</props>
+        <required_translations>[ {
+  "message" : "Created By",
+  "comment" : ""
+}, {
+  "message" : "Project ID",
+  "comment" : ""
+}, {
+  "message" : "value Pop Up",
+  "comment" : ""
+} ]</required_translations>
+        <schema_version>1.0.0</schema_version>
+        <script><![CDATA[function createSchedule(input) {
+	var project = input.projectID;
+	var valuePopUp = input.valuePopUp;
+	var createdBy = input.createdBy;
+
+	var createProjectScheduleUpdate = new global.BrewAssetsFormAjax().createProjectScheduleUpdates(project,valuePopUp,createdBy);
+}]]></script>
+        <sys_class_name>sys_ux_data_broker_transform</sys_class_name>
+        <sys_created_by>Augusto.Lima-ext2@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2025-06-30 19:19:04</sys_created_on>
+        <sys_id>e4f853c0c362e65813c9f5cf050131d9</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>create Project Schedule Updates</sys_name>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_ux_data_broker_transform_e4f853c0c362e65813c9f5cf050131d9</sys_update_name>
+        <sys_updated_by>Augusto.Lima-ext2@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2025-06-30 19:35:55</sys_updated_on>
+    </sys_ux_data_broker_transform>
+</record_update>

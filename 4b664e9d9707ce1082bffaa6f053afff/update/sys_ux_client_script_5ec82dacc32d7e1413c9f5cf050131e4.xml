@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_client_script">
+    <sys_ux_client_script action="INSERT_OR_UPDATE">
+        <controller_preset/>
+        <includes/>
+        <macroponent display_value="1 Year Plan Record">5151f8eb971f4a1082bffaa6f053af31</macroponent>
+        <name>rich_text_10/html</name>
+        <preset/>
+        <required_translations>[]</required_translations>
+        <script><![CDATA[/**
+  * @param {params} params
+  * @param {api} params.api
+  * @param {TransformApiHelpers} params.helpers
+  */
+function evaluateProperty({api, helpers}) {
+
+    var strategic = api.data.values_tsp1_project.result.u_strategic_project.value;
+    var zbs = api.data.values_tsp1_project.result.u_engineering_project.value;
+
+  let htmlContent = `
+<style>
+    .question {
+        display: flex;
+        align-items: center;
+        font-size: 18px;
+        margin: 10px 0;
+    }
+    .icon {
+        margin-right: 10px;
+        font-size: 20px;
+        font-weight: bold;
+    }
+    .success {
+        color: limegreen;
+    }
+    .error {
+        color: orangered;
+    }
+    .missing-fields {
+        margin-left: 26px;
+        font-size: 16px;
+        font-weight: normal;
+        color: red;
+    }
+</style>
+
+<div id="questions-container">
+    <div class="question"><span class="icon" id="icon-pcr"></span> Is there a pending PCR?</div>
+    <div class="question"><span class="icon" id="icon-cbs"></span> Is there an uploaded CBS?</div> `;
+   
+    // if(strategic == 'yes' && zbs == 'yes'){
+    //     htmlContent += `<div class="question"><span class="icon" id="icon-fepScoping"></span> Is every discipline of the FEP checklist validated by the global SME (Area Owner) during Scoping?</div>`;
+    // }
+    
+    htmlContent += `
+    <div class="question"><span class="icon" id="icon-projectFields"></span> Are all fields on project charter completed?</div>
+</div>
+<div id="missing-fields" class="missing-fields"></div>
+`;
+
+var dataB = api.data.get_pcr_validation.output;
+
+const validationResults = {
+    pcr: dataB.pcr,
+    cbs: dataB.cbs,
+    projectFields: dataB.projectFields,
+    checkFEPScoping: dataB.checkFEPScoping
+};
+
+// Campos obrigatórios ausentes
+const missingFields = dataB.emptyFields;
+
+// Função para gerar o HTML do ícone ✔ ou ✘
+function getIconHtml(isValid) {
+    return `<span class="${isValid ? 'success icon' : 'error icon'}">${isValid ? '✔' : '✘'}</span>`;
+}
+
+// Substitui os placeholders pelos ícones corretos
+let processedHtml = htmlContent
+    .replace('<span class="icon" id="icon-pcr"></span>', getIconHtml(validationResults.pcr))
+    .replace('<span class="icon" id="icon-cbs"></span>', getIconHtml(validationResults.cbs))
+    // .replace('<span class="icon" id="icon-fepScoping"></span>',getIconHtml(validationResults.checkFEPScoping))
+    .replace('<span class="icon" id="icon-projectFields"></span>', getIconHtml(validationResults.projectFields))
+    .replace('<div id="missing-fields" class="missing-fields"></div>', 
+        missingFields.length > 0 
+            ? `<div id="missing-fields" class="missing-fields">Missing fields: ${missingFields.join(", ")}</div>` 
+            : ''
+    );
+    
+
+	return processedHtml;
+}]]></script>
+        <script_api_version>2.0.0</script_api_version>
+        <sys_class_name>sys_ux_client_script</sys_class_name>
+        <sys_created_by>BRAOO023959@ab-inbev.com</sys_created_by>
+        <sys_created_on>2025-11-28 03:56:52</sys_created_on>
+        <sys_id>5ec82dacc32d7e1413c9f5cf050131e4</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_name>rich_text_10/html</sys_name>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_ux_client_script_5ec82dacc32d7e1413c9f5cf050131e4</sys_update_name>
+        <sys_updated_by>C150148@ab-inbev.com</sys_updated_by>
+        <sys_updated_on>2025-11-28 19:02:04</sys_updated_on>
+        <target>macroponent</target>
+        <type>transform</type>
+    </sys_ux_client_script>
+</record_update>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_declarative_action_payload_mapping">
+    <sys_declarative_action_payload_mapping action="INSERT_OR_UPDATE">
+        <action_payload_definition display_value="Go to Project Management">fa4016c8c3781e9013c9f5cf050131b3</action_payload_definition>
+        <label>Go to Project Management Form</label>
+        <model display_value="Form">360935e9534723003eddddeeff7b127d</model>
+        <payload_map>EQ</payload_map>
+        <required_translations/>
+        <sys_class_name>sys_declarative_action_payload_mapping</sys_class_name>
+        <sys_created_by>Pedro.Coletta-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2024-09-17 17:56:48</sys_created_on>
+        <sys_id>05609ec8c3781e9013c9f5cf05013187</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Go to Project Management Form</sys_name>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_declarative_action_payload_mapping_05609ec8c3781e9013c9f5cf05013187</sys_update_name>
+        <sys_updated_by>Pedro.Coletta-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2024-09-17 17:56:48</sys_updated_on>
+    </sys_declarative_action_payload_mapping>
+</record_update>

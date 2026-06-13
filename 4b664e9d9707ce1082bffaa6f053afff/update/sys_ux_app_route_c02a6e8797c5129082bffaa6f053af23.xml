@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_app_route">
+    <sys_ux_app_route action="INSERT_OR_UPDATE">
+        <app_config/>
+        <description/>
+        <extension_point/>
+        <fields>table</fields>
+        <icon/>
+        <name>Knowledge Article Template Selector Modal</name>
+        <optional_parameters/>
+        <order>0</order>
+        <parent_macroponent display_value="List with Viewport">771aea8797c5129082bffaa6f053afaa</parent_macroponent>
+        <parent_macroponent_composition_element_id>modalContainerViewport</parent_macroponent_composition_element_id>
+        <route_type>kb_template_selector_modal</route_type>
+        <screen_type display_value="Knowledge Article Template Selector Modal">1df7d1fc475a511052aee522736d430e</screen_type>
+        <sys_class_name>sys_ux_app_route</sys_class_name>
+        <sys_created_by>Marcos.Michalski-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2024-10-09 13:46:42</sys_created_on>
+        <sys_id>c02a6e8797c5129082bffaa6f053af23</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Knowledge Article Template Selector Modal</sys_name>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_ux_app_route_c02a6e8797c5129082bffaa6f053af23</sys_update_name>
+        <sys_updated_by>Marcos.Michalski-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2024-10-09 13:46:42</sys_updated_on>
+    </sys_ux_app_route>
+</record_update>

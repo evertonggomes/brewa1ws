@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="91930135c3e8d61013c9f5cf05013187" sys_domain="global" table="tsp1_project" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>Victor.Pasqual-ext@ab-Inbev.com</sys_created_by>
+            <sys_created_on>2024-09-16 15:39:20</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>fd57a4f3c3a8169013c9f5cf050131a8</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="tsp1_project" name="tsp1_project" sys_domain="global" view="1c930df1c3e8d61013c9f5cf0501315e">91930135c3e8d61013c9f5cf05013187</sys_ui_form>
+            <sys_ui_section caption="PROJECT CHARTER" display_value="PROJECT CHARTER" name="tsp1_project" sys_domain="global" view="1c930df1c3e8d61013c9f5cf0501315e">3557a4f3c3a8169013c9f5cf050131a4</sys_ui_section>
+            <sys_updated_by>Victor.Pasqual-ext@ab-Inbev.com</sys_updated_by>
+            <sys_updated_on>2024-09-16 15:39:20</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>1</position>
+            <sys_created_by>Victor.Pasqual-ext@ab-Inbev.com</sys_created_by>
+            <sys_created_on>2024-09-16 15:39:20</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>bd57a4f3c3a8169013c9f5cf050131a9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="tsp1_project" name="tsp1_project" sys_domain="global" view="1c930df1c3e8d61013c9f5cf0501315e">91930135c3e8d61013c9f5cf05013187</sys_ui_form>
+            <sys_ui_section caption="FINANCIAL INFORMATION" display_value="FINANCIAL INFORMATION" name="tsp1_project" sys_domain="global" view="1c930df1c3e8d61013c9f5cf0501315e">3557a4f3c3a8169013c9f5cf050131a6</sys_ui_section>
+            <sys_updated_by>Victor.Pasqual-ext@ab-Inbev.com</sys_updated_by>
+            <sys_updated_on>2024-09-16 15:39:20</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>2</position>
+            <sys_created_by>Victor.Pasqual-ext@ab-Inbev.com</sys_created_by>
+            <sys_created_on>2024-09-16 15:39:20</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>b957a4f3c3a8169013c9f5cf050131bf</sys_id>
+            <sys_mod_count>1</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="tsp1_project" name="tsp1_project" sys_domain="global" view="1c930df1c3e8d61013c9f5cf0501315e">91930135c3e8d61013c9f5cf05013187</sys_ui_form>
+            <sys_ui_section caption="PROJECT TEAM" display_value="PROJECT TEAM" name="tsp1_project" sys_domain="global" view="f4070a511347ce102cfb53edd918fafd">3d57a4f3c3a8169013c9f5cf050131a7</sys_ui_section>
+            <sys_updated_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_updated_by>
+            <sys_updated_on>2024-10-16 13:05:16</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>tsp1_project</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>Harrison.Pinchieri-ext@ab-Inbev.com</sys_created_by>
+            <sys_created_on>2024-09-10 12:35:37</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>91930135c3e8d61013c9f5cf05013187</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>tsp1_project</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+            <sys_update_name>sys_ui_form_sections_91930135c3e8d61013c9f5cf05013187</sys_update_name>
+            <sys_updated_by>Harrison.Pinchieri-ext@ab-Inbev.com</sys_updated_by>
+            <sys_updated_on>2024-09-10 12:35:37</sys_updated_on>
+            <sys_user/>
+            <view display_value="Workspace Brew Assets" name="workspace_brew_assets">1c930df1c3e8d61013c9f5cf0501315e</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>

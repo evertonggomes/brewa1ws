@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_data_broker_transform">
+    <sys_ux_data_broker_transform action="INSERT_OR_UPDATE">
+        <acl_failure_result/>
+        <api_name>x_anbib_brew_works.Get Schedule Execution Day</api_name>
+        <batch_exclude>false</batch_exclude>
+        <description/>
+        <mutates_server_data>false</mutates_server_data>
+        <name>Get Schedule Execution Day</name>
+        <output_schema/>
+        <private>false</private>
+        <props>[&#13;
+    {&#13;
+        "name": "projectID",&#13;
+        "label": "Project ID",&#13;
+        "description": "",&#13;
+        "readOnly": false,&#13;
+        "fieldType": "string",&#13;
+        "mandatory": true,&#13;
+        "defaultValue": ""&#13;
+    }&#13;
+]</props>
+        <required_translations>[ {
+  "message" : "Project ID",
+  "comment" : ""
+} ]</required_translations>
+        <schema_version>1.0.0</schema_version>
+        <script><![CDATA[function getSchedule(input) {
+    re = {};
+    var project = input.projectID;
+    var scheduleExecutionToday = new global.BrewAssetsFormAjax().getScheduleExecutionDay(project);
+    if (scheduleExecutionToday) {
+        re.result = 'yes';
+    } else {
+        re.result = 'no';
+    }
+    return re;
+}]]></script>
+        <sys_class_name>sys_ux_data_broker_transform</sys_class_name>
+        <sys_created_by>Augusto.Lima-ext2@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2025-06-27 19:58:57</sys_created_on>
+        <sys_id>f5d3c0d7c3d2e61813c9f5cf050131bd</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_name>Get Schedule Execution Day</sys_name>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_ux_data_broker_transform_f5d3c0d7c3d2e61813c9f5cf050131bd</sys_update_name>
+        <sys_updated_by>Augusto.Lima-ext2@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2025-06-30 18:51:11</sys_updated_on>
+    </sys_ux_data_broker_transform>
+</record_update>

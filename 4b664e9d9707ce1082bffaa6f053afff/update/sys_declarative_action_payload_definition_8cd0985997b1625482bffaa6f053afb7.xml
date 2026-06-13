@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_declarative_action_payload_definition">
+    <sys_declarative_action_payload_definition action="INSERT_OR_UPDATE">
+        <action_key>DA_FUNDS#PCR</action_key>
+        <applicable_to>d91731a9534723003eddddeeff7b121c</applicable_to>
+        <description/>
+        <label>DA_FUNDS#PCR</label>
+        <payload_field_table>var__m_sys_declarative_action_payload_field_8cd0985997b1625482bffaa6f053afb7</payload_field_table>
+        <payload_template/>
+        <sys_class_name>sys_declarative_action_payload_definition</sys_class_name>
+        <sys_created_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2025-05-27 19:06:16</sys_created_on>
+        <sys_id>8cd0985997b1625482bffaa6f053afb7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>DA_FUNDS#PCR</sys_name>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_declarative_action_payload_definition_8cd0985997b1625482bffaa6f053afb7</sys_update_name>
+        <sys_updated_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2025-05-27 19:06:16</sys_updated_on>
+    </sys_declarative_action_payload_definition>
+</record_update>

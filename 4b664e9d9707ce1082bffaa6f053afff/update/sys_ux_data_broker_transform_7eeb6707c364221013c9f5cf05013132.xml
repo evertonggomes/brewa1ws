@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_data_broker_transform">
+    <sys_ux_data_broker_transform action="INSERT_OR_UPDATE">
+        <acl_failure_result/>
+        <api_name>x_anbib_brew_works.Get PCR Validation</api_name>
+        <batch_exclude>false</batch_exclude>
+        <description/>
+        <mutates_server_data>false</mutates_server_data>
+        <name>Get PCR Validation</name>
+        <output_schema/>
+        <private>false</private>
+        <props>[&#13;
+    {&#13;
+        "name":"recordID",&#13;
+        "label":"Record ID",&#13;
+        "description":"Enter the sysID of the current record",&#13;
+        "readOnly":"false",&#13;
+        "fieldType":"string",&#13;
+        "mandatory":true,&#13;
+        "defaultValue":""&#13;
+    }&#13;
+]</props>
+        <required_translations>[ {
+  "message" : "Enter the sysID of the current record",
+  "comment" : ""
+}, {
+  "message" : "Record ID",
+  "comment" : ""
+} ]</required_translations>
+        <schema_version>1.0.0</schema_version>
+        <script><![CDATA[function transform(input) {
+    const recordID = input.recordID;
+	var checkPCR = new global.BrewAssetsFormUtils();
+	var result = checkPCR.validatePCR(recordID);
+	return result;
+}]]></script>
+        <sys_class_name>sys_ux_data_broker_transform</sys_class_name>
+        <sys_created_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2025-04-01 18:15:18</sys_created_on>
+        <sys_id>7eeb6707c364221013c9f5cf05013132</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_name>Get PCR Validation</sys_name>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_ux_data_broker_transform_7eeb6707c364221013c9f5cf05013132</sys_update_name>
+        <sys_updated_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2025-04-01 18:31:23</sys_updated_on>
+    </sys_ux_data_broker_transform>
+</record_update>

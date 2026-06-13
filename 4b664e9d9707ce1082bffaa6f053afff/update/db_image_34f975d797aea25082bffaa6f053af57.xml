@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="db_image">
+    <db_image action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <category/>
+        <format/>
+        <height/>
+        <image>e01a79d797aea25082bffaa6f053aff8</image>
+        <name>x_anbib_brew_works.brewAssetsLogoBlack.svg</name>
+        <size_bytes>3058</size_bytes>
+        <sys_class_name>db_image</sys_class_name>
+        <sys_created_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2025-07-10 14:40:24</sys_created_on>
+        <sys_id>34f975d797aea25082bffaa6f053af57</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>x_anbib_brew_works.brewAssetsLogoBlack.svg</sys_name>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>db_image_34f975d797aea25082bffaa6f053af57</sys_update_name>
+        <sys_updated_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2025-07-10 14:40:33</sys_updated_on>
+        <thumbnail/>
+        <width/>
+    </db_image>
+    <sys_attachment action="INSERT_OR_UPDATE">
+        <average_image_color/>
+        <chunk_size_bytes>700000</chunk_size_bytes>
+        <compressed>true</compressed>
+        <content_type>image/svg+xml</content_type>
+        <encryption_context/>
+        <file_name>image</file_name>
+        <hash>7bbcb63c1673ad72cf04b5df1151a7492143f327b0496f05c9808cc9a260c658</hash>
+        <image_height/>
+        <image_width/>
+        <size_bytes>3058</size_bytes>
+        <size_compressed>1443</size_compressed>
+        <state>available</state>
+        <sys_created_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2025-07-10 14:40:32</sys_created_on>
+        <sys_id>e01a79d797aea25082bffaa6f053aff8</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2025-07-10 14:40:33</sys_updated_on>
+        <table_name>ZZ_YYdb_image</table_name>
+        <table_sys_id>34f975d797aea25082bffaa6f053af57</table_sys_id>
+        <u_active_incident>false</u_active_incident>
+    </sys_attachment>
+</record_update>

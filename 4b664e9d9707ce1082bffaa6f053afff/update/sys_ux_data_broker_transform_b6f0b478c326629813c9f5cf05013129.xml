@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_data_broker_transform">
+    <sys_ux_data_broker_transform action="INSERT_OR_UPDATE">
+        <acl_failure_result/>
+        <api_name>x_anbib_brew_works.Approve Or Reject 1YP</api_name>
+        <batch_exclude>false</batch_exclude>
+        <description/>
+        <mutates_server_data>false</mutates_server_data>
+        <name>Approve Or Reject 1YP</name>
+        <output_schema/>
+        <private>false</private>
+        <props>[&#13;
+    {&#13;
+        "name": "selectedItems",&#13;
+        "label": "Selected Items",&#13;
+        "description": "",&#13;
+        "readOnly": false,&#13;
+        "fieldType": "string",&#13;
+        "mandatory": true,&#13;
+        "defaultValue": ""&#13;
+    },&#13;
+    {&#13;
+        "name": "action",&#13;
+        "label": "Action",&#13;
+        "description": "",&#13;
+        "readOnly": false,&#13;
+        "fieldType": "string",&#13;
+        "mandatory": true,&#13;
+        "defaultValue": ""&#13;
+    }&#13;
+]</props>
+        <required_translations>[ {
+  "message" : "Action",
+  "comment" : ""
+}, {
+  "message" : "Selected Items",
+  "comment" : ""
+} ]</required_translations>
+        <schema_version>1.0.0</schema_version>
+        <script><![CDATA[function updateItems(input){
+	var items = input.selectedItems;
+	var action = input.action.toString();
+	
+	if(action == "preApprove"){
+		updateRegister("pre_approved");
+	}else if(action == "preReject"){
+		updateRegister("pre_rejected");
+	}else if(action == "remove"){
+		updateRegister("removed");
+	}
+
+	function updateRegister(value) {
+		try {
+			var inputs = {};
+			inputs['selecteditems'] = items; // String 
+			inputs['fieldvalue'] = value; // String 
+
+			var result = sn_fd.FlowAPI.getRunner().subflow('x_anbib_brew_asset.brew_assets__new_1yp_actions').inForeground().withInputs(inputs).run();
+			var outputs = result.getOutputs();
+			return outputs;
+
+		} catch (ex) {
+			var message = ex.getMessage();
+			gs.error(message);
+			return message;
+		}
+    }	
+}]]></script>
+        <sys_class_name>sys_ux_data_broker_transform</sys_class_name>
+        <sys_created_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2025-07-02 16:23:16</sys_created_on>
+        <sys_id>b6f0b478c326629813c9f5cf05013129</sys_id>
+        <sys_mod_count>54</sys_mod_count>
+        <sys_name>Approve Or Reject 1YP</sys_name>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_ux_data_broker_transform_b6f0b478c326629813c9f5cf05013129</sys_update_name>
+        <sys_updated_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2026-05-26 12:57:20</sys_updated_on>
+    </sys_ux_data_broker_transform>
+</record_update>

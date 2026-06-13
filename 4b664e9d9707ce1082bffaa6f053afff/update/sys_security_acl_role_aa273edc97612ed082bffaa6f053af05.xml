@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>Augusto.Lima-ext2@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2025-05-12 18:24:50</sys_created_on>
+        <sys_id>aa273edc97612ed082bffaa6f053af05</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>.tsp1_project_user</sys_name>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_security_acl display_value="814c2a98c32122d413c9f5cf050131df">0917badc97612ed082bffaa6f053af4b</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_aa273edc97612ed082bffaa6f053af05</sys_update_name>
+        <sys_updated_by>Augusto.Lima-ext2@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2025-05-12 18:24:50</sys_updated_on>
+        <sys_user_role display_value="tsp1_project_user" name="tsp1_project_user">64a2aa1297310200370632d7b3ac4a7e</sys_user_role>
+    </sys_security_acl_role>
+</record_update>

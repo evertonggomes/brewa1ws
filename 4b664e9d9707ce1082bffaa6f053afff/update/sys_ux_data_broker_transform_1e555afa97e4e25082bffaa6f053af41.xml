@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_data_broker_transform">
+    <sys_ux_data_broker_transform action="INSERT_OR_UPDATE">
+        <acl_failure_result/>
+        <api_name>x_anbib_brew_works.Get Current Delta Value</api_name>
+        <batch_exclude>false</batch_exclude>
+        <description/>
+        <mutates_server_data>false</mutates_server_data>
+        <name>Get Current Delta Value</name>
+        <output_schema/>
+        <private>false</private>
+        <props>[&#13;
+    {&#13;
+        "name": "sysId",&#13;
+        "label": "Project Sys Id",&#13;
+        "description": "",&#13;
+        "readOnly": false,&#13;
+        "fieldType": "string",&#13;
+        "mandatory": true,&#13;
+        "defaultValue": ""&#13;
+    }&#13;
+]</props>
+        <required_translations>[ {
+  "message" : "Project Sys Id",
+  "comment" : ""
+} ]</required_translations>
+        <schema_version>1.0.0</schema_version>
+        <script><![CDATA[function transform(input) {
+
+    var projectId = input.sysId;
+
+    var grProject = new GlideRecord("tsp1_project");
+    grProject.get(projectId);
+
+    var utils = new global.BrewAssetsScheduleControlReportHelper();
+    var currentDeltaValue = utils.calculateDeltaValue(grProject);
+
+
+    return parseFloat(currentDeltaValue);
+}]]></script>
+        <sys_class_name>sys_ux_data_broker_transform</sys_class_name>
+        <sys_created_by>Erick.Alves-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2025-03-31 17:32:41</sys_created_on>
+        <sys_id>1e555afa97e4e25082bffaa6f053af41</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_name>Get Current Delta Value</sys_name>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_ux_data_broker_transform_1e555afa97e4e25082bffaa6f053af41</sys_update_name>
+        <sys_updated_by>Pedro.Terencio-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2025-04-04 19:38:19</sys_updated_on>
+    </sys_ux_data_broker_transform>
+</record_update>

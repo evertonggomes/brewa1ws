@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_app_route">
+    <sys_ux_app_route action="INSERT_OR_UPDATE">
+        <app_config display_value="Brew Assets App Config">41074a515d47ce1057d68de2fa854f14</app_config>
+        <description/>
+        <extension_point/>
+        <fields>table</fields>
+        <icon/>
+        <name>TM Import Cost Control List</name>
+        <optional_parameters>listId</optional_parameters>
+        <order>0</order>
+        <parent_macroponent display_value="Workspace App Shell">c276387cc331101080d6d3658940ddd2</parent_macroponent>
+        <parent_macroponent_composition_element_id/>
+        <route_type>tm-import-cost-control-list</route_type>
+        <screen_type display_value="TM Import Cost Control List">848d8ac3c3b0fad013c9f5cf0501312f</screen_type>
+        <sys_class_name>sys_ux_app_route</sys_class_name>
+        <sys_created_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2025-10-29 17:48:14</sys_created_on>
+        <sys_id>8c8d8ac3c3b0fad013c9f5cf05013131</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>TM Import Cost Control List</sys_name>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_ux_app_route_8c8d8ac3c3b0fad013c9f5cf05013131</sys_update_name>
+        <sys_updated_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2025-10-30 18:26:55</sys_updated_on>
+    </sys_ux_app_route>
+</record_update>

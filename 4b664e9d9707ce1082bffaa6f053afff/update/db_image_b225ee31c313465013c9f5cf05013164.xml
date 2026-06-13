@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="db_image">
+    <db_image action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <category>general</category>
+        <format>png</format>
+        <height>252</height>
+        <image>e3ff04b097678e5082bffaa6f053af1c</image>
+        <name>x_anbib_brew_works.brewAssetsHeaderLogo.png</name>
+        <size_bytes>35755</size_bytes>
+        <sys_class_name>db_image</sys_class_name>
+        <sys_created_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2024-07-10 16:23:15</sys_created_on>
+        <sys_id>b225ee31c313465013c9f5cf05013164</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_name>x_anbib_brew_works.brewAssetsHeaderLogo.png</sys_name>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>db_image_b225ee31c313465013c9f5cf05013164</sys_update_name>
+        <sys_updated_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2024-07-19 13:12:45</sys_updated_on>
+        <thumbnail/>
+        <width>304</width>
+    </db_image>
+    <sys_attachment action="INSERT_OR_UPDATE">
+        <average_image_color>#ffcb34</average_image_color>
+        <chunk_size_bytes>700000</chunk_size_bytes>
+        <compressed>true</compressed>
+        <content_type>image/png</content_type>
+        <encryption_context/>
+        <file_name>image</file_name>
+        <hash>499413a55a5494dc08ea48469449ac828a8c18523dbe96f0fd5d1737f5c80128</hash>
+        <image_height>252</image_height>
+        <image_width>304</image_width>
+        <size_bytes>35755</size_bytes>
+        <size_compressed>35788</size_compressed>
+        <state>available</state>
+        <sys_created_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2024-07-19 13:12:45</sys_created_on>
+        <sys_id>e3ff04b097678e5082bffaa6f053af1c</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_updated_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2024-07-19 13:12:45</sys_updated_on>
+        <table_name>ZZ_YYdb_image</table_name>
+        <table_sys_id>b225ee31c313465013c9f5cf05013164</table_sys_id>
+        <u_active_incident>false</u_active_incident>
+    </sys_attachment>
+</record_update>

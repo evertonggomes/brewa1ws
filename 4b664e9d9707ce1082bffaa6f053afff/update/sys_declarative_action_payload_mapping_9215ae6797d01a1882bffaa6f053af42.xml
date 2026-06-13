@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_declarative_action_payload_mapping">
+    <sys_declarative_action_payload_mapping action="INSERT_OR_UPDATE">
+        <action_payload_definition display_value="Redirect to Link">9cc4a62797d01a1882bffaa6f053af1b</action_payload_definition>
+        <label>Redirect to Link  Related List</label>
+        <model display_value="Related List">d91731a9534723003eddddeeff7b121c</model>
+        <payload_map>EQ</payload_map>
+        <required_translations/>
+        <sys_class_name>sys_declarative_action_payload_mapping</sys_class_name>
+        <sys_created_by>Pedro.Terencio-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2024-09-03 19:54:36</sys_created_on>
+        <sys_id>9215ae6797d01a1882bffaa6f053af42</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Redirect to Link  Related List</sys_name>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_declarative_action_payload_mapping_9215ae6797d01a1882bffaa6f053af42</sys_update_name>
+        <sys_updated_by>Pedro.Terencio-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2024-09-03 19:54:36</sys_updated_on>
+    </sys_declarative_action_payload_mapping>
+</record_update>

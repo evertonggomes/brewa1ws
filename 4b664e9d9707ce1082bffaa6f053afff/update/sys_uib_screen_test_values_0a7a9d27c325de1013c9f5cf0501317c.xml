@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_uib_screen_test_values">
+    <sys_uib_screen_test_values action="INSERT_OR_UPDATE">
+        <macroponent_config>{
+    "1a3364d2439d211017b739603ab8f23e": {
+        "inputData": null,
+        "sortCategoriesArray": null
+    },
+    "5865e308432021105571609dc7b8f23b": {
+        "allRecordsSelected": false,
+        "columnFilteringPopoverDisplay": "allowBoth",
+        "columnLimit": 15,
+        "columns": "short_description,u_project_code,u_abi_zone,u_bunext_year,u_global_initiative,u_full_ria,u_isfull_ria,u_status_approval,u_zone_approval,u_global_approval",
+        "currentPage": 0,
+        "enableCellFiltering": true,
+        "enableColumnSorting": true,
+        "enableDeclarativeActions": true,
+        "enableDotWalk": true,
+        "enableLiveList": false,
+        "enableQuickEdit": false,
+        "enableReferenceLinks": true,
+        "fetchHighlightedValues": true,
+        "filter": "",
+        "fixedFilter": "",
+        "groupBy": "",
+        "onlyEnableSelectionWhenRequiredByActions": true,
+        "rowLimit": 15,
+        "table": "tsp1_project",
+        "listTitle": "My Approvals",
+        "actionConfigId": "@context.app.actionConfigId",
+        "highlightedValueConfigId": "8db6365c535130108e4dddeeff7b1296"
+    },
+    "1yp": "true"
+}</macroponent_config>
+        <screen display_value="Brew Assets Dashboard">c27a9d27c325de1013c9f5cf05013178</screen>
+        <sys_class_name>sys_uib_screen_test_values</sys_class_name>
+        <sys_created_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2024-11-04 17:47:01</sys_created_on>
+        <sys_id>0a7a9d27c325de1013c9f5cf0501317c</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_uib_screen_test_values_0a7a9d27c325de1013c9f5cf0501317c</sys_update_name>
+        <sys_updated_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2024-12-05 19:36:36</sys_updated_on>
+    </sys_uib_screen_test_values>
+</record_update>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_client_script">
+    <sys_ux_client_script action="INSERT_OR_UPDATE">
+        <controller_preset/>
+        <includes/>
+        <macroponent display_value="Home">09a50e1d97a12e1082bffaa6f053af71</macroponent>
+        <name>rich_text_1/now_default/html</name>
+        <preset/>
+        <required_translations>[]</required_translations>
+        <script><![CDATA[/**
+  * @param {params} params
+  * @param {api} params.api
+  * @param {TransformApiHelpers} params.helpers
+  */
+function evaluateProperty({api, helpers}) {
+  const welcomeHTMLTemplate = `
+  <p style="font-family: Cabin, Arial, sans-serif, sans-serif; font-weight: 400; font-size: 24px; line-height: 32px; letter-spacing: 0px; color: #FFC629; margin: 0;">
+  Welcome, <strong style="font-weight: 700;">{{name}}</strong>
+  </p>
+  <p style="font-family: Cabin, Arial, sans-serif, sans-serif; font-weight: 400; font-size: 16px; line-height: 24px; letter-spacing: 0px; color: #FFFFFF; margin-top: 4px;">
+  Your PCR status: <strong>{{pcrApproval}} need your approval</strong> and <strong>{{pcrReview}} are under review.</strong>
+  </p>
+  `;
+
+  // Substituir "{{name}}" pela variável desejada
+  const name = api.context.session.user.firstName;
+  const pcrApproval = api.data.get_pcrs_total_approve.output.data.GlideAggregate_Query[0].count;
+  const pcrReview = api.data.get_pcrs_total_requested.output.data.GlideAggregate_Query[0].count;
+  var welcomeHTML = welcomeHTMLTemplate.replace("{{name}}", name);
+  welcomeHTML = welcomeHTML.replace("{{pcrApproval}}", pcrApproval);
+  welcomeHTML = welcomeHTML.replace("{{pcrReview}}", pcrReview);
+	return welcomeHTML;
+}]]></script>
+        <script_api_version>2.0.0</script_api_version>
+        <sys_class_name>sys_ux_client_script</sys_class_name>
+        <sys_created_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2025-05-15 17:56:26</sys_created_on>
+        <sys_id>1aa5861d97a12e1082bffaa6f053afef</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_name>rich_text_1/now_default/html</sys_name>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_ux_client_script_1aa5861d97a12e1082bffaa6f053afef</sys_update_name>
+        <sys_updated_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2025-07-10 18:25:24</sys_updated_on>
+        <target>macroponent</target>
+        <type>transform</type>
+    </sys_ux_client_script>
+</record_update>

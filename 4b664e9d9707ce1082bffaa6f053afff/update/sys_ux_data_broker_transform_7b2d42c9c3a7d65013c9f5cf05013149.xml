@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_data_broker_transform">
+    <sys_ux_data_broker_transform action="INSERT_OR_UPDATE">
+        <acl_failure_result/>
+        <api_name>x_anbib_brew_works.Expense lines SUM year's project</api_name>
+        <batch_exclude>false</batch_exclude>
+        <description/>
+        <mutates_server_data>false</mutates_server_data>
+        <name>Expense lines SUM year's project</name>
+        <output_schema/>
+        <private>false</private>
+        <props>[    &#13;
+     {&#13;
+        "name": "project_id",&#13;
+        "label": "Project Sysid",&#13;
+        "description": "The value of project's sys id",&#13;
+        "readOnly": false,&#13;
+        "fieldType": "string",&#13;
+        "mandatory": true,&#13;
+        "defaultValue": ""&#13;
+    },&#13;
+    {&#13;
+        "name": "capex_year",&#13;
+        "label": "Capex Spend Start Year",&#13;
+        "description": "The value of Capex Spend Start Year",&#13;
+        "readOnly": false,&#13;
+        "fieldType": "string",&#13;
+        "mandatory": true,&#13;
+        "defaultValue": ""&#13;
+    }&#13;
+]</props>
+        <required_translations>[ {
+  "message" : "Capex Spend Start Year",
+  "comment" : ""
+}, {
+  "message" : "Project Sysid",
+  "comment" : ""
+}, {
+  "message" : "The value of Capex Spend Start Year",
+  "comment" : ""
+}, {
+  "message" : "The value of project's sys id",
+  "comment" : ""
+} ]</required_translations>
+        <schema_version>1.0.0</schema_version>
+        <script><![CDATA[function brew(input){
+	const projectId = input.project_id;
+	const capexYear = input.capex_year.slice(2,4);
+	const query = `source_id=${projectId}^state=processed^dateBETWEENjavascript:gs.dateGenerate('20${capexYear}-01-01','start')@javascript:gs.dateGenerate('20${capexYear}-12-31','end')`;
+	
+	let result = 0;
+	const gaExpense = new GlideAggregate('fm_expense_line'); 
+	gaExpense.setGroup(false);
+	gaExpense.addAggregate('SUM', 'amount'); 
+	gaExpense.addEncodedQuery(query);
+	gaExpense.query();
+
+	while(gaExpense.next()){
+		result = gaExpense.getAggregate('SUM', 'amount');
+	}
+
+	return result;
+}]]></script>
+        <sys_class_name>sys_ux_data_broker_transform</sys_class_name>
+        <sys_created_by>Pedro.Terencio-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2025-02-04 13:09:50</sys_created_on>
+        <sys_id>7b2d42c9c3a7d65013c9f5cf05013149</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_name>Expense lines SUM year's project</sys_name>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_ux_data_broker_transform_7b2d42c9c3a7d65013c9f5cf05013149</sys_update_name>
+        <sys_updated_by>Cristiano.Elias-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2025-02-05 20:23:51</sys_updated_on>
+    </sys_ux_data_broker_transform>
+</record_update>

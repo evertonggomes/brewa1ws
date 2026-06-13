@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <active>false</active>
+        <api_name>x_anbib_brew_works.CapexToolBrewAssetsPersistence</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>CapexToolBrewAssetsPersistence</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var CapexToolBrewAssetsPersistence = Class.create();
+CapexToolBrewAssetsPersistence.prototype = {
+    initialize: function() {
+    },
+
+	updateRegister: function(registerID){
+		var grDemand = new GlideRecord('tsp1_demand');
+		grDemand.addEncodedQuery('u_business_case_status=ready_for_approval^sys_idIN' + registerID);
+		grDemand.query();
+		while(grDemand.next()){
+			grDemand.setValue('u_business_case_status','approval_process');
+			grDemand.update();
+		}
+
+		return true;
+	},
+
+    type: 'CapexToolBrewAssetsPersistence'
+};]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2024-08-08 13:15:24</sys_created_on>
+        <sys_id>ebff4b0f97b30e5082bffaa6f053afb0</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>CapexToolBrewAssetsPersistence</sys_name>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_script_include_ebff4b0f97b30e5082bffaa6f053afb0</sys_update_name>
+        <sys_updated_by>Cristiano.Elias-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2024-09-14 11:37:25</sys_updated_on>
+    </sys_script_include>
+</record_update>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_tab">
+    <par_dashboard_tab action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <background_color/>
+        <dashboard display_value="Brew Assets Dashboard --old">825d21e6c3e9965013c9f5cf05013163</dashboard>
+        <name>RIA Submission</name>
+        <order>6</order>
+        <sys_class_name>par_dashboard_tab</sys_class_name>
+        <sys_created_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2024-12-10 16:56:24</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>271866c3c39e9a1013c9f5cf05013119</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>RIA Submission</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>par_dashboard_tab_271866c3c39e9a1013c9f5cf05013119</sys_update_name>
+        <sys_updated_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2024-12-10 16:56:24</sys_updated_on>
+    </par_dashboard_tab>
+</record_update>

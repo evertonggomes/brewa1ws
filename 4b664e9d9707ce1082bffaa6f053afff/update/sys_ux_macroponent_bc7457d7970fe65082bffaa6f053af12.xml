@@ -1,0 +1,841 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_macroponent">
+    <sys_ux_macroponent action="INSERT_OR_UPDATE">
+        <associated_types/>
+        <bundles>[]</bundles>
+        <category>page</category>
+        <component_dependencies/>
+        <composition>[
+    {
+        "definition": {
+            "id": "d356d14b6e293a3020a244b63d278d8f",
+            "type": "MACROPONENT"
+        },
+        "elementLabel": "Container 2",
+        "elementId": "container_2",
+        "eventMappings": [],
+        "propertyValues": {
+            "ariaRegionName": {
+                "type": "TRANSLATION_LITERAL",
+                "value": {
+                    "code": null,
+                    "message": "",
+                    "comment": ""
+                }
+            },
+            "includeAriaHeading": {
+                "type": "JSON_LITERAL",
+                "value": false
+            },
+            "ariaRegionHeadingLevel": {
+                "type": "JSON_LITERAL",
+                "value": "1"
+            },
+            "type": {
+                "type": "JSON_LITERAL",
+                "value": "section"
+            },
+            "ariaRole": {
+                "type": "JSON_LITERAL",
+                "value": ""
+            },
+            "hideEmptyStateUi": {
+                "type": "JSON_LITERAL",
+                "value": true
+            },
+            "slotWrapperBehavior": {
+                "type": "JSON_LITERAL",
+                "value": "fullheight"
+            }
+        },
+        "isHidden": {
+            "type": "JSON_LITERAL",
+            "value": null
+        },
+        "preset": null,
+        "slot": null,
+        "styles": {
+            "default": {
+                "padding-left": "24px",
+                "padding-top": "24px",
+                "padding-bottom": "12px"
+            },
+            "queries": [
+                {
+                    "queryId": "custom_ff_1",
+                    "value": {
+                        "height": "auto"
+                    }
+                }
+            ]
+        },
+        "overrides": {
+            "composition": [
+                {
+                    "elementId": "record_header_1",
+                    "definition": {
+                        "id": "4d537db98a05adaf55f9e219c50d1358",
+                        "type": "MACROPONENT"
+                    },
+                    "preset": null,
+                    "elementLabel": "Record header 1",
+                    "eventMappings": [],
+                    "propertyValues": {
+                        "table": {
+                            "type": "JSON_LITERAL",
+                            "value": "project_change_request"
+                        },
+                        "sysId": {
+                            "type": "JSON_LITERAL",
+                            "value": null
+                        },
+                        "workspaceConfigId": {
+                            "type": "JSON_LITERAL",
+                            "value": ""
+                        },
+                        "primaryValue": {
+                            "type": "TRANSLATION_LITERAL",
+                            "value": {
+                                "code": null,
+                                "message": "Create New PCR",
+                                "comment": ""
+                            }
+                        },
+                        "subHeadingValue": {
+                            "type": "TRANSLATION_LITERAL",
+                            "value": {
+                                "code": null,
+                                "message": "",
+                                "comment": ""
+                            }
+                        },
+                        "secondaryItems": {
+                            "type": "LIST_CONTAINER",
+                            "container": []
+                        },
+                        "headerImageItem": {
+                            "type": "JSON_LITERAL",
+                            "value": null
+                        },
+                        "hideTagsValue": {
+                            "type": "JSON_LITERAL",
+                            "value": false
+                        },
+                        "recordTags": {
+                            "type": "JSON_LITERAL",
+                            "value": null
+                        },
+                        "headingLevel": {
+                            "type": "JSON_LITERAL",
+                            "value": "1"
+                        }
+                    },
+                    "isHidden": {
+                        "type": "JSON_LITERAL",
+                        "value": null
+                    },
+                    "slot": null,
+                    "styles": {
+                        "default": {
+                            "max-width": "100%"
+                        }
+                    }
+                },
+                {
+                    "elementId": "stylized_text_1",
+                    "definition": {
+                        "id": "4335ba6dca80378f7ba7a67cd6667bec",
+                        "type": "MACROPONENT"
+                    },
+                    "preset": null,
+                    "elementLabel": "Stylized text 1",
+                    "eventMappings": [],
+                    "propertyValues": {
+                        "text": {
+                            "type": "TRANSLATION_LITERAL",
+                            "value": {
+                                "code": null,
+                                "message": "Complete the form and submit your project change request at the bottom of the page. You’ll be able to track its approval status afterwards.",
+                                "comment": ""
+                            }
+                        },
+                        "tag": {
+                            "type": "JSON_LITERAL",
+                            "value": "span"
+                        },
+                        "css": {
+                            "type": "JSON_LITERAL",
+                            "value": "* {\r\n    white-space: normal;\r\n    word-break: break-all;\r\n    hyphens: auto;\r\n    overflow: hidden;\r\n    text-overflow: ellipsis;\r\n    display: -webkit-box;\r\n    -webkit-box-orient: vertical;\r\n    -webkit-line-clamp: 1;\r\n    font-size: 1rem;\r\n    line-height: 1.25;\r\n}"
+                        },
+                        "configAria": {
+                            "type": "MAP_CONTAINER",
+                            "container": {}
+                        }
+                    },
+                    "isHidden": {
+                        "type": "JSON_LITERAL",
+                        "value": null
+                    },
+                    "slot": null,
+                    "styles": {
+                        "default": {
+                            "margin-top": "10px"
+                        }
+                    }
+                }
+            ],
+            "layout": {
+                "default": {
+                    "type": "flex",
+                    "root": null,
+                    "children": null,
+                    "rules": null,
+                    "styles": {
+                        "display": "flex",
+                        "flex-direction": "column"
+                    },
+                    "items": [
+                        {
+                            "element_id": "record_header_1"
+                        },
+                        {
+                            "element_id": "stylized_text_1"
+                        }
+                    ],
+                    "templateId": "5832fd4d53c31010e6bcddeeff7b12db"
+                },
+                "version": "3.1.0",
+                "queries": [
+                    {
+                        "queryId": "custom_ff_1",
+                        "layout": {
+                            "styles": {
+                                "height": "auto"
+                            },
+                            "type": "flex",
+                            "items": []
+                        }
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "definition": {
+            "id": "b324da974cef96f2db1d484cfeda4e3e",
+            "type": "MACROPONENT_VIEWPORT"
+        },
+        "elementLabel": "Tabs 1",
+        "elementId": "tabs_1",
+        "eventMappings": [],
+        "propertyValues": {
+            "dynamicTabData": {
+                "type": "JSON_LITERAL",
+                "value": null
+            },
+            "defaultRoute": {
+                "type": "JSON_LITERAL",
+                "value": null
+            },
+            "viewportConfiguration": {
+                "type": "JSON_LITERAL",
+                "value": {
+                    "validation": {
+                        "name": {
+                            "required": true
+                        },
+                        "order": {
+                            "required": false
+                        },
+                        "icon": {
+                            "required": false
+                        }
+                    },
+                    "enableDataDrivenTabs": true
+                }
+            },
+            "selectedTab": {
+                "type": "JSON_LITERAL",
+                "value": null
+            },
+            "selectedTabIndex": {
+                "type": "JSON_LITERAL",
+                "value": null
+            },
+            "tabStyles": {
+                "type": "JSON_LITERAL",
+                "value": ".tabset-tabs{\n\n}\n.tabset-container{\n margin-top: -7.5vw;\n clip-path: inset(7.5vw 0px 0px);\n}\n\n@media (max-width: 1500px) {\n  .tabset-container {\n    margin-top: -14.5vh;\n    clip-path: inset(13.7vh 0 0);\n  }\n}\n\n\n@media (min-width: 1500px) and (max-width: 2000px) {\n  .tabset-container {\n    margin-top: -14.5vh;\n    clip-path: inset(13.7vh 0 0);\n  }\n}"
+            },
+            "maxWidth": {
+                "type": "JSON_LITERAL",
+                "value": 240
+            },
+            "fixedWidth": {
+                "type": "JSON_LITERAL",
+                "value": false
+            },
+            "spaceBetweenItems": {
+                "type": "JSON_LITERAL",
+                "value": "none"
+            },
+            "enableCollapsing": {
+                "type": "JSON_LITERAL",
+                "value": false
+            },
+            "initiallyCollapsed": {
+                "type": "JSON_LITERAL",
+                "value": false
+            },
+            "hideLabel": {
+                "type": "CLIENT_RESPONSIVE_QUERY",
+                "value": {
+                    "default": {
+                        "type": "JSON_LITERAL",
+                        "value": false
+                    },
+                    "queries": [
+                        {
+                            "queryId": "custom_ff_1",
+                            "value": {
+                                "type": "JSON_LITERAL",
+                                "value": false
+                            }
+                        },
+                        {
+                            "queryId": "custom_ff_2",
+                            "value": {
+                                "type": "JSON_LITERAL",
+                                "value": true
+                            }
+                        }
+                    ]
+                }
+            },
+            "showInlinePadding": {
+                "type": "JSON_LITERAL",
+                "value": true
+            },
+            "position": {
+                "type": "CLIENT_RESPONSIVE_QUERY",
+                "value": {
+                    "default": {
+                        "type": "JSON_LITERAL",
+                        "value": "top"
+                    },
+                    "queries": [
+                        {
+                            "queryId": "custom_ff_1",
+                            "value": {
+                                "type": "JSON_LITERAL",
+                                "value": "top"
+                            }
+                        },
+                        {
+                            "queryId": "custom_ff_2",
+                            "value": {
+                                "type": "JSON_LITERAL",
+                                "value": "top"
+                            }
+                        }
+                    ]
+                }
+            },
+            "items": {
+                "type": "LIST_CONTAINER",
+                "container": []
+            },
+            "size": {
+                "type": "CLIENT_RESPONSIVE_QUERY",
+                "value": {
+                    "default": {
+                        "type": "JSON_LITERAL",
+                        "value": "md"
+                    },
+                    "queries": [
+                        {
+                            "queryId": "custom_ff_1",
+                            "value": {
+                                "type": "JSON_LITERAL",
+                                "value": "md"
+                            }
+                        },
+                        {
+                            "queryId": "custom_ff_2",
+                            "value": {
+                                "type": "JSON_LITERAL",
+                                "value": "md"
+                            }
+                        }
+                    ]
+                }
+            },
+            "ariaLabel": {
+                "type": "JSON_LITERAL",
+                "value": "Tab List"
+            },
+            "activeRoute": {
+                "label": {
+                    "type": "TRANSLATION_LITERAL",
+                    "value": {
+                        "code": null,
+                        "message": "Untitled tab",
+                        "comment": ""
+                    }
+                },
+                "order": 100,
+                "icon": "document-blank-outline",
+                "type": "local",
+                "id": "untitled_tab_1"
+            }
+        },
+        "isHidden": {
+            "type": "JSON_LITERAL",
+            "value": null
+        },
+        "preset": null,
+        "slot": null,
+        "styles": {
+            "default": {
+                "margin-top": "0"
+            },
+            "queries": [
+                {
+                    "queryId": "custom_ff_1",
+                    "value": {
+                        "height": "auto"
+                    }
+                },
+                {
+                    "queryId": "custom_ff_2",
+                    "value": {}
+                }
+            ]
+        },
+        "items": [
+            {
+                "label": {
+                    "type": "TRANSLATION_LITERAL",
+                    "value": {
+                        "code": null,
+                        "message": "Details",
+                        "comment": ""
+                    }
+                },
+                "order": 100,
+                "icon": "",
+                "type": "local",
+                "id": "untitled_tab_1"
+            }
+        ],
+        "extensionPoints": [],
+        "overrides": {
+            "composition": [
+                {
+                    "definition": {
+                        "id": "d356d14b6e293a3020a244b63d278d8f",
+                        "type": "MACROPONENT"
+                    },
+                    "elementLabel": "Details",
+                    "elementId": "untitled_tab_1",
+                    "eventMappings": [],
+                    "propertyValues": {
+                        "ariaRegionName": {
+                            "type": "TRANSLATION_LITERAL",
+                            "value": {
+                                "code": null,
+                                "message": "",
+                                "comment": ""
+                            }
+                        },
+                        "includeAriaHeading": {
+                            "type": "JSON_LITERAL",
+                            "value": false
+                        },
+                        "ariaRegionHeadingLevel": {
+                            "type": "JSON_LITERAL",
+                            "value": "1"
+                        },
+                        "type": {
+                            "type": "JSON_LITERAL",
+                            "value": "section"
+                        },
+                        "ariaRole": {
+                            "type": "JSON_LITERAL",
+                            "value": ""
+                        },
+                        "hideEmptyStateUi": {
+                            "type": "JSON_LITERAL",
+                            "value": true
+                        },
+                        "slotWrapperBehavior": {
+                            "type": "JSON_LITERAL",
+                            "value": "fullheight"
+                        }
+                    },
+                    "isHidden": {
+                        "type": "JSON_LITERAL",
+                        "value": null
+                    },
+                    "preset": null,
+                    "slot": "untitled_tab_1",
+                    "styles": null,
+                    "overrides": {
+                        "layout": {
+                            "default": {
+                                "type": "flex",
+                                "root": null,
+                                "children": null,
+                                "rules": null,
+                                "styles": {
+                                    "margin-top": "0",
+                                    "width": "auto",
+                                    "min-height": "300px",
+                                    "display": "flex",
+                                    "justify-content": "flex-end",
+                                    "flex-direction": "column",
+                                    "align-items": "center",
+                                    "height": "auto"
+                                },
+                                "items": [
+                                    {
+                                        "element_id": "catalog_item_1"
+                                    }
+                                ],
+                                "templateId": "5832fd4d53c31010e6bcddeeff7b12db"
+                            },
+                            "version": "3.1.0"
+                        },
+                        "composition": [
+                            {
+                                "definition": {
+                                    "id": "afeef20635001010f877265d86f080df",
+                                    "type": "MACROPONENT"
+                                },
+                                "elementLabel": "Catalog Item 1",
+                                "elementId": "catalog_item_1",
+                                "eventMappings": [
+                                    {
+                                        "eventMappingId": "SeeddgkfffabAEeeddnjjpEAVddObqccbu",
+                                        "isConfiguration": false,
+                                        "offRowStorageId": null,
+                                        "sourceEventApiName": "sn_sc_record_form.SN_CATALOG_FORM_CONNECTED#REQUEST_GENERATED",
+                                        "sourceEventCorrelationId": null,
+                                        "sourceEventDefinition": {
+                                            "id": null,
+                                            "apiName": "sn_sc_record_form.SN_CATALOG_FORM_CONNECTED#REQUEST_GENERATED",
+                                            "type": "UXEVENT"
+                                        },
+                                        "sourceEventSysId": null,
+                                        "targets": [
+                                            {
+                                                "targetId": "RbbymheehhHmAUtGjjrQBkCFpaaaYP",
+                                                "type": "EVENT",
+                                                "declarativeAction": null,
+                                                "event": {
+                                                    "sysId": "7f273fc9c32be21413c9f5cf05013199",
+                                                    "payload": {
+                                                        "type": "MAP_CONTAINER",
+                                                        "container": {
+                                                            "route": {
+                                                                "type": "JSON_LITERAL",
+                                                                "value": "record"
+                                                            },
+                                                            "fields": {
+                                                                "type": "MAP_CONTAINER",
+                                                                "container": {
+                                                                    "table": {
+                                                                        "type": "JSON_LITERAL",
+                                                                        "value": "tsp1_project"
+                                                                    },
+                                                                    "sysId": {
+                                                                        "type": "CONTEXT_BINDING",
+                                                                        "binding": {
+                                                                            "category": "props",
+                                                                            "address": [
+                                                                                "sysId"
+                                                                            ]
+                                                                        }
+                                                                    }
+                                                                }
+                                                            },
+                                                            "params": {
+                                                                "type": "MAP_CONTAINER",
+                                                                "container": {
+                                                                    "selectedTabIndex": {
+                                                                        "type": "JSON_LITERAL",
+                                                                        "value": "3"
+                                                                    }
+                                                                }
+                                                            },
+                                                            "redirect": {
+                                                                "type": "JSON_LITERAL",
+                                                                "value": null
+                                                            },
+                                                            "passiveNavigation": {
+                                                                "type": "JSON_LITERAL",
+                                                                "value": null
+                                                            },
+                                                            "title": {
+                                                                "type": "JSON_LITERAL",
+                                                                "value": null
+                                                            },
+                                                            "multiInstField": {
+                                                                "type": "JSON_LITERAL",
+                                                                "value": "sysId"
+                                                            },
+                                                            "targetRoute": {
+                                                                "type": "JSON_LITERAL",
+                                                                "value": null
+                                                            },
+                                                            "external": {
+                                                                "type": "JSON_LITERAL",
+                                                                "value": null
+                                                            },
+                                                            "navigationOptions": {
+                                                                "type": "JSON_LITERAL",
+                                                                "value": null
+                                                            }
+                                                        }
+                                                    },
+                                                    "apiName": "x_anbib_brew_works.NAV_ITEM_SELECTED_RELAY_bc7457d7970fe65082bffaa6f053af12"
+                                                },
+                                                "operation": null,
+                                                "clientScript": null,
+                                                "clientTransformScript": "",
+                                                "conditional": null,
+                                                "broker": null
+                                            }
+                                        ]
+                                    }
+                                ],
+                                "propertyValues": {
+                                    "sysId": {
+                                        "type": "CONTEXT_BINDING",
+                                        "binding": {
+                                            "category": "props",
+                                            "address": [
+                                                "recordProducer"
+                                            ]
+                                        }
+                                    },
+                                    "requestedForId": {
+                                        "type": "JSON_LITERAL",
+                                        "value": null
+                                    },
+                                    "referrer": {
+                                        "type": "JSON_LITERAL",
+                                        "value": "default"
+                                    },
+                                    "engagementChannel": {
+                                        "type": "JSON_LITERAL",
+                                        "value": "seismic"
+                                    },
+                                    "showRequestForHeader": {
+                                        "type": "JSON_LITERAL",
+                                        "value": true
+                                    },
+                                    "submitPosition": {
+                                        "type": "JSON_LITERAL",
+                                        "value": "right"
+                                    },
+                                    "hideOptionsLabel": {
+                                        "type": "JSON_LITERAL",
+                                        "value": true
+                                    },
+                                    "showCancelButton": {
+                                        "type": "JSON_LITERAL",
+                                        "value": false
+                                    },
+                                    "label": {
+                                        "type": "TRANSLATION_LITERAL",
+                                        "value": {
+                                            "code": null,
+                                            "message": "",
+                                            "comment": ""
+                                        }
+                                    },
+                                    "bare": {
+                                        "type": "JSON_LITERAL",
+                                        "value": false
+                                    },
+                                    "scrollable": {
+                                        "type": "JSON_LITERAL",
+                                        "value": "none"
+                                    },
+                                    "headerLevel": {
+                                        "type": "JSON_LITERAL",
+                                        "value": "1"
+                                    },
+                                    "headingOnlyVisibleToScreenReaders": {
+                                        "type": "JSON_LITERAL",
+                                        "value": false
+                                    },
+                                    "interceptNotifications": {
+                                        "type": "JSON_LITERAL",
+                                        "value": false
+                                    },
+                                    "propagateNotifications": {
+                                        "type": "JSON_LITERAL",
+                                        "value": false
+                                    }
+                                },
+                                "isHidden": {
+                                    "type": "JSON_LITERAL",
+                                    "value": null
+                                },
+                                "preset": null,
+                                "slot": null,
+                                "styles": {
+                                    "default": {
+                                        "align-self": "stretch",
+                                        "flex": "0 1 auto",
+                                        "height": "100%"
+                                    }
+                                }
+                            }
+                        ]
+                    },
+                    "name": "Untitled Tab"
+                }
+            ],
+            "layout": null
+        }
+    }
+]</composition>
+        <da_relay_models/>
+        <data>[]</data>
+        <description/>
+        <disable_auto_reflow>false</disable_auto_reflow>
+        <dispatched_events>7f273fc9c32be21413c9f5cf05013199</dispatched_events>
+        <events/>
+        <ext_controller_dep/>
+        <extends display_value="Page Template">19be392623033300f4b4c50947bf65ba</extends>
+        <extension_point/>
+        <form_factors>{
+    "custom_ff_1": {
+        "max-width": 640,
+        "reference": "macroponent"
+    },
+    "custom_ff_2": {
+        "max-width": 320,
+        "reference": "macroponent"
+    }
+}</form_factors>
+        <handled_events/>
+        <interactions/>
+        <interfaces/>
+        <internal_event_mappings>{}</internal_event_mappings>
+        <layout>{
+    "default": {
+        "type": "flex",
+        "root": null,
+        "children": null,
+        "rules": null,
+        "styles": {
+            "z-index": "0",
+            "flex-direction": "column",
+            "display": "flex"
+        },
+        "items": [
+            {
+                "element_id": "container_2"
+            },
+            {
+                "element_id": "tabs_1"
+            }
+        ],
+        "templateId": "5832fd4d53c31010e6bcddeeff7b12db"
+    },
+    "queries": [
+        {
+            "queryId": "custom_ff_1",
+            "layout": {
+                "items": [],
+                "styles": {
+                    "flex-direction": "column",
+                    "min-width": null,
+                    "height": "auto"
+                },
+                "type": "flex"
+            }
+        }
+    ],
+    "version": "3.1.0"
+}</layout>
+        <macroponent_dependencies/>
+        <name>PCR New Record</name>
+        <output_prop_mapping/>
+        <props>[
+    {
+        "name": "table",
+        "label": "Table",
+        "fieldType": "string",
+        "typeMetadata": null,
+        "valueType": "string",
+        "mandatory": false,
+        "defaultValue": "",
+        "description": null,
+        "readOnly": true,
+        "selectable": false,
+        "disabled": false
+    },
+    {
+        "name": "sysId",
+        "label": "sysId",
+        "fieldType": "string",
+        "typeMetadata": null,
+        "valueType": "string",
+        "mandatory": false,
+        "defaultValue": "",
+        "description": null,
+        "readOnly": true,
+        "selectable": false,
+        "disabled": false
+    },
+    {
+        "name": "recordProducer",
+        "label": "recordProducer",
+        "fieldType": "string",
+        "typeMetadata": null,
+        "valueType": "string",
+        "mandatory": false,
+        "defaultValue": "",
+        "description": null,
+        "readOnly": true,
+        "selectable": false,
+        "disabled": false
+    }
+]</props>
+        <required_translations>[ {
+  "message" : "Complete the form and submit your project change request at the bottom of the page. You’ll be able to track its approval status afterwards.",
+  "comment" : ""
+}, {
+  "message" : "Create New PCR",
+  "comment" : ""
+}, {
+  "message" : "Details",
+  "comment" : ""
+}, {
+  "message" : "Untitled tab",
+  "comment" : ""
+} ]</required_translations>
+        <root_component/>
+        <root_component_config/>
+        <root_component_definition/>
+        <schema_version>1.0.0</schema_version>
+        <state_persistence_config/>
+        <state_properties>[]</state_properties>
+        <style_config>{}</style_config>
+        <sys_class_name>sys_ux_macroponent</sys_class_name>
+        <sys_created_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2025-08-04 17:46:48</sys_created_on>
+        <sys_id>bc7457d7970fe65082bffaa6f053af12</sys_id>
+        <sys_mod_count>64</sys_mod_count>
+        <sys_name>PCR New Record</sys_name>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_ux_macroponent_bc7457d7970fe65082bffaa6f053af12</sys_update_name>
+        <sys_updated_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2025-10-08 14:00:13</sys_updated_on>
+    </sys_ux_macroponent>
+</record_update>

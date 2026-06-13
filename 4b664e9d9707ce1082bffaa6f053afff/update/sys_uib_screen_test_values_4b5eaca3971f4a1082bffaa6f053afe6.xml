@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_uib_screen_test_values">
+    <sys_uib_screen_test_values action="INSERT_OR_UPDATE">
+        <macroponent_config>{
+    "029f04e053610110ac9bddeeff7b1294": {
+        "inputTable": "tsp1_project",
+        "inputSysId": "576942f0c379521013c9f5cf0501315c",
+        "inputQuery": null,
+        "view": "workspace_brew_assets",
+        "forcedViewName": null,
+        "detailsContext": null,
+        "activityLogs": null,
+        "inputExtraParams": null,
+        "screen": null,
+        "fields": null,
+        "userPrefs": null,
+        "selectedTabIndex": "4"
+    },
+    "table": "tsp1_project",
+    "sysId": "c06e418dc3ff561025e72d4ce00131ab",
+    "query": null,
+    "extraParams": null,
+    "views": null,
+    "selectedTabIndex": null,
+    "5865e308432021105571609dc7b8f23b": {
+        "allRecordsSelected": false,
+        "columnFilteringPopoverDisplay": "allowBoth",
+        "columnLimit": 15,
+        "columns": "short_description,u_project_code,u_abi_zone,u_abi_package,u_spend_during_fiscal_year_usd,cost,u_fast_start,u_zone_approval,u_global_approval",
+        "currentPage": 0,
+        "enableCellFiltering": true,
+        "enableColumnSorting": true,
+        "enableDeclarativeActions": true,
+        "enableDotWalk": true,
+        "enableLiveList": false,
+        "enableQuickEdit": false,
+        "enableReferenceLinks": true,
+        "fetchHighlightedValues": true,
+        "filter": "",
+        "fixedFilter": "u_abi_zoneDYNAMIC4c74cb1ec3b55e5013c9f5cf05013156^ORwatch_listDYNAMIC90d1921e5f510100a9ad2572f2b477fe^ORu_project_teamDYNAMIC90d1921e5f510100a9ad2572f2b477fe^ORproject_managerDYNAMIC90d1921e5f510100a9ad2572f2b477fe^ORu_pmoDYNAMIC90d1921e5f510100a9ad2572f2b477fe^ORu_coordinatorDYNAMIC90d1921e5f510100a9ad2572f2b477fe^ORu_coordinator_beDYNAMIC90d1921e5f510100a9ad2572f2b477fe^ORu_abi_package.global_ownerDYNAMIC90d1921e5f510100a9ad2572f2b477fe^ORu_parent_bucket.ownerDYNAMIC90d1921e5f510100a9ad2572f2b477fe^ORu_parent_bucket.co_ownerDYNAMIC90d1921e5f510100a9ad2572f2b477fe^u_project_status!=archive^u_1yp=yes",
+        "groupBy": "",
+        "onlyEnableSelectionWhenRequiredByActions": false,
+        "rowLimit": 15,
+        "table": "tsp1_project",
+        "listTitle": "1YP Submission",
+        "actionConfigId": "91c07e639783ce9082bffaa6f053affe",
+        "highlightedValueConfigId": "8db6365c535130108e4dddeeff7b1296"
+    },
+    "1a3364d2439d211017b739603ab8f23e": {
+        "inputData": null,
+        "sortCategoriesArray": null
+    },
+    "returnId": null
+}</macroponent_config>
+        <screen display_value="Record Default">bc070a513c47ce10692bf2c316426ff3</screen>
+        <sys_class_name>sys_uib_screen_test_values</sys_class_name>
+        <sys_created_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2024-07-15 18:13:01</sys_created_on>
+        <sys_id>4b5eaca3971f4a1082bffaa6f053afe6</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_uib_screen_test_values_4b5eaca3971f4a1082bffaa6f053afe6</sys_update_name>
+        <sys_updated_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2025-10-09 11:49:21</sys_updated_on>
+    </sys_uib_screen_test_values>
+</record_update>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_screen">
+    <sys_ux_screen action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <app_config display_value="Brew Assets App Config">41074a515d47ce1057d68de2fa854f14</app_config>
+        <description/>
+        <disable_auto_reflow>false</disable_auto_reflow>
+        <event_mappings/>
+        <macroponent display_value="Brew Assets Dashboard">ce7a5127c325de1013c9f5cf0501312d</macroponent>
+        <macroponent_config/>
+        <name>Brew Assets Dashboard</name>
+        <order>0</order>
+        <parent_macroponent display_value="Workspace App Shell">c276387cc331101080d6d3658940ddd2</parent_macroponent>
+        <required_translations>[ ]</required_translations>
+        <rollback_screen/>
+        <screen_condition>1yp=true</screen_condition>
+        <screen_type display_value="Dashboards">38070a512447ce10ca5424294962dff9</screen_type>
+        <sys_class_name>sys_ux_screen</sys_class_name>
+        <sys_created_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2024-11-04 17:47:01</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>c27a9d27c325de1013c9f5cf05013178</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>Brew Assets Dashboard</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_ux_screen_c27a9d27c325de1013c9f5cf05013178</sys_update_name>
+        <sys_updated_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2024-12-05 18:11:45</sys_updated_on>
+    </sys_ux_screen>
+</record_update>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_report_color">
+    <sys_report_color action="INSERT_OR_UPDATE">
+        <color>#08663B</color>
+        <display>background-color:#08663B</display>
+        <name>#08663B</name>
+        <sys_class_name>sys_report_color</sys_class_name>
+        <sys_created_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2025-05-09 14:55:51</sys_created_on>
+        <sys_id>b6fae2979719ea9082bffaa6f053afb4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>#08663B</sys_name>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_report_color_b6fae2979719ea9082bffaa6f053afb4</sys_update_name>
+        <sys_updated_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2025-05-09 14:55:51</sys_updated_on>
+        <themeable_color/>
+    </sys_report_color>
+</record_update>

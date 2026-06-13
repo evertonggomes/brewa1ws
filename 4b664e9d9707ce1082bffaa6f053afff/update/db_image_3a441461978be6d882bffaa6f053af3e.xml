@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="db_image">
+    <db_image action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <category/>
+        <format/>
+        <height/>
+        <image>fe441461978be6d882bffaa6f053af63</image>
+        <name>upload_Vector (3).png</name>
+        <size_bytes/>
+        <sys_class_name>db_image</sys_class_name>
+        <sys_created_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_created_by>
+        <sys_created_on>2025-07-29 17:17:54</sys_created_on>
+        <sys_id>3a441461978be6d882bffaa6f053af3e</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>upload_Vector (3).png</sys_name>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>db_image_3a441461978be6d882bffaa6f053af3e</sys_update_name>
+        <sys_updated_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_updated_by>
+        <sys_updated_on>2025-07-29 17:17:55</sys_updated_on>
+        <thumbnail/>
+        <width/>
+    </db_image>
+</record_update>

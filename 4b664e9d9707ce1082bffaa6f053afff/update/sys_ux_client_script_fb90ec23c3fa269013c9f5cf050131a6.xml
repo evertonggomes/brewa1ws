@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_client_script">
+    <sys_ux_client_script action="INSERT_OR_UPDATE">
+        <controller_preset/>
+        <includes/>
+        <macroponent display_value="1 Year Plan Record">5151f8eb971f4a1082bffaa6f053af31</macroponent>
+        <name>single_score_4/dataPassthrough</name>
+        <preset/>
+        <required_translations>[]</required_translations>
+        <script><![CDATA[/**
+  * @param {params} params
+  * @param {api} params.api
+  * @param {TransformApiHelpers} params.helpers
+  */
+function evaluateProperty({api, helpers}) {
+ 	
+  let value = api.data.get_cost_control_values.results[0];
+  if(value.length == 0){
+    value = 0;
+  } else {
+    value = value.original_tpv_bu.value;
+  }
+
+  const unitFormat = formatDollarWithAbbreviation(value);
+
+  function formatDollarWithAbbreviation(value) {
+      const units = ["", "K", "M", "B", "T"];
+      let unitIndex = 0;
+
+      if (typeof value !== 'number' || isNaN(value)) {
+          return {
+              formattedValue: "0.00",
+              abbreviation: "",
+              precision: 0
+          };
+      }
+      const isNegative = value < 0;
+
+      value = Math.abs(value);
+
+
+      while (value >= 1000 && unitIndex < units.length - 1) {
+          value /= 1000;
+          unitIndex++;
+      }
+
+      var trunc = 100;
+      value = Math.trunc(value * trunc) / trunc;
+
+      const formattedValue = value.toFixed(2);
+      return {
+          formattedValue,
+          abbreviation: units[unitIndex],
+          precision: Number.isInteger(value) ? 0 : 2
+      };
+  }
+
+	return [{"data":[{"value":value,"change":"0","changePercent":"0"}],"metadata":{"aggregate":{"fieldType":"decimal"},"format":{"unitFormat": "$" + unitFormat.formattedValue + unitFormat.abbreviation,"frequency":"daily","precision":2}}}]
+;
+}]]></script>
+        <script_api_version>2.0.0</script_api_version>
+        <sys_class_name>sys_ux_client_script</sys_class_name>
+        <sys_created_by>C150148@ab-inbev.com</sys_created_by>
+        <sys_created_on>2025-07-23 13:17:05</sys_created_on>
+        <sys_id>fb90ec23c3fa269013c9f5cf050131a6</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>single_score_4/dataPassthrough</sys_name>
+        <sys_package display_value="Brew Assets Workspace" source="x_anbib_brew_works">4b664e9d9707ce1082bffaa6f053afff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</sys_scope>
+        <sys_update_name>sys_ux_client_script_fb90ec23c3fa269013c9f5cf050131a6</sys_update_name>
+        <sys_updated_by>C150148@ab-inbev.com</sys_updated_by>
+        <sys_updated_on>2025-07-23 13:17:05</sys_updated_on>
+        <target>macroponent</target>
+        <type>transform</type>
+    </sys_ux_client_script>
+</record_update>
