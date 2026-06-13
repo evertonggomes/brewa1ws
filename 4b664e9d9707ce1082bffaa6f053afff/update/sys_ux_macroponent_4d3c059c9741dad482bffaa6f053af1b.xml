@@ -2279,7 +2279,6 @@
         <description/>
         <disable_auto_reflow>false</disable_auto_reflow>
         <dispatched_events>4b048a839707869082bffaa6f053af23,d1a54773c3478ad013c9f5cf050131e1,3b52498ec313c65013c9f5cf05013107,92afbac2c39b0a5013c9f5cf05013118,e0601ec99763525082bffaa6f053af51</dispatched_events>
-        <events/>
         <ext_controller_dep/>
         <extends display_value="Page Template">19be392623033300f4b4c50947bf65ba</extends>
         <extension_point/>
@@ -2580,4 +2579,5 @@
         <sys_updated_by>BRAOO790597@ab-inbev.com</sys_updated_by>
         <sys_updated_on>2026-06-01 12:45:14</sys_updated_on>
     </sys_ux_macroponent>
+    <sys_translated_text action="delete_multiple" query="documentkey=4d3c059c9741dad482bffaa6f053af1b"/>
 </record_update>

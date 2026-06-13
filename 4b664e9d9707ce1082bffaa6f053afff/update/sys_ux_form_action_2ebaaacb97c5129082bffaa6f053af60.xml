@@ -21,4 +21,5 @@
         <table>tsp1_project</table>
         <ui_action display_value="Remove from 1YP">bc9aea4b97c5129082bffaa6f053af0c</ui_action>
     </sys_ux_form_action>
+    <sys_translated_text action="delete_multiple" query="documentkey=2ebaaacb97c5129082bffaa6f053af60"/>
 </record_update>

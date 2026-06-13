@@ -4,11 +4,9 @@
         <can_delegate>true</can_delegate>
         <description/>
         <elevated_privilege>false</elevated_privilege>
-        <encryption_context/>
         <federated_id>NDQtJWcgkmhB5wG1mZuUZWbK87OsVnVHAhx21Lgyu/g=</federated_id>
         <grantable>true</grantable>
         <includes_roles/>
-        <limit_concurrent_sessions>false</limit_concurrent_sessions>
         <name>x_anbib_brew_works.zone_approver</name>
         <scoped_admin>false</scoped_admin>
         <suffix>zone_approver</suffix>

@@ -1308,7 +1308,6 @@
         <description/>
         <disable_auto_reflow>false</disable_auto_reflow>
         <dispatched_events>4b9602a40f7403109bd471d800d1b243</dispatched_events>
-        <events/>
         <ext_controller_dep/>
         <extends display_value="Page Template">19be392623033300f4b4c50947bf65ba</extends>
         <extension_point/>
@@ -1423,4 +1422,5 @@
         <sys_updated_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_updated_by>
         <sys_updated_on>2026-05-08 19:09:20</sys_updated_on>
     </sys_ux_macroponent>
+    <sys_translated_text action="delete_multiple" query="documentkey=6f1ffb950fd8cf909bd471d800d1b2bf"/>
 </record_update>

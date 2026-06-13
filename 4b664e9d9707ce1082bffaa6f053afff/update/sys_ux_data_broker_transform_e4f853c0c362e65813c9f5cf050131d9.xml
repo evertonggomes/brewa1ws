@@ -68,4 +68,5 @@
         <sys_updated_by>Augusto.Lima-ext2@ab-Inbev.com</sys_updated_by>
         <sys_updated_on>2025-06-30 19:35:55</sys_updated_on>
     </sys_ux_data_broker_transform>
+    <sys_translated_text action="delete_multiple" query="documentkey=e4f853c0c362e65813c9f5cf050131d9"/>
 </record_update>

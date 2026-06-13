@@ -21,4 +21,5 @@
         <table>tsp1_project</table>
         <ui_action/>
     </sys_ux_form_action>
+    <sys_translated_text action="delete_multiple" query="documentkey=2090ee4c97f492d082bffaa6f053af77"/>
 </record_update>

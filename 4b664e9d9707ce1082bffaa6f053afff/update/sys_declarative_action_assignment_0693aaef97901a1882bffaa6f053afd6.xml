@@ -7,8 +7,9 @@
         <action_type>type</action_type>
         <active>true</active>
         <animate_icon>false</animate_icon>
+        <button_position/>
         <button_type>primary</button_type>
-        <client_action display_value="urlNavigation - Link">4cc46814c37a0ed013c9f5cf05013131</client_action>
+        <client_action display_value="">4cc46814c37a0ed013c9f5cf05013131</client_action>
         <client_conditions/>
         <client_conditions_on_fields/>
         <client_script><![CDATA[function onClick() { }]]></client_script>

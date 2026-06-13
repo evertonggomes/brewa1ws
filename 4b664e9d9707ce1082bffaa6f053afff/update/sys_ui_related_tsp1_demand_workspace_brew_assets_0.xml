@@ -2,7 +2,7 @@
     <sys_ui_related sys_domain="global" table="tsp1_demand" version="2" view="workspace_brew_assets_0">
         <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
             <filter/>
-            <list_id display_value="Project Charter - Workspace Brew Assets 0" name="tsp1_demand" related_list="NULL" sys_domain="global" view="f4070a511347ce102cfb53edd918fafd">2d400094c36c529413c9f5cf05013143</list_id>
+            <list_id display_value="TeamSpace1 Demand - Workspace Brew Assets 0" name="tsp1_demand" related_list="NULL" sys_domain="global" view="f4070a511347ce102cfb53edd918fafd">2d400094c36c529413c9f5cf05013143</list_id>
             <order_by/>
             <position>0</position>
             <related_list>cost_plan.task</related_list>
@@ -16,7 +16,7 @@
         </sys_ui_related_list_entry>
         <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
             <filter/>
-            <list_id display_value="Project Charter - Workspace Brew Assets 0" name="tsp1_demand" related_list="NULL" sys_domain="global" view="f4070a511347ce102cfb53edd918fafd">2d400094c36c529413c9f5cf05013143</list_id>
+            <list_id display_value="TeamSpace1 Demand - Workspace Brew Assets 0" name="tsp1_demand" related_list="NULL" sys_domain="global" view="f4070a511347ce102cfb53edd918fafd">2d400094c36c529413c9f5cf05013143</list_id>
             <order_by/>
             <position>1</position>
             <related_list>REL:60d8503ec32b8e1013c9f5cf050131fd</related_list>
@@ -30,7 +30,7 @@
         </sys_ui_related_list_entry>
         <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
             <filter/>
-            <list_id display_value="Project Charter - Workspace Brew Assets 0" name="tsp1_demand" related_list="NULL" sys_domain="global" view="f4070a511347ce102cfb53edd918fafd">2d400094c36c529413c9f5cf05013143</list_id>
+            <list_id display_value="TeamSpace1 Demand - Workspace Brew Assets 0" name="tsp1_demand" related_list="NULL" sys_domain="global" view="f4070a511347ce102cfb53edd918fafd">2d400094c36c529413c9f5cf05013143</list_id>
             <order_by/>
             <position>2</position>
             <related_list>REL:1ba95cb2c36b8e1013c9f5cf05013187</related_list>
@@ -44,7 +44,7 @@
         </sys_ui_related_list_entry>
         <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
             <filter/>
-            <list_id display_value="Project Charter - Workspace Brew Assets 0" name="tsp1_demand" related_list="NULL" sys_domain="global" view="f4070a511347ce102cfb53edd918fafd">2d400094c36c529413c9f5cf05013143</list_id>
+            <list_id display_value="TeamSpace1 Demand - Workspace Brew Assets 0" name="tsp1_demand" related_list="NULL" sys_domain="global" view="f4070a511347ce102cfb53edd918fafd">2d400094c36c529413c9f5cf05013143</list_id>
             <order_by/>
             <position>3</position>
             <related_list>sysapproval_approver.sysapproval</related_list>
@@ -58,7 +58,7 @@
         </sys_ui_related_list_entry>
         <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
             <filter/>
-            <list_id display_value="Project Charter - Workspace Brew Assets 0" name="tsp1_demand" related_list="NULL" sys_domain="global" view="f4070a511347ce102cfb53edd918fafd">2d400094c36c529413c9f5cf05013143</list_id>
+            <list_id display_value="TeamSpace1 Demand - Workspace Brew Assets 0" name="tsp1_demand" related_list="NULL" sys_domain="global" view="f4070a511347ce102cfb53edd918fafd">2d400094c36c529413c9f5cf05013143</list_id>
             <order_by/>
             <position>4</position>
             <related_list>REL:dea87748c3e8529413c9f5cf050131e4</related_list>
@@ -72,7 +72,7 @@
         </sys_ui_related_list_entry>
         <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
             <filter/>
-            <list_id display_value="Project Charter - Workspace Brew Assets 0" name="tsp1_demand" related_list="NULL" sys_domain="global" view="f4070a511347ce102cfb53edd918fafd">2d400094c36c529413c9f5cf05013143</list_id>
+            <list_id display_value="TeamSpace1 Demand - Workspace Brew Assets 0" name="tsp1_demand" related_list="NULL" sys_domain="global" view="f4070a511347ce102cfb53edd918fafd">2d400094c36c529413c9f5cf05013143</list_id>
             <order_by/>
             <position>5</position>
             <related_list>REL:daa83b48c3e8529413c9f5cf050131ee</related_list>
@@ -86,7 +86,7 @@
         </sys_ui_related_list_entry>
         <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
             <filter/>
-            <list_id display_value="Project Charter - Workspace Brew Assets 0" name="tsp1_demand" related_list="NULL" sys_domain="global" view="f4070a511347ce102cfb53edd918fafd">2d400094c36c529413c9f5cf05013143</list_id>
+            <list_id display_value="TeamSpace1 Demand - Workspace Brew Assets 0" name="tsp1_demand" related_list="NULL" sys_domain="global" view="f4070a511347ce102cfb53edd918fafd">2d400094c36c529413c9f5cf05013143</list_id>
             <order_by/>
             <position>6</position>
             <related_list>REL:c1d8b388c3e8529413c9f5cf050131fc</related_list>
@@ -100,7 +100,7 @@
         </sys_ui_related_list_entry>
         <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
             <filter/>
-            <list_id display_value="Project Charter - Workspace Brew Assets 0" name="tsp1_demand" related_list="NULL" sys_domain="global" view="f4070a511347ce102cfb53edd918fafd">2d400094c36c529413c9f5cf05013143</list_id>
+            <list_id display_value="TeamSpace1 Demand - Workspace Brew Assets 0" name="tsp1_demand" related_list="NULL" sys_domain="global" view="f4070a511347ce102cfb53edd918fafd">2d400094c36c529413c9f5cf05013143</list_id>
             <order_by/>
             <position>7</position>
             <related_list>REL:03e87788c3e8529413c9f5cf05013174</related_list>
@@ -114,7 +114,7 @@
         </sys_ui_related_list_entry>
         <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
             <filter/>
-            <list_id display_value="Project Charter - Workspace Brew Assets 0" name="tsp1_demand" related_list="NULL" sys_domain="global" view="f4070a511347ce102cfb53edd918fafd">2d400094c36c529413c9f5cf05013143</list_id>
+            <list_id display_value="TeamSpace1 Demand - Workspace Brew Assets 0" name="tsp1_demand" related_list="NULL" sys_domain="global" view="f4070a511347ce102cfb53edd918fafd">2d400094c36c529413c9f5cf05013143</list_id>
             <order_by/>
             <position>8</position>
             <related_list>REL:1809f788c3e8529413c9f5cf050131c6</related_list>
@@ -127,7 +127,7 @@
             <sys_updated_on>2024-09-05 15:49:54</sys_updated_on>
         </sys_ui_related_list_entry>
         <sys_ui_related_list action="INSERT_OR_UPDATE">
-            <calculated_name>Project Charter - Workspace Brew Assets 0</calculated_name>
+            <calculated_name>TeamSpace1 Demand - Workspace Brew Assets 0</calculated_name>
             <filter/>
             <name>tsp1_demand</name>
             <order_by/>

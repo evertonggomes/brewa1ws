@@ -73,4 +73,5 @@
         <sys_updated_by>Cristiano.Elias-ext@ab-Inbev.com</sys_updated_by>
         <sys_updated_on>2025-02-05 20:23:51</sys_updated_on>
     </sys_ux_data_broker_transform>
+    <sys_translated_text action="delete_multiple" query="documentkey=7b2d42c9c3a7d65013c9f5cf05013149"/>
 </record_update>

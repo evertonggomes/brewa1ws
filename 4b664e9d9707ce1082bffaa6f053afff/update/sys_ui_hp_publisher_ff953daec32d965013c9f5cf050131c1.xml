@@ -14,8 +14,7 @@
         <look_up_name>Brew Assets - ABI Zone</look_up_name>
         <name>Brew Assets - ABI Zone</name>
         <no_bulk_migration>false</no_bulk_migration>
-        <reference_conditions table="u_abi_zone">u_active=true<item endquery="false" field="u_active" goto="false" newquery="false" operator="=" or="false" value="true"/>
-        </reference_conditions>
+        <reference_conditions table="u_abi_zone">u_active=true</reference_conditions>
         <reference_table>u_abi_zone</reference_table>
         <remove_all_option>false</remove_all_option>
         <source_field>u_name</source_field>

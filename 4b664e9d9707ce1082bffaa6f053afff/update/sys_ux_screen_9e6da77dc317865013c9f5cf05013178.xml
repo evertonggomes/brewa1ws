@@ -4,6 +4,7 @@
         <app_config display_value="Brew Assets App Config">41074a515d47ce1057d68de2fa854f14</app_config>
         <description/>
         <disable_auto_reflow>false</disable_auto_reflow>
+        <disable_interoperable>false</disable_interoperable>
         <event_mappings>[
     {
         "eventMappingId": "clyddpggbbeelaabbwmddffhhskabbffeggvv",
@@ -543,6 +544,7 @@
         <sys_created_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_created_by>
         <sys_created_on>2024-07-10 21:38:22</sys_created_on>
         <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
         <sys_id>9e6da77dc317865013c9f5cf05013178</sys_id>
         <sys_mod_count>82</sys_mod_count>
         <sys_name>1YP Hub</sys_name>
@@ -554,4 +556,5 @@
         <sys_updated_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_updated_by>
         <sys_updated_on>2026-05-23 17:56:01</sys_updated_on>
     </sys_ux_screen>
+    <sys_translated_text action="delete_multiple" query="documentkey=9e6da77dc317865013c9f5cf05013178"/>
 </record_update>

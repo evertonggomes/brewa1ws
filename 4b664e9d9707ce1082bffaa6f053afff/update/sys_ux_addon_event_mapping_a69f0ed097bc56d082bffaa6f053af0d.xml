@@ -12,6 +12,7 @@
         <sys_created_by>Pedro.Coletta-ext@ab-Inbev.com</sys_created_by>
         <sys_created_on>2024-09-18 12:34:31</sys_created_on>
         <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
         <sys_id>a69f0ed097bc56d082bffaa6f053af0d</sys_id>
         <sys_mod_count>2</sys_mod_count>
         <sys_name>Event Mapping Go to Project Management</sys_name>

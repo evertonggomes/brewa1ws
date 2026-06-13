@@ -5,6 +5,7 @@
         <extension_point/>
         <fields>notificationTrayDisplayed,notificationQueue,notificationTrayIsLoading,notificationUIRoute,toastItem</fields>
         <icon/>
+        <interoperable>false</interoperable>
         <name>Notification tray</name>
         <optional_parameters/>
         <order>0</order>
@@ -25,4 +26,5 @@
         <sys_updated_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_updated_by>
         <sys_updated_on>2024-06-26 14:38:21</sys_updated_on>
     </sys_ux_app_route>
+    <sys_translated_text action="delete_multiple" query="documentkey=f8070a511047ce10b602711aa28c2cfc"/>
 </record_update>

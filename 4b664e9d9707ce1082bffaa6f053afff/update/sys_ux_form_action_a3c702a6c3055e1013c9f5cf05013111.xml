@@ -21,4 +21,5 @@
         <table>sysapproval_approver</table>
         <ui_action/>
     </sys_ux_form_action>
+    <sys_translated_text action="delete_multiple" query="documentkey=a3c702a6c3055e1013c9f5cf05013111"/>
 </record_update>

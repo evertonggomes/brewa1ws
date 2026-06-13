@@ -7,6 +7,7 @@
         <action_type>type</action_type>
         <active>true</active>
         <animate_icon>false</animate_icon>
+        <button_position/>
         <button_type>primary</button_type>
         <client_action display_value="DA_EARLYFUNDING#PCR">95b9ccd4c356265413c9f5cf05013173</client_action>
         <client_conditions/>

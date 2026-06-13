@@ -12,6 +12,7 @@
         <sys_created_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_created_by>
         <sys_created_on>2025-02-04 12:46:39</sys_created_on>
         <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
         <sys_id>dfc6420dc3a3d65013c9f5cf05013171</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name>Event to open modal RP</sys_name>

@@ -5,6 +5,7 @@
         <extension_point/>
         <fields/>
         <icon/>
+        <interoperable>false</interoperable>
         <name>RIA Approval</name>
         <optional_parameters/>
         <order>0</order>
@@ -25,4 +26,5 @@
         <sys_updated_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_updated_by>
         <sys_updated_on>2024-10-10 18:34:20</sys_updated_on>
     </sys_ux_app_route>
+    <sys_translated_text action="delete_multiple" query="documentkey=8e5a3642c35b0a5013c9f5cf05013156"/>
 </record_update>

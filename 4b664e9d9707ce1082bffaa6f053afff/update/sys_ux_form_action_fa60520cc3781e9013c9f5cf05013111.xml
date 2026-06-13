@@ -21,4 +21,5 @@
         <table>global</table>
         <ui_action/>
     </sys_ux_form_action>
+    <sys_translated_text action="delete_multiple" query="documentkey=fa60520cc3781e9013c9f5cf05013111"/>
 </record_update>

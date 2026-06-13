@@ -5,11 +5,12 @@
         <description>Roles for Engineering</description>
         <name>Engineering Audiences</name>
         <role_names/>
-        <roles name="Engineering - PMO">a47557d6c3678a1013c9f5cf0501314d,377b1ccb9743469082bffaa6f053aff9,01db904f9743469082bffaa6f053af51,be5a58c79743469082bffaa6f053af39,ce2fcbd6c3e38a1013c9f5cf050131d9</roles>
+        <roles>a47557d6c3678a1013c9f5cf0501314d,377b1ccb9743469082bffaa6f053aff9,01db904f9743469082bffaa6f053af51,be5a58c79743469082bffaa6f053af39,ce2fcbd6c3e38a1013c9f5cf050131d9</roles>
         <sys_class_name>sys_ux_applicability</sys_class_name>
         <sys_created_by>Pedro.Terencio-ext@ab-Inbev.com</sys_created_by>
         <sys_created_on>2024-09-02 14:08:10</sys_created_on>
         <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
         <sys_id>bdfbccd7c394d25413c9f5cf0501314d</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name>Engineering Audiences</sys_name>

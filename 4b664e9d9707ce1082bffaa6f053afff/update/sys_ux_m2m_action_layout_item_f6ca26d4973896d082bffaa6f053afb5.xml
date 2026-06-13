@@ -19,7 +19,7 @@
         <sys_updated_on>2024-09-18 14:30:37</sys_updated_on>
         <table>tsp1_project</table>
         <ux_form_action_layout display_value="Brew Assets">769aaa54973896d082bffaa6f053af04</ux_form_action_layout>
-        <ux_form_action_layout_item display_value="Start Conference Call">7fd1e88d972a825082bffaa6f053af90</ux_form_action_layout_item>
+        <ux_form_action_layout_item display_value="">7fd1e88d972a825082bffaa6f053af90</ux_form_action_layout_item>
         <variant>secondary</variant>
     </sys_ux_m2m_action_layout_item>
 </record_update>

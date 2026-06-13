@@ -7,6 +7,7 @@
         <action_type>type</action_type>
         <active>true</active>
         <animate_icon>false</animate_icon>
+        <button_position/>
         <button_type>secondary</button_type>
         <client_action display_value="DA_PAYLOAD#IMPORT_CBS">9bcf4a3b9758da1882bffaa6f053afc4</client_action>
         <client_conditions/>

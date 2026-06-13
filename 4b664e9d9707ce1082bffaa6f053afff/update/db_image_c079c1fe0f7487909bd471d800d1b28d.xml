@@ -27,7 +27,6 @@
         <chunk_size_bytes>700000</chunk_size_bytes>
         <compressed>true</compressed>
         <content_type>image/png</content_type>
-        <encryption_context/>
         <file_name>Illustration.png</file_name>
         <hash>424a9f13be1e7d7104cbb238c6919746415f6dbac0105cc5f1b7ef8d7c7c3f1e</hash>
         <image_height>160</image_height>
@@ -43,7 +42,6 @@
         <sys_updated_on>2026-05-15 14:23:32</sys_updated_on>
         <table_name>db_image</table_name>
         <table_sys_id>c079c1fe0f7487909bd471d800d1b28d</table_sys_id>
-        <u_active_incident>false</u_active_incident>
     </sys_attachment>
     <sys_attachment_doc action="INSERT_OR_UPDATE">
         <data>H4sIAAAAAAAA/w==</data>

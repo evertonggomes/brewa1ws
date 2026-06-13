@@ -50,4 +50,5 @@
         <sys_updated_by>Pedro.Terencio-ext@ab-Inbev.com</sys_updated_by>
         <sys_updated_on>2025-04-04 19:38:19</sys_updated_on>
     </sys_ux_data_broker_transform>
+    <sys_translated_text action="delete_multiple" query="documentkey=1e555afa97e4e25082bffaa6f053af41"/>
 </record_update>

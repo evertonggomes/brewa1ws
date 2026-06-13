@@ -4,6 +4,7 @@
         <app_config display_value="Brew Assets App Config">41074a515d47ce1057d68de2fa854f14</app_config>
         <description/>
         <disable_auto_reflow>false</disable_auto_reflow>
+        <disable_interoperable>false</disable_interoperable>
         <event_mappings>[
     
 ]</event_mappings>
@@ -53,6 +54,7 @@
         <sys_created_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_created_by>
         <sys_created_on>2024-06-26 14:38:26</sys_created_on>
         <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
         <sys_id>de07ca519747ce1082bffaa6f053af43</sys_id>
         <sys_mod_count>4</sys_mod_count>
         <sys_name>Project Plan Record Page</sys_name>
@@ -64,4 +66,5 @@
         <sys_updated_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_updated_by>
         <sys_updated_on>2024-07-16 14:33:14</sys_updated_on>
     </sys_ux_screen>
+    <sys_translated_text action="delete_multiple" query="documentkey=de07ca519747ce1082bffaa6f053af43"/>
 </record_update>

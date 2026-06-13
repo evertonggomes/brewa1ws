@@ -2,7 +2,7 @@
     <sys_ui_related sys_domain="global" table="tsp1_project" version="2" view="workspace_brew_assets">
         <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
             <filter/>
-            <list_id display_value="Capex Project - Workspace Brew Assets" name="tsp1_project" related_list="NULL" sys_domain="global" view="1c930df1c3e8d61013c9f5cf0501315e">334345612ba772504581fcabf291bf09</list_id>
+            <list_id display_value="TeamSpace1 Project - Workspace Brew Assets" name="tsp1_project" related_list="NULL" sys_domain="global" view="1c930df1c3e8d61013c9f5cf0501315e">334345612ba772504581fcabf291bf09</list_id>
             <order_by/>
             <position>0</position>
             <related_list>cost_plan.task</related_list>
@@ -16,7 +16,7 @@
         </sys_ui_related_list_entry>
         <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
             <filter/>
-            <list_id display_value="Capex Project - Workspace Brew Assets" name="tsp1_project" related_list="NULL" sys_domain="global" view="1c930df1c3e8d61013c9f5cf0501315e">334345612ba772504581fcabf291bf09</list_id>
+            <list_id display_value="TeamSpace1 Project - Workspace Brew Assets" name="tsp1_project" related_list="NULL" sys_domain="global" view="1c930df1c3e8d61013c9f5cf0501315e">334345612ba772504581fcabf291bf09</list_id>
             <order_by/>
             <position>1</position>
             <related_list>REL:945d8af0971a525082bffaa6f053afeb</related_list>
@@ -30,7 +30,7 @@
         </sys_ui_related_list_entry>
         <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
             <filter/>
-            <list_id display_value="Capex Project - Workspace Brew Assets" name="tsp1_project" related_list="NULL" sys_domain="global" view="1c930df1c3e8d61013c9f5cf0501315e">334345612ba772504581fcabf291bf09</list_id>
+            <list_id display_value="TeamSpace1 Project - Workspace Brew Assets" name="tsp1_project" related_list="NULL" sys_domain="global" view="1c930df1c3e8d61013c9f5cf0501315e">334345612ba772504581fcabf291bf09</list_id>
             <order_by/>
             <position>2</position>
             <related_list>pm_m2m_project_stakeholder.project</related_list>
@@ -44,7 +44,7 @@
         </sys_ui_related_list_entry>
         <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
             <filter/>
-            <list_id display_value="Capex Project - Workspace Brew Assets" name="tsp1_project" related_list="NULL" sys_domain="global" view="1c930df1c3e8d61013c9f5cf0501315e">334345612ba772504581fcabf291bf09</list_id>
+            <list_id display_value="TeamSpace1 Project - Workspace Brew Assets" name="tsp1_project" related_list="NULL" sys_domain="global" view="1c930df1c3e8d61013c9f5cf0501315e">334345612ba772504581fcabf291bf09</list_id>
             <order_by/>
             <position>3</position>
             <related_list>risk.task</related_list>
@@ -58,7 +58,7 @@
         </sys_ui_related_list_entry>
         <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
             <filter/>
-            <list_id display_value="Capex Project - Workspace Brew Assets" name="tsp1_project" related_list="NULL" sys_domain="global" view="1c930df1c3e8d61013c9f5cf0501315e">334345612ba772504581fcabf291bf09</list_id>
+            <list_id display_value="TeamSpace1 Project - Workspace Brew Assets" name="tsp1_project" related_list="NULL" sys_domain="global" view="1c930df1c3e8d61013c9f5cf0501315e">334345612ba772504581fcabf291bf09</list_id>
             <order_by/>
             <position>4</position>
             <related_list>x_anbib_brew_asset_lessons_learned.parent</related_list>
@@ -72,7 +72,7 @@
         </sys_ui_related_list_entry>
         <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
             <filter/>
-            <list_id display_value="Capex Project - Workspace Brew Assets" name="tsp1_project" related_list="NULL" sys_domain="global" view="1c930df1c3e8d61013c9f5cf0501315e">334345612ba772504581fcabf291bf09</list_id>
+            <list_id display_value="TeamSpace1 Project - Workspace Brew Assets" name="tsp1_project" related_list="NULL" sys_domain="global" view="1c930df1c3e8d61013c9f5cf0501315e">334345612ba772504581fcabf291bf09</list_id>
             <order_by/>
             <position>5</position>
             <related_list>project_change_request.parent</related_list>
@@ -86,7 +86,7 @@
         </sys_ui_related_list_entry>
         <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
             <filter/>
-            <list_id display_value="Capex Project - Workspace Brew Assets" name="tsp1_project" related_list="NULL" sys_domain="global" view="1c930df1c3e8d61013c9f5cf0501315e">334345612ba772504581fcabf291bf09</list_id>
+            <list_id display_value="TeamSpace1 Project - Workspace Brew Assets" name="tsp1_project" related_list="NULL" sys_domain="global" view="1c930df1c3e8d61013c9f5cf0501315e">334345612ba772504581fcabf291bf09</list_id>
             <order_by/>
             <position>6</position>
             <related_list>tsp1_project_status.project</related_list>
@@ -100,7 +100,7 @@
         </sys_ui_related_list_entry>
         <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
             <filter/>
-            <list_id display_value="Capex Project - Workspace Brew Assets" name="tsp1_project" related_list="NULL" sys_domain="global" view="1c930df1c3e8d61013c9f5cf0501315e">334345612ba772504581fcabf291bf09</list_id>
+            <list_id display_value="TeamSpace1 Project - Workspace Brew Assets" name="tsp1_project" related_list="NULL" sys_domain="global" view="1c930df1c3e8d61013c9f5cf0501315e">334345612ba772504581fcabf291bf09</list_id>
             <order_by/>
             <position>7</position>
             <related_list>x_anbib_brew_asset_investment_order.parent</related_list>
@@ -113,7 +113,7 @@
             <sys_updated_on>2026-03-10 13:25:53</sys_updated_on>
         </sys_ui_related_list_entry>
         <sys_ui_related_list action="INSERT_OR_UPDATE">
-            <calculated_name>Capex Project - Workspace Brew Assets</calculated_name>
+            <calculated_name>TeamSpace1 Project - Workspace Brew Assets</calculated_name>
             <filter/>
             <name>tsp1_project</name>
             <order_by/>

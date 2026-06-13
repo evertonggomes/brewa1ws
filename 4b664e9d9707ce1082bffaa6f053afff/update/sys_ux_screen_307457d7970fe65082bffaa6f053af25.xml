@@ -4,6 +4,7 @@
         <app_config display_value="Brew Assets App Config">41074a515d47ce1057d68de2fa854f14</app_config>
         <description/>
         <disable_auto_reflow>true</disable_auto_reflow>
+        <disable_interoperable>false</disable_interoperable>
         <event_mappings>[
     {
         "eventMappingId": "JLiiwPPqSAaaqEeeddIsCOddBiinVbE",
@@ -163,6 +164,7 @@
         <sys_created_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_created_by>
         <sys_created_on>2025-08-04 17:46:48</sys_created_on>
         <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
         <sys_id>307457d7970fe65082bffaa6f053af25</sys_id>
         <sys_mod_count>3</sys_mod_count>
         <sys_name>PCR New Record</sys_name>
@@ -174,4 +176,5 @@
         <sys_updated_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_updated_by>
         <sys_updated_on>2025-08-22 20:43:16</sys_updated_on>
     </sys_ux_screen>
+    <sys_translated_text action="delete_multiple" query="documentkey=307457d7970fe65082bffaa6f053af25"/>
 </record_update>

@@ -21,4 +21,5 @@
         <table>tsp1_project</table>
         <ui_action display_value="Submit RIA">805e2acb9749129082bffaa6f053af91</ui_action>
     </sys_ux_form_action>
+    <sys_translated_text action="delete_multiple" query="documentkey=437e628f9749129082bffaa6f053afbe"/>
 </record_update>

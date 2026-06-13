@@ -202,4 +202,5 @@
         <sys_updated_by>Erick.Gomes-ext2@ab-Inbev.com</sys_updated_by>
         <sys_updated_on>2026-05-16 00:47:17</sys_updated_on>
     </sys_ux_event>
+    <sys_translated_text action="delete_multiple" query="documentkey=ba9757ba0f344b909bd471d800d1b2aa"/>
 </record_update>

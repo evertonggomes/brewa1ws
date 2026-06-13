@@ -1143,7 +1143,6 @@
         <description/>
         <disable_auto_reflow>false</disable_auto_reflow>
         <dispatched_events>4515f3e853031010ffa5ddeeff7b12a7,1515f3e853031010ffa5ddeeff7b12ad,9515f3e853031010ffa5ddeeff7b12de,1152aeccc346921013c9f5cf050131de,9152aeccc346921013c9f5cf050131de</dispatched_events>
-        <events/>
         <ext_controller_dep/>
         <extends display_value="Page Template">19be392623033300f4b4c50947bf65ba</extends>
         <extension_point/>
@@ -1567,4 +1566,5 @@
         <sys_updated_by>Erick.Gomes-ext2@ab-Inbev.com</sys_updated_by>
         <sys_updated_on>2026-01-31 02:21:51</sys_updated_on>
     </sys_ux_macroponent>
+    <sys_translated_text action="delete_multiple" query="documentkey=1e7eb20597bef69482bffaa6f053afd2"/>
 </record_update>

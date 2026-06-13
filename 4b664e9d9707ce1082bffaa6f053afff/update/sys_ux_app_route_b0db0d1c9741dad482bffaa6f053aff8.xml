@@ -5,6 +5,7 @@
         <extension_point/>
         <fields/>
         <icon/>
+        <interoperable>false</interoperable>
         <name>Portfolio View</name>
         <optional_parameters/>
         <order>0</order>
@@ -25,4 +26,5 @@
         <sys_updated_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_updated_by>
         <sys_updated_on>2025-07-21 14:39:24</sys_updated_on>
     </sys_ux_app_route>
+    <sys_translated_text action="delete_multiple" query="documentkey=b0db0d1c9741dad482bffaa6f053aff8"/>
 </record_update>

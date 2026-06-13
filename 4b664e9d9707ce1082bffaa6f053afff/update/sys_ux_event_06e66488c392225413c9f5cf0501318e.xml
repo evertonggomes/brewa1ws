@@ -212,4 +212,5 @@
         <sys_updated_by>Luiz.Carlos-ext@ab-Inbev.com</sys_updated_by>
         <sys_updated_on>2025-06-17 20:01:15</sys_updated_on>
     </sys_ux_event>
+    <sys_translated_text action="delete_multiple" query="documentkey=06e66488c392225413c9f5cf0501318e"/>
 </record_update>

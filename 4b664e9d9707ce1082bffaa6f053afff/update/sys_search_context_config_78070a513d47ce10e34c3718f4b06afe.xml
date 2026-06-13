@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update table="sys_search_context_config">
     <sys_search_context_config action="INSERT_OR_UPDATE">
-        <application_id display_value="Brew Assets Workspace">4b664e9d9707ce1082bffaa6f053afff</application_id>
         <attachment_limit>5</attachment_limit>
         <collapse_attachment>false</collapse_attachment>
         <enable_exact_match>true</enable_exact_match>

@@ -7,6 +7,7 @@
         <action_type>type</action_type>
         <active>true</active>
         <animate_icon>false</animate_icon>
+        <button_position/>
         <button_type>primary</button_type>
         <client_action display_value="Create New Record">08913e7273131010a0a79329faf6a78b</client_action>
         <client_conditions/>

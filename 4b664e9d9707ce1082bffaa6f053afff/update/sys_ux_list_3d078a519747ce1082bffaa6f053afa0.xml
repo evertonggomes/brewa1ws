@@ -8,6 +8,7 @@
             <item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
         </condition>
         <configuration display_value="Brew Assets_menu_config">f9078a519747ce1082bffaa6f053af8c</configuration>
+        <enable_infinite_scroll>false</enable_infinite_scroll>
         <fixed_query/>
         <group_by_column/>
         <groups/>
@@ -54,6 +55,7 @@
         <highlight_content_color/>
         <highlight_content_pattern/>
         <list_attributes/>
+        <live_updates/>
         <max_characters>4000</max_characters>
         <order>30</order>
         <override_word_wrap_user_pref>false</override_word_wrap_user_pref>
@@ -62,6 +64,7 @@
         <sys_created_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_created_by>
         <sys_created_on>2024-06-26 14:38:24</sys_created_on>
         <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
         <sys_id>3d078a519747ce1082bffaa6f053afa0</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name>Unassigned</sys_name>

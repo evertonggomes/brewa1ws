@@ -21,4 +21,5 @@
         <table>tsp1_demand</table>
         <ui_action/>
     </sys_ux_form_action>
+    <sys_translated_text action="delete_multiple" query="documentkey=bee4a1639750d61882bffaa6f053af4e"/>
 </record_update>

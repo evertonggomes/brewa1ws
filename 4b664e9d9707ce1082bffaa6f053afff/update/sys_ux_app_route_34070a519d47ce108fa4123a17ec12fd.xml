@@ -5,6 +5,7 @@
         <extension_point/>
         <fields>table,sysId</fields>
         <icon/>
+        <interoperable>false</interoperable>
         <name>Record</name>
         <optional_parameters>query,extraParams,views,selectedTabIndex,returnId</optional_parameters>
         <order>0</order>
@@ -25,4 +26,5 @@
         <sys_updated_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_updated_by>
         <sys_updated_on>2025-08-22 21:26:15</sys_updated_on>
     </sys_ux_app_route>
+    <sys_translated_text action="delete_multiple" query="documentkey=34070a519d47ce108fa4123a17ec12fd"/>
 </record_update>

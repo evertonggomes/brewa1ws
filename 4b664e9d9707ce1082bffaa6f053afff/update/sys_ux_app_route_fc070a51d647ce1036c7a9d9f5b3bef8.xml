@@ -5,6 +5,7 @@
         <extension_point/>
         <fields>globalSearchViewConfigId</fields>
         <icon/>
+        <interoperable>false</interoperable>
         <name>Search</name>
         <optional_parameters>searchTerm</optional_parameters>
         <order>0</order>
@@ -25,4 +26,5 @@
         <sys_updated_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_updated_by>
         <sys_updated_on>2024-06-26 14:38:22</sys_updated_on>
     </sys_ux_app_route>
+    <sys_translated_text action="delete_multiple" query="documentkey=fc070a51d647ce1036c7a9d9f5b3bef8"/>
 </record_update>

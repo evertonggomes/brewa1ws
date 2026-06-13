@@ -5,6 +5,7 @@
         <extension_point/>
         <fields>table</fields>
         <icon/>
+        <interoperable>false</interoperable>
         <name>Approval Simple List</name>
         <optional_parameters>listTitle,query,disableInlineEditing,fixedFilter</optional_parameters>
         <order>0</order>
@@ -25,4 +26,5 @@
         <sys_updated_by>Erick.Gomes-ext2@ab-Inbev.com</sys_updated_by>
         <sys_updated_on>2026-01-31 02:18:06</sys_updated_on>
     </sys_ux_app_route>
+    <sys_translated_text action="delete_multiple" query="documentkey=e30ebec197bef69482bffaa6f053af8b"/>
 </record_update>

@@ -5,6 +5,7 @@
         <extension_point/>
         <fields>table</fields>
         <icon/>
+        <interoperable>false</interoperable>
         <name>Simple List</name>
         <optional_parameters>listTitle,query,disableInlineEditing,fixedFilter</optional_parameters>
         <order>0</order>
@@ -25,4 +26,5 @@
         <sys_updated_by>Marcos.Michalski-ext@ab-Inbev.com</sys_updated_by>
         <sys_updated_on>2024-10-07 21:43:15</sys_updated_on>
     </sys_ux_app_route>
+    <sys_translated_text action="delete_multiple" query="documentkey=b4070a51ea47ce1098e062e41f9a95fb"/>
 </record_update>

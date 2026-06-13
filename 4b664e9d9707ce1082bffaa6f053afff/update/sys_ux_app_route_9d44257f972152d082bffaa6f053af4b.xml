@@ -5,6 +5,7 @@
         <extension_point/>
         <fields/>
         <icon/>
+        <interoperable>false</interoperable>
         <name>Import Cost Control</name>
         <optional_parameters/>
         <order>0</order>
@@ -25,4 +26,5 @@
         <sys_updated_by>Harrison.Pinchieri-ext@ab-Inbev.com</sys_updated_by>
         <sys_updated_on>2024-11-05 13:08:18</sys_updated_on>
     </sys_ux_app_route>
+    <sys_translated_text action="delete_multiple" query="documentkey=9d44257f972152d082bffaa6f053af4b"/>
 </record_update>

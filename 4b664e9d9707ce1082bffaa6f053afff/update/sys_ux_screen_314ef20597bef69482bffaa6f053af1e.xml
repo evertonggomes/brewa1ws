@@ -4,6 +4,7 @@
         <app_config display_value="Brew Assets App Config">41074a515d47ce1057d68de2fa854f14</app_config>
         <description/>
         <disable_auto_reflow>false</disable_auto_reflow>
+        <disable_interoperable>false</disable_interoperable>
         <event_mappings>[
     {
         "eventMappingId": "7c4b7a6d-da76-4cfb-9561-c14388a97faf",
@@ -666,6 +667,7 @@
         <sys_created_by>Erick.Gomes-ext2@ab-Inbev.com</sys_created_by>
         <sys_created_on>2026-01-31 02:19:03</sys_created_on>
         <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
         <sys_id>314ef20597bef69482bffaa6f053af1e</sys_id>
         <sys_mod_count>1</sys_mod_count>
         <sys_name>Simple List Approvals</sys_name>
@@ -677,4 +679,5 @@
         <sys_updated_by>Erick.Gomes-ext2@ab-Inbev.com</sys_updated_by>
         <sys_updated_on>2026-01-31 02:20:00</sys_updated_on>
     </sys_ux_screen>
+    <sys_translated_text action="delete_multiple" query="documentkey=314ef20597bef69482bffaa6f053af1e"/>
 </record_update>

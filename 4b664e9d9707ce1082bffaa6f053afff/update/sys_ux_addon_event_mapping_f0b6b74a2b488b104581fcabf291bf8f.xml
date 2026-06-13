@@ -6,12 +6,13 @@
         <name>Create Case Task</name>
         <parent_macroponent display_value="Import Management">24b6774a2b488b104581fcabf291bfed</parent_macroponent>
         <source_component/>
-        <source_da display_value="create-new-uxf">17a708dab7a12110c2c52fe4ae11a91f</source_da>
+        <source_da display_value="">17a708dab7a12110c2c52fe4ae11a91f</source_da>
         <source_element_id>list</source_element_id>
         <sys_class_name>sys_ux_addon_event_mapping</sys_class_name>
         <sys_created_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_created_by>
         <sys_created_on>2026-04-06 12:18:00</sys_created_on>
         <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
         <sys_id>f0b6b74a2b488b104581fcabf291bf8f</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name>Create Case Task</sys_name>

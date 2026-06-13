@@ -4,6 +4,7 @@
         <app_config/>
         <description/>
         <disable_auto_reflow>false</disable_auto_reflow>
+        <disable_interoperable>false</disable_interoperable>
         <event_mappings/>
         <macroponent display_value="Default">0b8ba6c39709129082bffaa6f053af67</macroponent>
         <macroponent_config/>
@@ -18,6 +19,7 @@
         <sys_created_by>Marcos.Michalski-ext@ab-Inbev.com</sys_created_by>
         <sys_created_on>2024-10-09 13:52:54</sys_created_on>
         <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
         <sys_id>078ba6c39709129082bffaa6f053af6a</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name>Default</sys_name>
@@ -29,4 +31,5 @@
         <sys_updated_by>Marcos.Michalski-ext@ab-Inbev.com</sys_updated_by>
         <sys_updated_on>2024-10-09 13:52:54</sys_updated_on>
     </sys_ux_screen>
+    <sys_translated_text action="delete_multiple" query="documentkey=078ba6c39709129082bffaa6f053af6a"/>
 </record_update>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update table="gsw_change_log">
     <gsw_change_log action="INSERT_OR_UPDATE">
         <change_date>2024-11-15 11:57:20</change_date>
-        <changed_by display_value="Cristiano Elias">95ce33e23b618e108300324a85e45a6f</changed_by>
+        <changed_by display_value="">95ce33e23b618e108300324a85e45a6f</changed_by>
         <content display_value="Migrate from Zing to AI Search in Next Experience">b6f026dc5b240110115dca225681c7ec</content>
         <related_change_log_entry/>
         <related_task_entry/>

@@ -23,4 +23,5 @@
         <sys_updated_by>Pedro.Coletta-ext@ab-Inbev.com</sys_updated_by>
         <sys_updated_on>2024-09-18 12:34:01</sys_updated_on>
     </sys_ux_event>
+    <sys_translated_text action="delete_multiple" query="documentkey=54dc8e18977c56d082bffaa6f053afa9"/>
 </record_update>

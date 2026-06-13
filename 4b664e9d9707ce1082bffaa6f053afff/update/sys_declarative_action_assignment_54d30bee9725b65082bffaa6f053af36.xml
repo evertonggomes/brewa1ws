@@ -7,6 +7,7 @@
         <action_type>type</action_type>
         <active>true</active>
         <animate_icon>false</animate_icon>
+        <button_position/>
         <button_type>primary</button_type>
         <client_action display_value="DA_PAYLOAD#HISTORICAL_PRICE">f1b48b629765b65082bffaa6f053af71</client_action>
         <client_conditions/>

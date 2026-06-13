@@ -5,6 +5,7 @@
         <columns>number,project_manager,u_zone_approval,work_notes_list,work_notes,wbs_order,wbs,u_wacc,u_view_report,version,score_value,u_vop_mapping</columns>
         <condition/>
         <configuration display_value="Brew Assets_menu_config">f9078a519747ce1082bffaa6f053af8c</configuration>
+        <enable_infinite_scroll>false</enable_infinite_scroll>
         <fixed_query/>
         <group_by_column/>
         <groups/>
@@ -51,6 +52,7 @@
         <highlight_content_color/>
         <highlight_content_pattern/>
         <list_attributes/>
+        <live_updates/>
         <max_characters>4000</max_characters>
         <order>100</order>
         <override_word_wrap_user_pref>false</override_word_wrap_user_pref>
@@ -59,6 +61,7 @@
         <sys_created_by>Marcos.Michalski-ext@ab-Inbev.com</sys_created_by>
         <sys_created_on>2024-10-10 13:55:42</sys_created_on>
         <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
         <sys_id>02553f1f9781da9082bffaa6f053aff7</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name>All</sys_name>

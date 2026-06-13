@@ -5556,7 +5556,6 @@
         <description/>
         <disable_auto_reflow>false</disable_auto_reflow>
         <dispatched_events>b6d9619ac3283e1013c9f5cf050131b6</dispatched_events>
-        <events/>
         <ext_controller_dep/>
         <extends display_value="Page Template">19be392623033300f4b4c50947bf65ba</extends>
         <extension_point/>
@@ -5891,4 +5890,5 @@
         <sys_updated_by>BRAOO732977@ab-inbev.com</sys_updated_by>
         <sys_updated_on>2025-11-24 22:40:58</sys_updated_on>
     </sys_ux_macroponent>
+    <sys_translated_text action="delete_multiple" query="documentkey=dec3781ec3a8fa1013c9f5cf0501315f"/>
 </record_update>

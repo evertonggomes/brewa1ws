@@ -510,7 +510,6 @@
         <description/>
         <disable_auto_reflow>false</disable_auto_reflow>
         <dispatched_events>4515f3e853031010ffa5ddeeff7b12a7,1515f3e853031010ffa5ddeeff7b12ad,9515f3e853031010ffa5ddeeff7b12de</dispatched_events>
-        <events/>
         <ext_controller_dep/>
         <extends display_value="Page Template">19be392623033300f4b4c50947bf65ba</extends>
         <extension_point/>
@@ -903,4 +902,5 @@
         <sys_updated_by>Marcos.Michalski-ext@ab-Inbev.com</sys_updated_by>
         <sys_updated_on>2024-10-07 21:46:44</sys_updated_on>
     </sys_ux_macroponent>
+    <sys_translated_text action="delete_multiple" query="documentkey=58d3c62ec3815e1013c9f5cf050131bf"/>
 </record_update>

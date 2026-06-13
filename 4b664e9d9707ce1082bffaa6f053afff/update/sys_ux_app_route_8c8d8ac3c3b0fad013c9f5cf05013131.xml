@@ -5,6 +5,7 @@
         <extension_point/>
         <fields>table</fields>
         <icon/>
+        <interoperable>false</interoperable>
         <name>TM Import Cost Control List</name>
         <optional_parameters>listId</optional_parameters>
         <order>0</order>
@@ -25,4 +26,5 @@
         <sys_updated_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_updated_by>
         <sys_updated_on>2025-10-30 18:26:55</sys_updated_on>
     </sys_ux_app_route>
+    <sys_translated_text action="delete_multiple" query="documentkey=8c8d8ac3c3b0fad013c9f5cf05013131"/>
 </record_update>

@@ -235,4 +235,5 @@
         <sys_updated_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_updated_by>
         <sys_updated_on>2026-05-08 19:09:19</sys_updated_on>
     </sys_ux_event>
+    <sys_translated_text action="delete_multiple" query="documentkey=4b9602a40f7403109bd471d800d1b243"/>
 </record_update>

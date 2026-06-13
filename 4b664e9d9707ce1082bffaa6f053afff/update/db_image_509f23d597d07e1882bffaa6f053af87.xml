@@ -27,7 +27,6 @@
         <chunk_size_bytes>700000</chunk_size_bytes>
         <compressed>true</compressed>
         <content_type>image/png</content_type>
-        <encryption_context/>
         <file_name>image</file_name>
         <hash>4fba158a5b9dcbb05bc18235f792233f0194ded5a9178b328f16040c3eab3fb9</hash>
         <image_height>25</image_height>
@@ -43,6 +42,5 @@
         <sys_updated_on>2025-09-29 17:56:12</sys_updated_on>
         <table_name>ZZ_YYdb_image</table_name>
         <table_sys_id>509f23d597d07e1882bffaa6f053af87</table_sys_id>
-        <u_active_incident>false</u_active_incident>
     </sys_attachment>
 </record_update>

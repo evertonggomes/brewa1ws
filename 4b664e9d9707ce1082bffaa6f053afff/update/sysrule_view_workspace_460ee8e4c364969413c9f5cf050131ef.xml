@@ -1,9 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sysrule_view_workspace">
     <sysrule_view_workspace action="INSERT_OR_UPDATE">
         <active>true</active>
-        <condition table="cost_plan">task.ref_tsp1_demand.u_engineering_project=yes^NQtask.ref_tsp1_project.u_engineering_project=yes^EQ<item display_value="Yes" endquery="false" field="task.ref_tsp1_demand.u_engineering_project" goto="false" newquery="false" operator="=" or="false" value="yes"/>
-            <item display_value="Yes" endquery="false" field="task.ref_tsp1_project.u_engineering_project" goto="false" newquery="true" operator="=" or="false" value="yes"/>
-            <item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        <advanced>false</advanced>
+        <condition table="cost_plan">task.ref_tsp1_demand.u_engineering_project=yes^NQtask.ref_tsp1_project.u_engineering_project=yes^EQ<item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
         </condition>
         <default_tab_focus>Details</default_tab_focus>
         <default_tab_order>true</default_tab_order>
@@ -16,6 +15,7 @@
         <name>Engineering Cost Plan Brew Assets</name>
         <order>100</order>
         <roles/>
+        <script/>
         <sys_class_name>sysrule_view_workspace</sys_class_name>
         <sys_created_by>Erick.Alves-ext@ab-Inbev.com</sys_created_by>
         <sys_created_on>2024-09-06 13:49:30</sys_created_on>
@@ -33,7 +33,7 @@
         <sys_updated_on>2024-12-09 13:19:16</sys_updated_on>
         <table>cost_plan</table>
         <tabs_order>[{"label":"Details","value":"Details"}]</tabs_order>
-        <view display_value="Supply" name="supply">efdd508dc3378610da9c024599013130</view>
+        <view display_value="">efdd508dc3378610da9c024599013130</view>
         <workspace/>
     </sysrule_view_workspace>
 </record_update>

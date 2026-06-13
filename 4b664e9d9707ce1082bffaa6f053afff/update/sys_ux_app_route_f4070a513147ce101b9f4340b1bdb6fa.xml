@@ -5,6 +5,7 @@
         <extension_point/>
         <fields>1yp</fields>
         <icon/>
+        <interoperable>false</interoperable>
         <name>Dashboards</name>
         <optional_parameters>sysId,edit,tabSysId,filter,element</optional_parameters>
         <order>0</order>
@@ -25,4 +26,5 @@
         <sys_updated_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_updated_by>
         <sys_updated_on>2024-11-04 17:50:04</sys_updated_on>
     </sys_ux_app_route>
+    <sys_translated_text action="delete_multiple" query="documentkey=f4070a513147ce101b9f4340b1bdb6fa"/>
 </record_update>

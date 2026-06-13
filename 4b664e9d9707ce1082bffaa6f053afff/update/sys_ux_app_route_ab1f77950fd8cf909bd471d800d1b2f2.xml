@@ -5,6 +5,7 @@
         <extension_point/>
         <fields/>
         <icon/>
+        <interoperable>false</interoperable>
         <name>UX Tests</name>
         <optional_parameters/>
         <order>0</order>
@@ -25,4 +26,5 @@
         <sys_updated_by>Sergio.Junior-ext@ab-Inbev.com</sys_updated_by>
         <sys_updated_on>2026-04-16 15:15:01</sys_updated_on>
     </sys_ux_app_route>
+    <sys_translated_text action="delete_multiple" query="documentkey=ab1f77950fd8cf909bd471d800d1b2f2"/>
 </record_update>

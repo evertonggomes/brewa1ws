@@ -5,6 +5,7 @@
         <extension_point/>
         <fields>table,sysId,pageTitle,pageSubTitle,useDomain</fields>
         <icon/>
+        <interoperable>false</interoperable>
         <name>Interceptor</name>
         <optional_parameters/>
         <order>0</order>
@@ -25,4 +26,5 @@
         <sys_updated_by>Gabriel.SantosDiogo-ext@ab-Inbev.com</sys_updated_by>
         <sys_updated_on>2026-04-06 12:18:00</sys_updated_on>
     </sys_ux_app_route>
+    <sys_translated_text action="delete_multiple" query="documentkey=09b6b74a2b488b104581fcabf291bf99"/>
 </record_update>

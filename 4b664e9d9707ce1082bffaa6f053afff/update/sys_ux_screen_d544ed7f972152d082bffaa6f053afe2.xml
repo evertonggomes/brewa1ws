@@ -4,6 +4,7 @@
         <app_config display_value="Brew Assets App Config">41074a515d47ce1057d68de2fa854f14</app_config>
         <description/>
         <disable_auto_reflow>false</disable_auto_reflow>
+        <disable_interoperable>false</disable_interoperable>
         <event_mappings/>
         <macroponent display_value="Default">d144ed7f972152d082bffaa6f053afdf</macroponent>
         <macroponent_config/>
@@ -18,6 +19,7 @@
         <sys_created_by>Harrison.Pinchieri-ext@ab-Inbev.com</sys_created_by>
         <sys_created_on>2024-11-05 13:08:19</sys_created_on>
         <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
         <sys_id>d544ed7f972152d082bffaa6f053afe2</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name>Default</sys_name>
@@ -29,4 +31,5 @@
         <sys_updated_by>Harrison.Pinchieri-ext@ab-Inbev.com</sys_updated_by>
         <sys_updated_on>2024-11-05 13:08:19</sys_updated_on>
     </sys_ux_screen>
+    <sys_translated_text action="delete_multiple" query="documentkey=d544ed7f972152d082bffaa6f053afe2"/>
 </record_update>

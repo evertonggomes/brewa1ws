@@ -5,6 +5,7 @@
         <extension_point display_value="Brew Asset List Controller">1a2b26cf97c5129082bffaa6f053af81</extension_point>
         <fields>table</fields>
         <icon/>
+        <interoperable>false</interoperable>
         <name>List</name>
         <optional_parameters>fixedFilter,view,query</optional_parameters>
         <order>0</order>
@@ -25,4 +26,5 @@
         <sys_updated_by>Marcos.Michalski-ext@ab-Inbev.com</sys_updated_by>
         <sys_updated_on>2024-10-09 13:53:57</sys_updated_on>
     </sys_ux_app_route>
+    <sys_translated_text action="delete_multiple" query="documentkey=0f8ba6c39709129082bffaa6f053af64"/>
 </record_update>

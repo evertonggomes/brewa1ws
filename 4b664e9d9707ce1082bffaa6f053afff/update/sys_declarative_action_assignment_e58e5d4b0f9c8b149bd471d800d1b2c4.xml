@@ -7,6 +7,7 @@
         <action_type>type</action_type>
         <active>true</active>
         <animate_icon>false</animate_icon>
+        <button_position/>
         <button_type>primary</button_type>
         <client_action display_value="DA_PAYLOAD#REALLOCATE">adae118f0f9c8b149bd471d800d1b21a</client_action>
         <client_conditions/>
